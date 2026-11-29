@@ -30,3 +30,7 @@ On Vercel the student preview is read-only: the catalogue is empty until later c
 The website includes only Stoic Labs branding, education categories and the provided programme reference list. There are no inherited shop products, customer/order records, payment/tracking integrations, contact details or product images.
 
 See `MANUAL_NOTES.md` for the intended manual organization and `VERCEL_DEPLOYMENT.md` for deployment status and account steps.
+
+## Flipbook example
+
+Open `/flipbook` to try an eight-page Science reader with page-turn animation, swipe/keyboard controls, a page picker, full-screen mode and a standard text view. This is an original sample, separate from real notes; PDF conversion/integration is not yet enabled.

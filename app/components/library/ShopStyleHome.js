@@ -5,6 +5,7 @@ import { useRouter } from 'next/navigation';
 import { CATEGORIES, categorySlug } from '@/lib/categories';
 import { useCatalogue } from './client';
 import './shop-home.css';
+import '../reader/flipbook.css';
 
 const HOME_CATEGORIES = [...CATEGORIES.map((c) => ({ ...c, href: `/category/${categorySlug(c)}`, slug: categorySlug(c) })), { label: 'University', shortLabel: 'Uni', slug: 'university', href: '/kiu' }];
 function BookIcon() { return <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.25" aria-hidden="true"><path d="M3 4h5a4 4 0 0 1 4 4v13a5 5 0 0 0-5-2H3V4Zm18 0h-5a4 4 0 0 0-4 4v13a5 5 0 0 1 5-2h4V4Z" /></svg>; }
@@ -23,7 +24,7 @@ export default function ShopStyleHome() {
   function search(event) { event.preventDefault(); if (query.trim()) router.push('/library?area=school&q=' + encodeURIComponent(query.trim())); }
   return <main className="shop-style-home">
     <h1 className="sr-only">Stoic Labs — Books and notes for schools and university</h1>
-    <div className="top-search"><form className="sb" role="search" onSubmit={search}><button className="sb-icon" aria-label="Search notes" type="submit"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></svg></button><input type="search" aria-label="Search books and notes" placeholder="Search books, notes, subjects or classes…" value={query} onChange={(e) => setQuery(e.target.value)} enterKeyHint="search" /></form></div>
+    <div className="top-search"><form className="sb" role="search" onSubmit={search}><button className="sb-icon" aria-label="Search notes" type="submit"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 5 5" /></svg></button><input type="search" aria-label="Search books and notes" placeholder="Search books, notes, subjects or classes…" value={query} onChange={(e) => setQuery(e.target.value)} enterKeyHint="search" /></form><p className="home-reader-example"><Link href="/flipbook">Try the flipping-book reader →</Link></p></div>
     <section className="section cat-section" id="categories" aria-label="Education categories"><div className="cat-strip" ref={categories}>{HOME_CATEGORIES.map((c) => <Link className="cat-tile" key={c.slug} href={c.href} prefetch={false}><span className="cat-tile-img"><span className="home-class-symbol">{c.shortLabel}</span></span><span className="cat-tile-label">{c.label}</span></Link>)}</div><div className="home-category-arrows"><button aria-label="Previous categories" onClick={() => categories.current?.scrollBy({ left: -500, behavior: 'smooth' })}>‹</button><button aria-label="More categories" onClick={() => categories.current?.scrollBy({ left: 500, behavior: 'smooth' })}>›</button></div></section>
     {data.error && <p className="section home-error" role="alert">Notes could not be loaded. Please try again.</p>}
     <NotesRow title="Best picks for you" featured notes={data.resources.slice(0, 12)} loading={data.loading} />
