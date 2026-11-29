@@ -1,0 +1,9 @@
+preview*.png
+real_image/
+.local/
+.env*
+.git/
+.next/
+node_modules/
+tests/
+*.md

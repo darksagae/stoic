@@ -1,0 +1,72 @@
+.lib-page { padding-top: 34px; padding-bottom: 80px; }
+.lib-breadcrumb { display: flex; flex-wrap: wrap; gap: 12px; color: #64748b; font-size: 12px; margin-bottom: 30px; }
+.lib-breadcrumb a { text-decoration: underline; text-underline-offset: 4px; }
+.lib-kicker { font-size: 10px; letter-spacing: 2px; color: #6b7d95; font-weight: 700; }
+.lib-hero h1 { font-size: clamp(32px,4.5vw,52px); line-height: 1.15; letter-spacing: -1.4px; margin: 15px 0 18px; }
+.lib-hero > p { color: #64748b; font-size: 15px; line-height: 1.8; max-width: 740px; }
+.lib-nav { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 34px; }
+.lib-button { display: inline-block; font: inherit; font-size: 13px; border: 1px solid #111; border-radius: 8px; padding: 11px 17px; color: #fff; background: #111; cursor: pointer; text-align: center; }
+.lib-button.light { background: #fff; color: #334155; border-color: #dbe3ed; }
+.lib-button:disabled { opacity: .45; cursor: not-allowed; }
+.lib-text-link { color: #4d6790; font-size: 13px; text-decoration: underline; text-underline-offset: 4px; }
+.lib-page label, .lib-explorer > label { font-size: 12px; font-weight: 600; display: block; }
+.lib-page input, .lib-page select, .lib-page textarea, .lib-explorer input, .lib-explorer select { font: inherit; font-size: 14px; border: 1px solid #dce3ec; border-radius: 8px; background: #fff; padding: 12px; width: 100%; min-width: 0; color: #1e293b; margin-top: 8px; }
+.lib-page textarea { min-height: 100px; }
+.lib-page button:focus-visible, .lib-page a:focus-visible, .lib-page input:focus-visible, .lib-page select:focus-visible, .lib-page textarea:focus-visible, .lib-explorer :focus-visible { outline: 2px solid #5379b0; outline-offset: 3px; }
+.lib-explorer { border-top: 1px solid #e3e9f0; margin-top: 32px; padding-top: 28px; }
+.lib-section-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin: 24px 0 20px; }
+.lib-section-head h2 { font-size: 24px; margin-top: 6px; letter-spacing: -.5px; }
+.lib-section-head h3 { font-size: 18px; }
+.lib-section-head > span { color: #718096; font-size: 12px; }
+.lib-explorer .lib-search { background: #f3f6fa; padding: 16px; }
+.lib-filter-grid, .lib-form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin: 20px 0; }
+.lib-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 22px 0; }
+.lib-tabs button { font: inherit; font-size: 12px; border: 1px solid #e0e7ef; border-radius: 20px; padding: 9px 15px; color: #61718a; background: #f7f9fc; cursor: pointer; }
+.lib-tabs .active { border-color: #111; color: #111; background: #fff; }
+.lib-empty { border: 1px dashed #dce3ec; background: #fafbfd; border-radius: 12px; padding: 32px 22px; text-align: center; margin-bottom: 25px; }
+.lib-empty h3 { font-size: 19px; font-weight: 600; }
+.lib-empty p { color: #718096; font-size: 14px; line-height: 1.85; max-width: 580px; margin: 12px auto 20px; }
+.lib-book-symbol { display: grid; place-items: center; margin: 0 auto 16px; border-radius: 50%; width: 44px; height: 44px; background: #edf1f7; color: #64748b; font-size: 26px; }
+.lib-course-grid, .lib-resource-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin-bottom: 24px; }
+.lib-course-card, .lib-resource-card { border: 1px solid #e0e7ef; border-radius: 12px; padding: 22px; }
+.lib-course-card > span { font-size: 12px; font-weight: 600; color: #4b6387; }
+.lib-course-card h3, .lib-resource-card h3 { font-size: 18px; line-height: 1.5; margin: 12px 0; }
+.lib-course-card p, .lib-resource-card p { font-size: 13px; color: #64748b; line-height: 1.8; }
+.lib-course-card small, .lib-resource-card small { display: block; font-size: 11px; color: #718096; margin-top: 12px; }
+.lib-pill, .lib-free { font-size: 10px; padding: 4px 8px; border-radius: 5px; background: #edf1f7; color: #536882; }
+.lib-free { float: right; color: #286348; background: #edf7f0; }
+.lib-card-actions { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-top: 22px; }
+.lib-card-actions a { font-size: 12px; color: #49658d; }
+.lib-card-actions button { font: inherit; font-size: 12px; border: 1px solid #dce3ec; background: #fff; border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+.lib-notice { background: #f2f6fb; border-radius: 10px; padding: 18px; color: #536783; font-size: 13px; line-height: 1.8; margin: 20px 0; }
+.lib-error { background: #fff5ef; padding: 16px; border-radius: 8px; color: #9a3412; font-size: 13px; margin: 16px 0; }
+.lib-success { background: #eef9f1; padding: 18px; border-radius: 9px; color: #21613e; line-height: 1.8; margin: 20px 0; }
+.lib-status { font-size: 14px; color: #64748b; padding: 26px 0; }
+.lib-request-form { max-width: 800px; }
+.lib-request-form > label { margin: 20px 0; }
+.lib-metadata { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; background: #f7f9fc; border-radius: 12px; padding: 23px; margin: 25px 0; }
+.lib-metadata dt { font-size: 11px; color: #718096; margin-bottom: 7px; }.lib-metadata dd { font-size: 13px; margin: 0; }
+.lib-placement { padding: 17px; border: 1px solid #e1e7ef; border-radius: 9px; margin-bottom: 12px; font-size: 13px; }
+.lib-placement p { color: #64748b; line-height: 1.8; margin: 7px 0; }
+.lib-preview { width: 100%; min-height: 650px; border: 1px solid #dce3ec; border-radius: 12px; margin-top: 20px; }
+.lib-receipt { border: 1px solid #dce3ec; border-radius: 10px; padding: 20px; margin: 12px 0; }
+.lib-receipt strong { font-size: 14px; }.lib-receipt p { color: #64748b; font-size: 12px; margin: 10px 0; }
+.lib-manage-panel { border: 1px solid #dce3ec; border-radius: 12px; padding: 24px; margin: 24px 0; }
+.lib-manage-panel h2 { font-size: 22px; margin-bottom: 15px; }
+.lib-manage-panel > p { font-size: 13px; color: #64748b; line-height: 1.8; margin-bottom: 16px; }
+.lib-json { font-family: ui-monospace,monospace !important; font-size: 12px !important; min-height: 300px !important; }
+.lib-checkbox { display: flex !important; align-items: center; gap: 10px; margin: 12px 0; }.lib-checkbox input { width: auto; margin: 0; }
+.lib-operator-request { padding: 18px 0; border-bottom: 1px solid #dce3ec; }.lib-operator-request p { font-size: 12px; color: #64748b; margin: 8px 0; }
+@media(max-width: 850px) { .lib-course-grid,.lib-resource-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 600px) { .lib-filter-grid,.lib-form-grid,.lib-metadata,.lib-course-grid,.lib-resource-grid { grid-template-columns: 1fr; } .lib-preview { min-height: 440px; } .lib-section-head h2 { font-size: 21px; } }
+
+.student-paths { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin: 22px 0; }
+.student-paths button { font: inherit; text-align: left; border: 1px solid #dce3ec; border-radius: 12px; padding: 21px; background: #fff; color: #334155; cursor: pointer; }
+.student-paths button.selected { border-color: #182235; box-shadow: inset 0 0 0 1px #182235; background: #f5f7fb; }
+.student-paths strong { display: block; font-size: 17px; font-weight: 600; margin-bottom: 8px; }
+.student-paths button span { display: block; font-size: 12px; color: #64748b; line-height: 1.8; }
+.student-steps { list-style: none; display: flex; flex-wrap: wrap; gap: 14px 24px; margin: 22px 0 28px; }
+.student-steps li { display: flex; gap: 8px; align-items: center; font-size: 12px; color: #64748b; }
+.student-steps li span { display: grid; place-items: center; width: 25px; height: 25px; border-radius: 50%; background: #edf1f7; color: #334155; font-size: 11px; font-weight: 600; }
+.lib-filter-grid select:disabled { color: #94a3b8; background: #f8fafc; cursor: not-allowed; }
+@media(max-width: 600px) { .student-paths { grid-template-columns: 1fr; } .student-paths button { padding: 17px; } }

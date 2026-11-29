@@ -1,0 +1,26 @@
+import { notFound } from 'next/navigation';
+import SchoolBrowser from '../../components/school/SchoolBrowser';
+import { CATEGORIES, categorySlug } from '@/lib/categories';
+
+export const dynamicParams = false;
+export function generateStaticParams() {
+  return CATEGORIES.map((category) => ({ slug: categorySlug(category) }));
+}
+function findCategory(slug) { return CATEGORIES.find((category) => categorySlug(category) === slug); }
+
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const category = findCategory(slug);
+  if (!category) notFound();
+  return {
+    title: `${category.label} Books & Notes`,
+    description: `Explore ${category.label} books, notes, past papers and revision guides by subject at Stoic Labs.`,
+    alternates: { canonical: `/category/${slug}` },
+  };
+}
+
+export default async function CategoryPage({ params }) {
+  const { slug } = await params;
+  if (!findCategory(slug)) notFound();
+  return <SchoolBrowser key={slug} classSlug={slug} />;
+}

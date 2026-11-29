@@ -1,0 +1,30 @@
+/* Keep the search-first shop-style search/category/shelf arrangement. */
+.shop-style-home .top-search { padding: 8px 18px 0; }
+.shop-style-home .cat-section { padding-top: 16px; padding-bottom: 8px; }
+.home-class-symbol { font-size: 17px; font-weight: 700; color: #42536e; }
+.home-category-arrows { display: flex; justify-content: flex-end; gap: 8px; margin-top: 5px; }
+.home-category-arrows button { width: 27px; height: 27px; border: 1px solid #e1e5eb; border-radius: 50%; background: #fff; color: #475569; font-size: 19px; cursor: pointer; }
+.shop-style-home .feed { padding-top: 20px; padding-bottom: 40px; }
+.shop-style-home .cat-row { padding-top: 12px; padding-bottom: 30px; }
+.home-empty-shelf { display: flex; gap: 14px; min-width: 100%; }
+.home-note-slot { flex: 0 0 210px; }
+.home-note-blank { display: grid; place-items: center; aspect-ratio: 1; width: 100%; border-radius: 17px; background: #f0f1f4; color: #d3d8e2; }
+.home-note-line { height: 11px; background: #f0f1f4; border-radius: 8px; margin-top: 12px; width: 100%; }
+.home-note-line.short { width: 60%; margin-top: 10px; }
+.home-empty-caption { color: #8791a1; font-size: 11px; margin: 0 2px; }
+.home-note-cover { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 18px; aspect-ratio: 1; background: #edf1f8; color: #687c9a; border-radius: 17px; }
+.home-note-cover > span { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+.home-note-description { font-size: 12px; color: #718096; margin-top: 6px; }
+.home-note-access { display: block; color: #172235; font-size: 13px; font-weight: 600; margin-top: 7px; }
+.shop-style-home .cat-row .home-note-slot { flex-basis: 160px; }
+.shop-style-home .cat-row .home-note-blank { border-radius: 14px; }
+.shop-style-home .cat-row .home-empty-shelf { gap: 12px; }
+.home-note-card { color: inherit; }
+.home-error { padding-top: 0; padding-bottom: 0; font-size: 13px; color: #9a3412; }
+@media(max-width: 600px) {
+ .home-note-slot { flex-basis: 44vw; max-width: 210px; }
+ .shop-style-home .cat-row .home-note-slot { flex-basis: calc((100vw - 48px) / 3.3); max-width: 160px; }
+ .shop-style-home .cat-row { padding-top: 8px; padding-bottom: 24px; }
+ .home-class-symbol { font-size: 13px; }
+ .shop-style-home .feed { padding-bottom: 30px; }
+}

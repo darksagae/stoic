@@ -1,0 +1,3825 @@
+[
+  {
+    "id": "bachelor-of-arts-in-economics",
+    "name": "Bachelor of Arts in Economics",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      732.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-business-administration",
+    "name": "Bachelor of Business Administration",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [
+      "Accounting and Finance",
+      "Finance and Banking",
+      "Marketing"
+    ],
+    "sourcePage": 1,
+    "sourceRows": [
+      752.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-business-computing",
+    "name": "Bachelor of Business Computing",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      780.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-commerce",
+    "name": "Bachelor of Commerce",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      742.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-economics-applied-statistics",
+    "name": "Bachelor of Economics & Applied Statistics",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      790.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-entrepreneurship-business-management",
+    "name": "Bachelor of Entrepreneurship & Business Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      800.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-human-resource-management",
+    "name": "Bachelor of Human Resource Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      809.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-international-business-management",
+    "name": "Bachelor of International Business Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      819.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-procurement-logistics-management",
+    "name": "Bachelor of Procurement & Logistics Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      828.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-accounting",
+    "name": "Bachelor of Science in Accounting",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      838.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-banking",
+    "name": "Bachelor of Science in Banking",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      847.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-finance",
+    "name": "Bachelor of Science in Finance",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      857.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-tourism-management",
+    "name": "Bachelor of Tourism Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      867.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "diploma-in-business-administration",
+    "name": "Diploma in Business Administration",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      684.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-human-resource-management",
+    "name": "Diploma in Human Resource Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      694.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-procurement-logistics-management",
+    "name": "Diploma in Procurement & Logistics Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      704.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-secretarial-office-management",
+    "name": "Diploma in Secretarial & Office Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      713.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-tourism-management",
+    "name": "Diploma in Tourism Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      723.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-economic-policy-planning",
+    "name": "Master of Arts in Economic Policy & Planning",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      895.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-economics",
+    "name": "Master of Arts in Economics",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      905.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-human-resource-management",
+    "name": "Master of Arts in Human Resource Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      915.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-business-administration",
+    "name": "Master of Business Administration",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [
+      "Finance & Banking",
+      "Finance & Accounting",
+      "Human Resource Management",
+      "Marketing",
+      "International Business Management",
+      "NGO Management",
+      "Islamic Banking",
+      "Supplies & Management",
+      "Management"
+    ],
+    "sourcePage": 1,
+    "sourceRows": [
+      924.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-accounting",
+    "name": "Master of Science in Accounting",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      982.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-banking",
+    "name": "Master of Science in Banking",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      991.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-entrepreneurship",
+    "name": "Master of Science in Entrepreneurship",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1001.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-finance",
+    "name": "Master of Science in Finance",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1010.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "national-certificate-in-business-administration",
+    "name": "National Certificate in Business Administration",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "National Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      656.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "national-certificate-in-procurement-logistics-management",
+    "name": "National Certificate in Procurement & Logistics Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "National Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      665.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "national-certificate-in-secretarial-office-management",
+    "name": "National Certificate in Secretarial & Office Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "National Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      675.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "phd-in-economics-by-research",
+    "name": "PhD in Economics (By Research)",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1020.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-management-sciences-in-business-management",
+    "name": "PhD in Management Sciences in Business Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [
+      "International Business",
+      "Finance & Accounting"
+    ],
+    "sourcePage": 1,
+    "sourceRows": [
+      1030.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "postgraduate-diploma-in-business-administration",
+    "name": "Postgraduate Diploma in Business Administration",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      876.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "postgraduate-diploma-in-human-resource-management",
+    "name": "Postgraduate Diploma in Human Resource Management",
+    "academicUnit": "College of Economics and Management",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      886.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "bachelor-of-arts-with-education",
+    "name": "Bachelor of Arts with Education",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      704.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-arts-with-education-fine-art",
+    "name": "Bachelor of Arts with Education - Fine Art",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      713.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-computer-science-with-education",
+    "name": "Bachelor of Computer Science with Education",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      723.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-education-arts-primary-inservice",
+    "name": "Bachelor of Education Arts Primary (Inservice)",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": "In-service",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      732.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "bachelor-of-education-arts-secondary-inservice",
+    "name": "Bachelor of Education Arts Secondary (Inservice)",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": "In-service",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      742.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "bachelor-of-education-science-primary-inservice",
+    "name": "Bachelor of Education Science Primary (Inservice)",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": "In-service",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      790.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "bachelor-of-education-science-secondary-inservice",
+    "name": "Bachelor of Education Science Secondary (Inservice)",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": "In-service",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      800.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "bachelor-of-education-in-early-childhood-primary-education-inservice",
+    "name": "Bachelor of Education in Early Childhood & Primary Education (Inservice)",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": "In-service",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      752.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "bachelor-of-education-in-special-needs-regular",
+    "name": "Bachelor of Education in Special Needs (Regular)",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": "Regular",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      771.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-education-in-special-needs-education-inservice",
+    "name": "Bachelor of Education in Special Needs Education (Inservice)",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": "In-service",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      780.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "bachelor-of-primary-education",
+    "name": "Bachelor of Primary Education",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      809.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-with-education",
+    "name": "Bachelor of Science with Education",
+    "academicUnit": "College of Education",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      819.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "diploma-in-primary-education-inservice",
+    "name": "Diploma in Primary Education (Inservice)",
+    "academicUnit": "College of Education",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": "In-service",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      694.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "hec-biological-sciences-biology-chemistry",
+    "name": "HEC-Biological Sciences(Biology & Chemistry)",
+    "academicUnit": "College of Education",
+    "qualification": "Higher Education Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      684.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "hec-humanities-entrepreneurship-history-religious-studies-economics-geography",
+    "name": "HEC-Humanities (Entrepreneurship, History, Religious Studies, Economics & Geography)",
+    "academicUnit": "College of Education",
+    "qualification": "Higher Education Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      656.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "hec-physical-sciences-physics-mathematics",
+    "name": "HEC-Physical Sciences (Physics & Mathematics)",
+    "academicUnit": "College of Education",
+    "qualification": "Higher Education Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      675.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "master-of-arts-in-english",
+    "name": "Master of Arts in English",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      847.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-geography",
+    "name": "Master of Arts in Geography",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      857.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-history",
+    "name": "Master of Arts in History",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      867.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-kiswahili",
+    "name": "Master of Arts in Kiswahili",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      876.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-linguistics",
+    "name": "Master of Arts in Linguistics",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      886.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-education-in-early-childhood",
+    "name": "Master of Education in Early Childhood",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      895.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-education-in-educational-administration-management",
+    "name": "Master of Education in Educational Administration & Management",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      905.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-education-in-religious-studies",
+    "name": "Master of Education in Religious Studies",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      915.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-education-in-special-needs-education",
+    "name": "Master of Education in Special Needs Education",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      924.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-education-physics-biology-chemistry",
+    "name": "Master of Science Education (Physics, Biology & Chemistry)",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      934.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-biology",
+    "name": "Master of Science in Biology",
+    "academicUnit": "College of Education",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      943.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "phd-in-kiswahili",
+    "name": "PhD in Kiswahili",
+    "academicUnit": "College of Education",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      953.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-linguistics",
+    "name": "PhD in Linguistics",
+    "academicUnit": "College of Education",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      963.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-management-sciences-in-educational-management-administration",
+    "name": "PhD in Management Sciences in Educational Management & Administration",
+    "academicUnit": "College of Education",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [
+      "Educational Administration",
+      "Educational Planning"
+    ],
+    "sourcePage": 1,
+    "sourceRows": [
+      982.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-science-education-physics-biology-chemistry",
+    "name": "PhD in Science Education (Physics, Biology & Chemistry)",
+    "academicUnit": "College of Education",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      972.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "postgraduate-diploma-in-education",
+    "name": "Postgraduate Diploma in Education",
+    "academicUnit": "College of Education",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      828.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "postgraduate-diploma-in-educational-management-administration",
+    "name": "Postgraduate Diploma in Educational Management & Administration",
+    "academicUnit": "College of Education",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      838.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "bachelor-of-arts-in-conflict-resolution-management",
+    "name": "Bachelor of Arts in Conflict Resolution & Management",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      186.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-arts-in-international-relations-diplomatic-studies",
+    "name": "Bachelor of Arts in International Relations & Diplomatic Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      195.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-arts-in-mass-communication",
+    "name": "Bachelor of Arts in Mass Communication",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      205.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-arts-in-public-administration",
+    "name": "Bachelor of Arts in Public Administration",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      214.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-development-studies",
+    "name": "Bachelor of Development Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      224.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-guidance-counselling",
+    "name": "Bachelor of Guidance & Counselling",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      234.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-social-community-development",
+    "name": "Bachelor of Social & Community Development",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      243.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-social-work-social-administration",
+    "name": "Bachelor of Social Work & Social Administration",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      253.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "diploma-in-development-studies",
+    "name": "Diploma in Development Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      119.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-guidance-counselling",
+    "name": "Diploma in Guidance & Counselling",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      128.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-international-relations-diplomatic-studies",
+    "name": "Diploma in International Relations & Diplomatic Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      138.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-mass-communication",
+    "name": "Diploma in Mass Communication",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      147.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-public-administration",
+    "name": "Diploma in Public Administration",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      157.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-social-community-development",
+    "name": "Diploma in Social & Community Development",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      166.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-social-work-and-social-administration",
+    "name": "Diploma in Social Work and Social Administration",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      176.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-conflict-resolution-peace-studies",
+    "name": "Master of Arts in Conflict Resolution & Peace Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      291.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-counselling-psychology",
+    "name": "Master of Arts in Counselling Psychology",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [
+      "HIV/AIDS Counselling",
+      "Marriage & Family Therapy",
+      "Adolescence & Youth Counselling"
+    ],
+    "sourcePage": 1,
+    "sourceRows": [
+      301.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-development-studies",
+    "name": "Master of Arts in Development Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      339.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-human-rights-development",
+    "name": "Master of Arts in Human Rights & Development",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      349.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-project-planning-management",
+    "name": "Master of Arts in Project Planning & Management",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      358.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-public-administration-management",
+    "name": "Master of Arts in Public Administration & Management",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      368.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-arts-in-social-work-social-administration",
+    "name": "Master of Arts in Social Work & Social Administration",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      377.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-international-relations-diplomacy",
+    "name": "Master of International Relations & Diplomacy",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      387.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-mass-communication",
+    "name": "Master of Science in Mass Communication",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      397.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "national-certificate-in-guidance-counselling",
+    "name": "National Certificate in Guidance & Counselling",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "National Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      90.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "national-certificate-in-mass-communication",
+    "name": "National Certificate in Mass Communication",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "National Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      99.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "national-certificate-in-public-administration",
+    "name": "National Certificate in Public Administration",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "National Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      109.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "phd-in-conflict-resolution-peace-studies",
+    "name": "PhD in Conflict Resolution & Peace Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      406.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-counselling-psychology",
+    "name": "PhD in Counselling Psychology",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [
+      "Couple & Family Counselling",
+      "Addiction Counselling",
+      "Mental Health & Psychotherapy",
+      "Child & Youth Counselling"
+    ],
+    "sourcePage": 1,
+    "sourceRows": [
+      416.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-development-studies",
+    "name": "PhD in Development Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      454.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-management-sciences-in-public-management",
+    "name": "PhD in Management Sciences in Public Management",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      464.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "postgraduate-diploma-in-development-studies",
+    "name": "Postgraduate Diploma in Development Studies",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      262.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "postgraduate-diploma-in-project-planning-management",
+    "name": "Postgraduate Diploma in Project Planning & Management",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      272.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "postgraduate-diploma-in-public-administration",
+    "name": "Postgraduate Diploma in Public Administration",
+    "academicUnit": "College of Humanities and Social Sciences",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      282.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "bachelor-of-agribusiness-management-entrepreneurship",
+    "name": "Bachelor of Agribusiness Management & Entrepreneurship",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1083.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-agricultural-economics",
+    "name": "Bachelor of Agricultural Economics",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1092.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-agricultural-extension-rural-innovation",
+    "name": "Bachelor of Agricultural Extension & Rural Innovation",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1102.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "diploma-in-agribusiness-management-entrepreneurship",
+    "name": "Diploma in Agribusiness Management & Entrepreneurship",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1054.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-agricultural-economics",
+    "name": "Diploma in Agricultural Economics",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1063.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-agricultural-extension-rural-innovation",
+    "name": "Diploma in Agricultural Extension & Rural Innovation",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1073.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-agribusiness-management-entrepreneurship",
+    "name": "Master of Agribusiness Management & Entrepreneurship",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1111.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-agricultural-economics",
+    "name": "Master of Agricultural Economics",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1121.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-agricultural-extension-rural-innovation",
+    "name": "Master of Agricultural Extension & Rural Innovation",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1131.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "phd-in-agriculture",
+    "name": "PhD in Agriculture",
+    "academicUnit": "School of Agricultural Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1140.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-computer-engineering",
+    "name": "Bachelor of Computer Engineering",
+    "academicUnit": "School of Engineering and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0,
+      2.5
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      876.4,
+      924.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": true,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-civil-engineering",
+    "name": "Bachelor of Science in Civil Engineering",
+    "academicUnit": "School of Engineering and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0,
+      2.5
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      886.0,
+      933.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": true,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-electrical-engineering",
+    "name": "Bachelor of Science in Electrical Engineering",
+    "academicUnit": "School of Engineering and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0,
+      2.5
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      895.5,
+      943.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": true,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-mechanical-engineering",
+    "name": "Bachelor of Science in Mechanical Engineering",
+    "academicUnit": "School of Engineering and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0,
+      2.5
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      905.1,
+      953.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": true,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-telecommunication-engineering",
+    "name": "Bachelor of Science in Telecommunication Engineering",
+    "academicUnit": "School of Engineering and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0,
+      2.5
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      914.7,
+      962.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": true,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-laws-day-evening",
+    "name": "Bachelor of Laws - (Day & Evening)",
+    "academicUnit": "School of Law",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      4.0
+    ],
+    "studyMode": "Day & Evening",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      389.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 4
+  },
+  {
+    "id": "bachelor-of-laws-weekend",
+    "name": "Bachelor of Laws - Weekend",
+    "academicUnit": "School of Law",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      4.5
+    ],
+    "studyMode": "Weekend",
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      398.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 5
+  },
+  {
+    "id": "diploma-in-law",
+    "name": "Diploma in Law",
+    "academicUnit": "School of Law",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      379.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-laws-general",
+    "name": "Master of Laws (General)",
+    "academicUnit": "School of Law",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      408.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-laws-in-banking-financial-services",
+    "name": "Master of Laws in Banking & Financial Services",
+    "academicUnit": "School of Law",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      417.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-laws-in-commercial-law",
+    "name": "Master of Laws in Commercial Law",
+    "academicUnit": "School of Law",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      427.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-laws-in-criminal-law-criminology",
+    "name": "Master of Laws in Criminal Law & Criminology",
+    "academicUnit": "School of Law",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      437.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-laws-in-intellectual-property",
+    "name": "Master of Laws in Intellectual Property",
+    "academicUnit": "School of Law",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      446.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-laws-in-international-economic-trade",
+    "name": "Master of Laws in International Economic & Trade",
+    "academicUnit": "School of Law",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      456.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-laws-in-natural-resources",
+    "name": "Master of Laws in Natural Resources",
+    "academicUnit": "School of Law",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      465.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-laws-in-public-international-law",
+    "name": "Master of Laws in Public International Law",
+    "academicUnit": "School of Law",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      475.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "phd-in-law",
+    "name": "PhD in Law",
+    "academicUnit": "School of Law",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      485.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-computer-science",
+    "name": "Bachelor of Computer Science",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      713.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-information-technology",
+    "name": "Bachelor of Information Technology",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      723.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-library-and-information-science",
+    "name": "Bachelor of Library and Information Science",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      732.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-computer-design-art-graphics",
+    "name": "Bachelor of Science in Computer Design Art & Graphics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      742.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-computer-forensics-criminal-investigations",
+    "name": "Bachelor of Science in Computer Forensics & Criminal Investigations",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      752.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-data-science",
+    "name": "Bachelor of Science in Data Science",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      761.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-digital-media-animation",
+    "name": "Bachelor of Science in Digital Media & Animation",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      771.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-mathematics",
+    "name": "Bachelor of Science in Mathematics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      780.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-statistics",
+    "name": "Bachelor of Science in Statistics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      790.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-software-engineering",
+    "name": "Bachelor of Software Engineering",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      4.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      799.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 4
+  },
+  {
+    "id": "diploma-in-computer-science",
+    "name": "Diploma in Computer Science",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      675.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-data-science-analytics",
+    "name": "Diploma in Data Science & Analytics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      684.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-information-technology",
+    "name": "Diploma in Information Technology",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      694.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "diploma-in-library-information-studies",
+    "name": "Diploma in Library & Information Studies",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      704.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-information-technology",
+    "name": "Master of Information Technology",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      819.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-applied-mathematics",
+    "name": "Master of Science in Applied Mathematics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      828.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-artificial-intelligence",
+    "name": "Master of Science in Artificial Intelligence",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      838.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-computer-forensics-criminal-investigations",
+    "name": "Master of Science in Computer Forensics & Criminal Investigations",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      847.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-computer-science",
+    "name": "Master of Science in Computer Science",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      857.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-cyber-security",
+    "name": "Master of Science in Cyber Security",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      867.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-data-science-analytics",
+    "name": "Master of Science in Data Science & Analytics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      876.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-geo-information-criminal-investigations",
+    "name": "Master of Science in Geo-Information & Criminal Investigations",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      886.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-information-systems",
+    "name": "Master of Science in Information Systems",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      895.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-information-technology",
+    "name": "Master of Science in Information Technology",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      905.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-internet-of-things",
+    "name": "Master of Science in Internet of Things",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      915.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-library-information-science",
+    "name": "Master of Science in Library & Information Science",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      924.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-mathematics",
+    "name": "Master of Science in Mathematics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [
+      "Applied Mathematics",
+      "Pure Mathematics"
+    ],
+    "sourcePage": 1,
+    "sourceRows": [
+      963.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-pure-mathematics",
+    "name": "Master of Science in Pure Mathematics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      934.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-software-engineering",
+    "name": "Master of Science in Software Engineering",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      943.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-statistics",
+    "name": "Master of Science in Statistics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      953.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "national-certificate-in-information-communication-technology",
+    "name": "National Certificate in Information & Communication Technology",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "National Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      656.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "national-certificate-in-library-information-studies",
+    "name": "National Certificate in Library & Information Studies",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "National Certificate",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      665.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "phd-in-applied-statistics",
+    "name": "PhD in Applied Statistics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      991.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-computer-science",
+    "name": "PhD in Computer Science",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1001.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-cyber-security",
+    "name": "PhD in Cyber Security",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1010.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-information-systems",
+    "name": "PhD in Information Systems",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1020.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-information-technology",
+    "name": "PhD in Information Technology",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1030.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-internet-of-things",
+    "name": "PhD in Internet of Things",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1039.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-library-and-information-science-by-research",
+    "name": "PhD in Library and Information Science (By Research)",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1049.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-management-sciences-information-systems",
+    "name": "PhD in Management Sciences: Information Systems",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1058.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-management-sciences-mis-by-research",
+    "name": "PhD in Management Sciences: MIS (By Research)",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1068.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-mathematics",
+    "name": "PhD in Mathematics",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1078.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "postgraduate-diploma-in-computer-science",
+    "name": "Postgraduate Diploma in Computer Science",
+    "academicUnit": "School of Mathematics and Computing",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      809.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  },
+  {
+    "id": "bachelor-of-science-in-chemistry",
+    "name": "Bachelor of Science in Chemistry",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      665.7
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-environmental-management",
+    "name": "Bachelor of Science in Environmental Management",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      675.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-industrial-chemistry",
+    "name": "Bachelor of Science in Industrial Chemistry",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      684.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-physics",
+    "name": "Bachelor of Science in Physics",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      694.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-science-in-wildlife-management-conservation-biology",
+    "name": "Bachelor of Science in Wildlife Management & Conservation Biology",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      704.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "diploma-in-environmental-management",
+    "name": "Diploma in Environmental Management",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      656.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-chemistry",
+    "name": "Master of Science in Chemistry",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      713.6,
+      742.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-conservation-biology-wildlife-management",
+    "name": "Master of Science in Conservation Biology & Wildlife Management",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      723.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-environmental-management",
+    "name": "Master of Science in Environmental Management",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      732.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "master-of-science-in-physics",
+    "name": "Master of Science in Physics",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      752.0
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "phd-in-chemistry",
+    "name": "PhD in Chemistry",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      761.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-environmental-science",
+    "name": "PhD in Environmental Science",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      771.2
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-physics",
+    "name": "PhD in Physics",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      780.8
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-wildlife-management-conservation-by-research",
+    "name": "PhD in Wildlife Management & Conservation (By Research)",
+    "academicUnit": "School of Natural and Applied Sciences",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      790.4
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "bachelor-of-public-health",
+    "name": "Bachelor of Public Health",
+    "academicUnit": "School of Public Health",
+    "qualification": "Bachelor’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1085.3
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "master-of-public-health",
+    "name": "Master of Public Health",
+    "academicUnit": "School of Public Health",
+    "qualification": "Master’s",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      2.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1104.5
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 2
+  },
+  {
+    "id": "phd-in-health-sciences",
+    "name": "PhD in Health Sciences",
+    "academicUnit": "School of Public Health",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1123.6
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "phd-in-public-health",
+    "name": "PhD in Public Health",
+    "academicUnit": "School of Public Health",
+    "qualification": "PhD",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      3.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1114.1
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 3
+  },
+  {
+    "id": "postgraduate-diploma-medical-in-education",
+    "name": "Postgraduate Diploma Medical in Education",
+    "academicUnit": "School of Public Health",
+    "qualification": "Postgraduate Diploma",
+    "campus": "Main Campus",
+    "universityId": "kampala-international-university",
+    "durationOptions": [
+      1.0
+    ],
+    "studyMode": null,
+    "specializations": [],
+    "sourcePage": 1,
+    "sourceRows": [
+      1094.9
+    ],
+    "outlineStatus": "pending",
+    "durationNeedsReview": false,
+    "maxYear": 1
+  }
+]
