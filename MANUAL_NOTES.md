@@ -1,8 +1,8 @@
-# Student browsing — current priority
+# Student browsing and manual publishing
 
 Homepage design: preserve the shop-style arrangement (search, horizontally scrolling round categories, featured notes and per-category shelves). Do not replace it with a large hero/class-card directory. Keep Stoic Labs branding and education labels.
 
-The current work is the STUDENT UI only: help students find their specific notes. Admin/upload development is deferred. Brochures and timetables are references for the browsing structure, not data integrations. Existing upload code is retained but is not the focus.
+Students browse notes by manually assigned categories. The admin at `/library/manage` now supports uploads and an ebook studio; see `EBOOK_STUDIO.md`. Brochures and timetables remain references for the browsing structure, not data integrations.
 
 # Manual notes organization — retained workflow
 

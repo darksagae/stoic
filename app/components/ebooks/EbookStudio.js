@@ -1,0 +1,826 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
+import { usePdf } from "./pdf";
+import PdfPage from "./PdfPage";
+import EbookReader from "./EbookReader";
+import MediaElement from "./MediaElement";
+import { DEFAULT_SETTINGS } from "@/lib/library/ebook-schema";
+import "./ebooks.css";
+async function api(url, options = {}) {
+  const r = await fetch(url, options);
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error || "Action failed.");
+  return d;
+}
+export default function EbookStudio({ id }) {
+  const [record, setRecord] = useState(null),
+    [config, setConfig] = useState(null),
+    [key, setKey] = useState(""),
+    [auth, setAuth] = useState(null),
+    [error, setError] = useState(""),
+    [message, setMessage] = useState(""),
+    [busy, setBusy] = useState(false),
+    [dirty, setDirty] = useState(false),
+    [page, setPage] = useState(1),
+    [selected, setSelected] = useState(""),
+    [preview, setPreview] = useState(false),
+    [tab, setTab] = useState("Elements"),
+    [history, setHistory] = useState([]),
+    [future, setFuture] = useState([]);
+  const stage = useRef(null),
+    drag = useRef(null),
+    configRef = useRef(config);
+  configRef.current = config;
+  const { doc, error: pdfError } = usePdf(
+    auth ? `/api/library/ebooks/${id}/file?draft=1` : null,
+  );
+  async function load() {
+    const r = await api(`/api/library/admin/ebooks/${id}`);
+    setRecord(r);
+    setConfig(r.draft);
+    setHistory([]);
+    setFuture([]);
+    setDirty(false);
+  }
+  useEffect(() => {
+    api("/api/library/admin/session")
+      .then(async (s) => {
+        setAuth(s.authenticated);
+        if (s.authenticated) await load();
+      })
+      .catch((e) => setError(e.message));
+  }, [id]);
+  useEffect(() => {
+    if (!dirty) return;
+    const warn = (e) => {
+      e.preventDefault();
+      e.returnValue = "";
+    };
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [dirty]);
+  useEffect(() => {
+    if (doc && config && config.pageCount !== doc.numPages) {
+      setConfig((c) => ({ ...c, pageCount: doc.numPages }));
+      setDirty(true);
+    }
+  }, [doc, config?.pageCount]);
+  function change(next, remember = true) {
+    if (remember) {
+      setHistory((h) => [...h.slice(-29), configRef.current]);
+      setFuture([]);
+    }
+    setConfig(next);
+    setDirty(true);
+    setMessage("");
+  }
+  function patch(p) {
+    change({ ...configRef.current, ...p });
+  }
+  function elementPatch(p, remember = true) {
+    const c = configRef.current;
+    change(
+      {
+        ...c,
+        overlays: c.overlays.map((o) =>
+          o.id === selected ? { ...o, ...p } : o,
+        ),
+      },
+      remember,
+    );
+  }
+  function undo() {
+    if (!history.length) return;
+    const old = history.at(-1);
+    setFuture((f) => [configRef.current, ...f]);
+    setConfig(old);
+    setHistory((h) => h.slice(0, -1));
+    setDirty(true);
+  }
+  function redo() {
+    if (!future.length) return;
+    setHistory((h) => [...h, configRef.current]);
+    setConfig(future[0]);
+    setFuture((f) => f.slice(1));
+    setDirty(true);
+  }
+  async function action(fn) {
+    setBusy(true);
+    setError("");
+    setMessage("");
+    try {
+      await fn();
+    } catch (e) {
+      setError(e.message);
+    } finally {
+      setBusy(false);
+    }
+  }
+  async function save(publish = false) {
+    if (!doc) throw new Error("Wait for the PDF to open before saving.");
+    const c = { ...configRef.current, pageCount: doc.numPages };
+    const r = await api(`/api/library/admin/ebooks/${id}`, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        fileId: record.resource.fileId,
+        revision: record.revision,
+        config: c,
+        publish,
+      }),
+    });
+    setRecord(r);
+    setConfig(r.draft);
+    setDirty(false);
+    setMessage(
+      publish
+        ? "Interactive ebook published. Students can open it from the note page."
+        : "Draft saved. The published ebook is unchanged.",
+    );
+  }
+  function add(kind) {
+    const item = {
+      id: crypto.randomUUID(),
+      kind,
+      page,
+      label: kind === "text" ? "Study note" : `New ${kind}`,
+      text: kind === "text" ? "Write your note here." : "",
+      url: "",
+      assetId: "",
+      x: 10,
+      y: 10,
+      width: kind === "link" ? 45 : 65,
+      height: kind === "link" ? 10 : kind === "audio" ? 15 : 30,
+    };
+    patch({ overlays: [...config.overlays, item] });
+    setSelected(item.id);
+    setTab("Elements");
+  }
+  const item = config?.overlays.find((o) => o.id === selected);
+  async function upload(file) {
+    if (!file || !item) return;
+    const form = new FormData();
+    form.set("file", file);
+    const asset = await api("/api/library/admin/assets", {
+      method: "POST",
+      body: form,
+    });
+    if (asset.kind !== item.kind)
+      throw new Error(`Upload a ${item.kind} file for this element.`);
+    elementPatch({ assetId: asset.id, url: "", label: asset.name });
+    setMessage(
+      "Media uploaded. Save your draft before testing it in the reader.",
+    );
+  }
+  function startDrag(e, o) {
+    if (busy || e.button !== 0) return;
+    e.preventDefault();
+    setSelected(o.id);
+    const rect = stage.current.getBoundingClientRect();
+    drag.current = { id: o.id, x: e.clientX, y: e.clientY, old: o, rect };
+    setHistory((h) => [...h.slice(-29), configRef.current]);
+    setFuture([]);
+    e.currentTarget.setPointerCapture(e.pointerId);
+  }
+  function moveDrag(e) {
+    if (!drag.current) return;
+    const d = drag.current,
+      c = configRef.current;
+    const x = Math.min(
+      Math.min(95, 100 - d.old.width),
+      Math.max(0, d.old.x + ((e.clientX - d.x) / d.rect.width) * 100),
+    );
+    const y = Math.min(
+      Math.min(95, 100 - d.old.height),
+      Math.max(0, d.old.y + ((e.clientY - d.y) / d.rect.height) * 100),
+    );
+    change(
+      {
+        ...c,
+        overlays: c.overlays.map((o) =>
+          o.id === d.id
+            ? { ...o, x: Math.round(x * 10) / 10, y: Math.round(y * 10) / 10 }
+            : o,
+        ),
+      },
+      false,
+    );
+  }
+  if (auth === null) return <p role="status">Checking sign-in…</p>;
+  if (!auth)
+    return (
+      <section className="ebook-login">
+        <h1>Ebook studio</h1>
+        <p>Sign in with your operator key to upload and edit ebooks.</p>
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            action(async () => {
+              await api("/api/library/admin/session", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ key }),
+              });
+              setKey("");
+              setAuth(true);
+              await load();
+            });
+          }}
+        >
+          <label>
+            Operator key
+            <input
+              type="password"
+              autoComplete="current-password"
+              required
+              value={key}
+              onChange={(e) => setKey(e.target.value)}
+            />
+          </label>
+          <button disabled={busy}>Sign in</button>
+        </form>
+        {error && <p role="alert">{error}</p>}
+      </section>
+    );
+  if (!config) return <p role="alert">{error || "Opening studio…"}</p>;
+  return (
+    <div className="ebook-studio">
+      <header className="ebook-studio-header">
+        <div>
+          <Link
+            href="/library/manage"
+            onClick={(e) => {
+              if (
+                dirty &&
+                !window.confirm("Leave without saving your ebook changes?")
+              )
+                e.preventDefault();
+            }}
+          >
+            ← All notes & uploads
+          </Link>
+          <span className="ebook-kicker">STOIC LABS / EBOOK STUDIO</span>
+          <h1>{record.resource.title}</h1>
+          <p>
+            {dirty ? "Unsaved changes" : `Saved revision ${record.revision}`} ·{" "}
+            {record.published ? "Published reader available" : "Draft reader"}
+          </p>
+        </div>
+        <div className="ebook-studio-actions">
+          <button disabled={!history.length || busy} onClick={undo}>
+            Undo
+          </button>
+          <button disabled={!future.length || busy} onClick={redo}>
+            Redo
+          </button>
+          <button
+            disabled={busy || !doc}
+            onClick={() =>
+              action(async () => {
+                await save();
+                setPreview(!preview);
+              })
+            }
+          >
+            {preview ? "Back to editor" : "Save & preview"}
+          </button>
+          <button disabled={busy || !doc} onClick={() => action(() => save())}>
+            Save draft
+          </button>
+          <button
+            className="ebook-primary"
+            disabled={busy || !doc}
+            onClick={() => action(() => save(true))}
+          >
+            Publish ebook
+          </button>
+        </div>
+      </header>
+      {(error || pdfError) && (
+        <p className="ebook-error" role="alert">
+          {error || pdfError}
+        </p>
+      )}
+      {message && (
+        <p className="ebook-success" role="status">
+          {message}
+        </p>
+      )}
+      {busy && <p role="status">Saving…</p>}
+      {preview ? (
+        <>
+          <p className="ebook-notice">
+            Saved draft preview. Test your media panels, page turns and chapters
+            here.
+          </p>
+          <EbookReader
+            key={record.revision}
+            book={{ id, title: record.resource.title, ...record.draft }}
+            draft
+          />
+        </>
+      ) : (
+        <fieldset className="ebook-workspace" disabled={busy}>
+          <aside className="ebook-sidebar">
+            <h2>Pages</h2>
+            <label>
+              Current page
+              <select
+                value={page}
+                onChange={(e) => {
+                  setPage(Number(e.target.value));
+                  setSelected("");
+                }}
+              >
+                {Array.from({ length: doc?.numPages || 1 }, (_, i) => (
+                  <option key={i} value={i + 1}>
+                    Page {i + 1}
+                    {config.overlays.some((o) => o.page === i + 1)
+                      ? " · interactive"
+                      : ""}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <p>{doc ? `${doc.numPages} pages` : "Loading PDF…"}</p>
+            <div className="ebook-page-buttons">
+              {Array.from({ length: doc?.numPages || 0 }, (_, i) => (
+                <button
+                  key={i}
+                  className={page === i + 1 ? "active" : ""}
+                  onClick={() => {
+                    setPage(i + 1);
+                    setSelected("");
+                  }}
+                  aria-label={`Edit page ${i + 1}`}
+                >
+                  {i + 1}
+                  {config.overlays.some((o) => o.page === i + 1) && <i />}
+                </button>
+              ))}
+            </div>
+            <p className="ebook-help">
+              Add content over the PDF. Drag a panel to position it, or enter
+              exact percentages in the inspector.
+            </p>
+          </aside>
+          <section className="ebook-editor">
+            <div className="ebook-add-toolbar" aria-label="Add page content">
+              {["video", "audio", "image", "link", "text"].map((k) => (
+                <button key={k} disabled={!doc || busy} onClick={() => add(k)}>
+                  + {k[0].toUpperCase() + k.slice(1)}
+                </button>
+              ))}
+            </div>
+            <div className="ebook-editor-scroll">
+              <div className="ebook-edit-page" ref={stage}>
+                {doc && <PdfPage doc={doc} number={page} />}{" "}
+                {!doc && <p>Opening PDF…</p>}
+                {config.overlays
+                  .filter((o) => o.page === page)
+                  .map((o) => (
+                    <div
+                      key={o.id}
+                      tabIndex={0}
+                      role="button"
+                      aria-label={`Select ${o.label}`}
+                      aria-pressed={o.id === selected}
+                      className={`ebook-overlay ebook-edit-element${o.id === selected ? " selected" : ""}`}
+                      style={{
+                        left: `${o.x}%`,
+                        top: `${o.y}%`,
+                        width: `${o.width}%`,
+                        height: `${o.height}%`,
+                      }}
+                      onClick={() => setSelected(o.id)}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          setSelected(o.id);
+                        }
+                      }}
+                      onPointerDown={(e) => startDrag(e, o)}
+                      onPointerMove={moveDrag}
+                      onPointerUp={() => {
+                        drag.current = null;
+                      }}
+                      onPointerCancel={() => {
+                        drag.current = null;
+                      }}
+                    >
+                      <MediaElement item={o} editing />
+                    </div>
+                  ))}
+              </div>
+            </div>
+            <div className="ebook-editor-pagination">
+              <button
+                disabled={page <= 1}
+                onClick={() => {
+                  setPage(page - 1);
+                  setSelected("");
+                }}
+              >
+                ← Previous
+              </button>
+              <span>
+                Page {page} of {doc?.numPages || "…"}
+              </span>
+              <button
+                disabled={!doc || page >= doc.numPages}
+                onClick={() => {
+                  setPage(page + 1);
+                  setSelected("");
+                }}
+              >
+                Next →
+              </button>
+            </div>
+          </section>
+          <aside className="ebook-inspector">
+            <div className="ebook-inspector-tabs">
+              {["Elements", "Chapters", "Settings"].map((t) => (
+                <button
+                  key={t}
+                  className={tab === t ? "active" : ""}
+                  onClick={() => setTab(t)}
+                >
+                  {t}
+                </button>
+              ))}
+            </div>
+            {tab === "Elements" && (
+              <>
+                <h2>Page {page} elements</h2>
+                <div className="ebook-element-list">
+                  {config.overlays
+                    .filter((o) => o.page === page)
+                    .map((o) => (
+                      <button
+                        className={selected === o.id ? "active" : ""}
+                        key={o.id}
+                        onClick={() => setSelected(o.id)}
+                      >
+                        {o.kind} · {o.label}
+                      </button>
+                    ))}
+                </div>
+                {!item ? (
+                  <p className="ebook-help">
+                    Choose + Video, Audio, Image, Link or Text above the page,
+                    then select it to edit.
+                  </p>
+                ) : (
+                  <div className="ebook-fields">
+                    <h3>
+                      {item.kind[0].toUpperCase() + item.kind.slice(1)} element
+                    </h3>
+                    <label>
+                      Label / accessible description
+                      <input
+                        maxLength={180}
+                        value={item.label}
+                        onChange={(e) =>
+                          elementPatch({ label: e.target.value })
+                        }
+                      />
+                    </label>
+                    {item.kind === "text" ? (
+                      <label>
+                        Text
+                        <textarea
+                          aria-label="Text"
+                          maxLength={2000}
+                          value={item.text}
+                          onChange={(e) =>
+                            elementPatch({ text: e.target.value })
+                          }
+                        />
+                      </label>
+                    ) : (
+                      <>
+                        <label>
+                          {item.kind === "video"
+                            ? "YouTube, Vimeo or direct video HTTPS URL"
+                            : item.kind === "link"
+                              ? "Destination HTTPS URL"
+                              : "Media HTTPS URL"}
+                          <input
+                            type="url"
+                            value={item.url}
+                            placeholder="https://…"
+                            onChange={(e) =>
+                              elementPatch({ url: e.target.value, assetId: "" })
+                            }
+                          />
+                        </label>
+                        {item.kind !== "link" && (
+                          <label>
+                            Or upload {item.kind}
+                            <input
+                              type="file"
+                              disabled={busy}
+                              accept={
+                                item.kind === "image"
+                                  ? ".png,.jpg,.jpeg,.webp"
+                                  : item.kind === "audio"
+                                    ? ".mp3"
+                                    : ".mp4,.webm"
+                              }
+                              onChange={(e) => {
+                                const f = e.target.files[0];
+                                action(() => upload(f));
+                                e.target.value = "";
+                              }}
+                            />
+                            {item.assetId && (
+                              <small>Uploaded media selected ✓</small>
+                            )}
+                          </label>
+                        )}
+                      </>
+                    )}
+                    <div className="ebook-geometry">
+                      {["x", "y", "width", "height"].map((k) => (
+                        <label key={k}>
+                          {
+                            {
+                              x: "Left",
+                              y: "Top",
+                              width: "Width",
+                              height: "Height",
+                            }[k]
+                          }{" "}
+                          %
+                          <input
+                            type="number"
+                            min={k === "width" ? 5 : k === "height" ? 3 : 0}
+                            max={k === "x" || k === "y" ? 95 : 100}
+                            step="0.5"
+                            value={item[k]}
+                            onChange={(e) => {
+                              const n = Number(e.target.value);
+                              if (!Number.isFinite(n)) return;
+                              let p = {
+                                [k]: Math.max(
+                                  k === "width" ? 5 : k === "height" ? 3 : 0,
+                                  Math.min(100, n),
+                                ),
+                              };
+                              if (k === "x")
+                                p.x = Math.min(95, p.x, 100 - item.width);
+                              if (k === "y")
+                                p.y = Math.min(95, p.y, 100 - item.height);
+                              if (k === "width")
+                                p.width = Math.min(p.width, 100 - item.x);
+                              if (k === "height")
+                                p.height = Math.min(p.height, 100 - item.y);
+                              elementPatch(p);
+                            }}
+                          />
+                        </label>
+                      ))}
+                    </div>
+                    <label>
+                      Move to page
+                      <select
+                        value={item.page}
+                        onChange={(e) => {
+                          const n = Number(e.target.value);
+                          elementPatch({ page: n });
+                          setPage(n);
+                        }}
+                      >
+                        {Array.from({ length: doc?.numPages || 1 }, (_, i) => (
+                          <option key={i} value={i + 1}>
+                            Page {i + 1}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    <div className="ebook-inline-buttons">
+                      <button
+                        onClick={() => {
+                          const copy = {
+                            ...item,
+                            id: crypto.randomUUID(),
+                            x: Math.min(100 - item.width, item.x + 3),
+                            y: Math.min(100 - item.height, item.y + 3),
+                          };
+                          patch({ overlays: [...config.overlays, copy] });
+                          setSelected(copy.id);
+                        }}
+                      >
+                        Duplicate
+                      </button>
+                      <button
+                        className="ebook-danger"
+                        onClick={() => {
+                          patch({
+                            overlays: config.overlays.filter(
+                              (o) => o.id !== selected,
+                            ),
+                          });
+                          setSelected("");
+                        }}
+                      >
+                        Delete
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </>
+            )}
+            {tab === "Chapters" && (
+              <div className="ebook-fields">
+                <h2>Table of contents</h2>
+                <p className="ebook-help">
+                  Students can jump straight to a chapter in Pages & chapters.
+                </p>
+                {config.contents.map((c, i) => (
+                  <fieldset key={i}>
+                    <label>
+                      Chapter title
+                      <input
+                        maxLength={120}
+                        value={c.title}
+                        onChange={(e) =>
+                          patch({
+                            contents: config.contents.map((v, j) =>
+                              j === i ? { ...v, title: e.target.value } : v,
+                            ),
+                          })
+                        }
+                      />
+                    </label>
+                    <label>
+                      Page
+                      <input
+                        type="number"
+                        min="1"
+                        max={doc?.numPages || 1}
+                        value={c.page}
+                        onChange={(e) =>
+                          patch({
+                            contents: config.contents.map((v, j) =>
+                              j === i
+                                ? { ...v, page: Number(e.target.value) }
+                                : v,
+                            ),
+                          })
+                        }
+                      />
+                    </label>
+                    <button
+                      onClick={() =>
+                        patch({
+                          contents: config.contents.filter((_, j) => j !== i),
+                        })
+                      }
+                    >
+                      Remove chapter
+                    </button>
+                  </fieldset>
+                ))}
+                <button
+                  disabled={config.contents.length >= 100}
+                  onClick={() =>
+                    patch({
+                      contents: [
+                        ...config.contents,
+                        {
+                          title: `Chapter ${config.contents.length + 1}`,
+                          page,
+                        },
+                      ],
+                    })
+                  }
+                >
+                  + Add chapter
+                </button>
+              </div>
+            )}
+            {tab === "Settings" && (
+              <div className="ebook-fields">
+                <h2>Reader settings</h2>
+                <label>
+                  Background
+                  <input
+                    type="color"
+                    value={config.settings.background}
+                    onChange={(e) =>
+                      patch({
+                        settings: {
+                          ...config.settings,
+                          background: e.target.value,
+                        },
+                      })
+                    }
+                  />
+                </label>
+                <label>
+                  Page-turn speed (ms)
+                  <input
+                    type="number"
+                    min="200"
+                    max="1500"
+                    step="50"
+                    value={config.settings.pageTurnMs}
+                    onChange={(e) =>
+                      patch({
+                        settings: {
+                          ...config.settings,
+                          pageTurnMs: Number(e.target.value),
+                        },
+                      })
+                    }
+                  />
+                </label>
+                <label>
+                  Arrow & swipe direction
+                  <select
+                    value={config.settings.direction}
+                    onChange={(e) =>
+                      patch({
+                        settings: {
+                          ...config.settings,
+                          direction: e.target.value,
+                        },
+                      })
+                    }
+                  >
+                    <option value="ltr">Left to right</option>
+                    <option value="rtl">Right to left</option>
+                  </select>
+                </label>
+                {[
+                  ["hardCover", "Hard covers"],
+                  ["showDownload", "Show Open PDF button"],
+                  ["showThumbnails", "Show page & chapter navigation"],
+                ].map(([k, label]) => (
+                  <label className="ebook-checkbox" key={k}>
+                    <input
+                      type="checkbox"
+                      checked={config.settings[k]}
+                      onChange={(e) =>
+                        patch({
+                          settings: {
+                            ...config.settings,
+                            [k]: e.target.checked,
+                          },
+                        })
+                      }
+                    />
+                    {label}
+                  </label>
+                ))}
+                <button
+                  onClick={() => patch({ settings: { ...DEFAULT_SETTINGS } })}
+                >
+                  Reset reader settings
+                </button>
+                <p className="ebook-help">
+                  Hiding the PDF button changes the toolbar; it does not prevent
+                  copying or downloading the underlying PDF.
+                </p>
+              </div>
+            )}
+          </aside>
+        </fieldset>
+      )}
+      <footer className="ebook-studio-footer">
+        <p>
+          The PDF stays unchanged. Interactive content appears in the Stoic
+          reader, not in the downloaded PDF.
+        </p>
+        {record.published && (
+          <>
+            <Link href={`/library/ebooks/${id}`} target="_blank">
+              Open published ebook ↗
+            </Link>
+            <button
+              className="ebook-danger"
+              disabled={busy}
+              onClick={() =>
+                action(async () => {
+                  const r = await api(`/api/library/admin/ebooks/${id}`, {
+                    method: "DELETE",
+                    headers: { "Content-Type": "application/json" },
+                    body: "{}",
+                  });
+                  setRecord(r);
+                  setMessage(
+                    "Interactive ebook unpublished. The original note remains available.",
+                  );
+                })
+              }
+            >
+              Unpublish reader
+            </button>
+          </>
+        )}
+      </footer>
+    </div>
+  );
+}

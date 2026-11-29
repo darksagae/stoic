@@ -39,6 +39,7 @@ export default function MenuDrawer({ open, onClose }) {
           <Link href="/" onClick={onClose}>Browse classes</Link>
           <Link href="/library" onClick={onClose}>Search learning library</Link>
           <Link href="/flipbook" onClick={onClose}>Try the flipbook reader</Link>
+          <Link href="/library/manage" onClick={onClose}>Admin · notes & ebooks</Link>
           <Link href="/library/saved" onClick={onClose}>My library</Link>
           <Link href="/library/request" onClick={onClose}>Request material</Link>
         </div>

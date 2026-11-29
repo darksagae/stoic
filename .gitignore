@@ -31,3 +31,6 @@ preview*.png
 
 # Environment secrets
 .env*
+
+# Recreated by npm postinstall
+/public/vendor/pdf/
