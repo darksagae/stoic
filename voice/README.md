@@ -53,3 +53,11 @@ For longer chapters, save plain UTF-8 text as `chapter.txt` and run:
 The terminal workflow splits long input into short chunks and writes audio incrementally. For teacher/learner conversations, make a separate file for each speaker, select a consistent voice for each, and combine clips in Audacity or another audio editor. The existing project renderer automates multi-role clips from `voice/projects/cell-city.json`. The local form makes one voice per recording; it does not currently edit dialogue timelines.
 
 CPU audition results: all 28 English presets passed nonempty/finite waveform checks and produced playable WAVs. The installed voice bank contains 54 presets across languages; the other 26 have not been tested here. Do not describe speaker IDs in Dia/CSM or prompting variations as extra verified stock voices. Human-like quality and accent preference require listening. These are AI-generated voices, not human recordings.
+
+## Teaching-style auditions for every English voice
+
+```sh
+OMP_NUM_THREADS=4 .local/voice-envs/kokoro/bin/python scripts/generate-teaching-auditions.py --out .local/teaching-auditions
+```
+
+This generates all 28 English presets with four rotating Biology teaching scripts: a hook, an everyday analogy, thinking pauses and a student challenge. It writes individual WAV/MP3 recordings, exact TXT scripts, timing/hash metadata, a self-contained listening/download gallery, and a ZIP alongside the output directory. No API credits are used. Questions and pacing come from the scripts and editing; Kokoro does not reliably provide fine-grained emotional acting from instructions. Listen to compare warmth, pronunciation, accent and expression before selecting the cast. The generator requires the Kokoro setup and ffmpeg/ffprobe. It regenerates all auditions when rerun.
