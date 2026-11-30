@@ -3,8 +3,10 @@ import { useEffect, useRef, useState } from "react";
 export default function PdfPage({ doc, number, active = true }) {
   const canvas = useRef(null);
   const [error, setError] = useState(false);
+  const [image, setImage] = useState("");
   useEffect(() => {
     if (!doc) return;
+    setImage("");
     if (!active) {
       if (canvas.current) {
         canvas.current.width = 1;
@@ -45,6 +47,8 @@ export default function PdfPage({ doc, number, active = true }) {
           ],
         });
         await task.promise;
+        // page-flip clones page DOM during turns; image pixels survive cloning, canvas pixels do not.
+        if (!disposed) setImage(c.toDataURL("image/png"));
       } catch (e) {
         if (!disposed && e.name !== "RenderingCancelledException")
           setError(true);
@@ -62,12 +66,23 @@ export default function PdfPage({ doc, number, active = true }) {
           Page {number} could not render. Try the PDF view.
         </p>
       ) : (
-        <canvas
-          ref={canvas}
-          className="ebook-canvas"
-          aria-label={`PDF page ${number}`}
-          role="img"
-        />
+        <>
+          <canvas
+            style={{ display: image ? "none" : undefined }}
+            ref={canvas}
+            className="ebook-canvas"
+            aria-label={`PDF page ${number}`}
+            role="img"
+          />
+          {image && (
+            <img
+              className="ebook-canvas"
+              src={image}
+              alt={`PDF page ${number}`}
+              draggable={false}
+            />
+          )}
+        </>
       )}
     </>
   );

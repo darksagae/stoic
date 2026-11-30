@@ -60,8 +60,10 @@ export default function EbookReader({ book, draft = false }) {
             ? 1
             : settings.pageTurnMs,
           mobileScrollSupport: false,
-          disableFlipByClick: true,
-          useMouseEvents: false,
+          disableFlipByClick: false,
+          showPageCorners: true,
+          clickEventForward: true,
+          useMouseEvents: true,
           startPage: Math.min(page, doc.numPages - 1),
           maxShadowOpacity: 0.25,
         });
@@ -118,6 +120,12 @@ export default function EbookReader({ book, draft = false }) {
             .map((o) => (
               <div
                 key={o.id}
+                ref={(node) => {
+                  if (!node) return;
+                  // Stop native page-flip listeners before media controls reach the book wrapper.
+                  node.onmousedown = (event) => event.stopPropagation();
+                  node.ontouchstart = (event) => event.stopPropagation();
+                }}
                 className="ebook-overlay"
                 style={{
                   left: `${o.x}%`,
@@ -221,12 +229,39 @@ export default function EbookReader({ book, draft = false }) {
               }
             }}
             onTouchStart={(e) => {
-              if (e.target.closest("button,a,iframe,video,audio,input")) return;
+              if (
+                e.target.closest(
+                  ".ebook-overlay,button,a,iframe,video,audio,input",
+                )
+              )
+                return;
               shell.current.touchX = e.touches[0].clientX;
+              shell.current.touchY = e.touches[0].clientY;
+              shell.current.touchAt = Date.now();
             }}
             onTouchEnd={(e) => {
               const start = shell.current.touchX;
               shell.current.touchX = null;
+              if (!plain) {
+                const touch = e.changedTouches[0];
+                const target = e.target.closest(".ebook-flip-page");
+                // The page-flip library handles swipes and held drags; handle quick taps here.
+                if (
+                  start != null &&
+                  target &&
+                  !e.target.closest(".ebook-overlay") &&
+                  Date.now() - shell.current.touchAt < 230 &&
+                  Math.abs(touch.clientX - start) < 10 &&
+                  Math.abs(touch.clientY - shell.current.touchY) < 10
+                ) {
+                  const rect = target.getBoundingClientRect();
+                  turn(
+                    (touch.clientX > rect.x + rect.width / 2 ? 1 : -1) *
+                      (settings.direction === "rtl" ? -1 : 1),
+                  );
+                }
+                return;
+              }
               if (
                 start != null &&
                 Math.abs(e.changedTouches[0].clientX - start) > 45
@@ -288,8 +323,9 @@ export default function EbookReader({ book, draft = false }) {
             </button>
           </div>
           <p className="ebook-reader-hint">
-            Use the arrows or swipe to turn. Select a media panel to load it.
-            External media connects to its provider only when selected.
+            Click a page corner, drag a page, swipe, or use the arrows to turn.
+            Select a media panel to load it. External media connects to its
+            provider only when selected.
           </p>
         </>
       )}
