@@ -22,7 +22,7 @@ Use Node 24. For development run `npm ci`, `npm run library:admin`, then `npm ru
 
 For a persistent Node deployment, securely configure `ADMIN_API_SECRET` and `LIBRARY_DATA_DIR` pointing to a durable writable volume. Back up the entire data directory (SQLite database and WAL together with files/ and media/) using a consistent snapshot/SQLite backup. All app instances must use one consistent database and media store; this implementation is designed for a single Node server with a persistent disk, not distributed serverless functions. Session cookies are HTTP-only, same-site and secure on HTTPS.
 
-**Vercel remains a read-only student preview.** It does not provide this implementation's durable SQLite/media volume. Do not switch off preview mode to store uploads in an ephemeral serverless filesystem. A production Vercel admin needs a shared database and private object storage adapter before uploads can be enabled. No account, database or bucket has been provisioned by this change.
+**Vercel serves a read-only published catalogue.** The explicitly packaged Senior One Biology ebook is available from the homepage and Senior 1 → Biology; local uploads do not transfer automatically with the source code. It does not provide this implementation's durable SQLite/media volume. Do not switch off preview mode to store uploads in an ephemeral serverless filesystem. A production Vercel admin needs a shared database and private object storage adapter before uploads can be enabled. No account, database or bucket has been provisioned by this change.
 
 ## Validation
 

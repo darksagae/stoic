@@ -23,9 +23,9 @@ npm run build
 
 ## Vercel student preview
 
-Import this repository into Vercel with **Next.js**, root directory `./`, Node.js **24.x**, install command `npm ci`, and build command `npm run build`. No credentials, university connection or database are required for this UI preview.
+Import this repository into Vercel with **Next.js**, root directory `./`, Node.js **24.x**, install command `npm ci`, and build command `npm run build`. No credentials, university connection or database are required for the read-only student site. The deployed snapshot includes the published Senior One Biology ebook.
 
-On Vercel the student preview is read-only: the catalogue is empty until later content/storage work, admin sign-in is visible but write operations are disabled, and requests do not accept submissions. Local SQLite files, operator keys, uploads and environment files are excluded from deployments.
+On Vercel the student preview is read-only: the catalogue serves explicitly packaged published ebooks, admin sign-in is visible but write operations are disabled, and requests do not accept submissions. Local SQLite files, operator keys, uploads and environment files are excluded from deployments.
 
 The website includes only Stoic Labs branding, education categories and the provided programme reference list. There are no inherited shop products, customer/order records, payment/tracking integrations, contact details or product images.
 
@@ -34,3 +34,7 @@ See `MANUAL_NOTES.md` for the intended manual organization and `VERCEL_DEPLOYMEN
 ## Flipbook example
 
 Open `/flipbook` to try an eight-page Science reader with page-turn animation, swipe/keyboard controls, a page picker, full-screen mode and a standard text view. This is an original sample, separate from real notes; real PDF ebooks are managed separately through the ebook studio.
+
+## Packaged Biology ebook
+
+The provided 26-page Senior One Biology PDF and its 15 chapter shortcuts are included in `public/ebooks/senior-one-biology.pdf` and `lib/library/published-catalogue.json`. Vercel reads this curated published snapshot without SQLite; it appears on the homepage and under Senior 1 → Biology. Uploads created only in local `.local` storage are not automatically included in a deployment. Live admin uploads still require persistent database and private media storage.

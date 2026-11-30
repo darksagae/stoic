@@ -7,6 +7,7 @@ export async function GET(request, { params }) {
   const resource = get('resources', (await params).id);
   if (!resource || resource.status !== 'Published') return new Response('Resource not found.', { status: 404 });
   const file = get('files', resource.fileId); if (!file) return new Response('File unavailable.', { status: 404 });
+  if (file.publicUrl) return new Response(null, { status: 307, headers: { Location: file.publicUrl, 'Cache-Control': 'no-store' } });
   try {
     const bytes = await readFile(join(libraryRoot(), 'files', file.sha256 + '.pdf'));
     const disposition = new URL(request.url).searchParams.get('download') === '1' ? 'attachment' : 'inline';

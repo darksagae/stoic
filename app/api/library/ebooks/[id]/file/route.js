@@ -16,6 +16,7 @@ export async function GET(request, { params }) {
   if (!book) return new Response("Ebook not found.", { status: 404 });
   const file = get("files", book.fileId);
   if (!file) return new Response("PDF not found.", { status: 404 });
+  if (file.publicUrl) return new Response(null, { status: 307, headers: { Location: file.publicUrl, 'Cache-Control': 'no-store' } });
   try {
     const bytes = await readFile(
       join(libraryRoot(), "files", file.sha256 + ".pdf"),

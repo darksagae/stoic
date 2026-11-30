@@ -1,0 +1,215 @@
+{
+  "resources": [
+    {
+      "title": "Senior One Biology — Notes & Activities",
+      "description": "26-page biology handout covering cells, microscopy, classification, kingdoms and viruses, with exercises and an activity of integration. Original pages and attribution preserved.",
+      "author": "Foozi Silagi (credited in the original handout)",
+      "type": "Notes",
+      "academicYear": "",
+      "pages": 26,
+      "fileId": "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4",
+      "placementIds": [],
+      "schoolTags": [
+        {
+          "classSlug": "senior-1",
+          "subject": "Biology"
+        }
+      ],
+      "topics": [
+        "Cell biology",
+        "Microscopes",
+        "Classification",
+        "Kingdoms",
+        "Viruses"
+      ],
+      "rightsConfirmed": true,
+      "applicabilityReviewed": true,
+      "status": "Published",
+      "manualOrganization": {
+        "context": "school",
+        "programmeId": "",
+        "classSlug": "senior-1",
+        "subject": "Biology",
+        "courseTitle": "",
+        "courseCode": "",
+        "year": "",
+        "period": ""
+      },
+      "id": "55bb2e41-374b-45e5-8e1f-25bb768a522d",
+      "version": 2,
+      "createdAt": "2026-11-29T23:49:11.172Z",
+      "updatedAt": "2026-11-29T23:56:34.617Z",
+      "priceUgx": 0
+    }
+  ],
+  "files": [
+    {
+      "id": "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4",
+      "sha256": "a53b6136aee8d69acbaf8689eafcf8cf7eabbe1b187ae173a2389a86d94e2b61",
+      "size": 1292417,
+      "name": "Senior One Biology — original notes.pdf",
+      "mime": "application/pdf",
+      "createdAt": "2026-11-29T23:49:11.027Z",
+      "publicUrl": "/ebooks/senior-one-biology.pdf"
+    }
+  ],
+  "ebooks": [
+    {
+      "id": "55bb2e41-374b-45e5-8e1f-25bb768a522d",
+      "revision": 3,
+      "draft": {
+        "pageCount": 26,
+        "settings": {
+          "background": "#edf1eb",
+          "pageTurnMs": 750,
+          "hardCover": true,
+          "showDownload": true,
+          "showThumbnails": true,
+          "direction": "ltr"
+        },
+        "overlays": [],
+        "contents": [
+          {
+            "title": "Exercises & activity of integration",
+            "page": 1
+          },
+          {
+            "title": "Cell biology & cell structure",
+            "page": 2
+          },
+          {
+            "title": "Cellular organization",
+            "page": 3
+          },
+          {
+            "title": "Specialized cells",
+            "page": 5
+          },
+          {
+            "title": "Microscopes",
+            "page": 6
+          },
+          {
+            "title": "Magnification",
+            "page": 7
+          },
+          {
+            "title": "Classification",
+            "page": 9
+          },
+          {
+            "title": "The five kingdoms · Monera",
+            "page": 12
+          },
+          {
+            "title": "Protoctista",
+            "page": 13
+          },
+          {
+            "title": "Fungi",
+            "page": 15
+          },
+          {
+            "title": "Plantae",
+            "page": 16
+          },
+          {
+            "title": "Animalia",
+            "page": 17
+          },
+          {
+            "title": "Arthropods",
+            "page": 20
+          },
+          {
+            "title": "Chordates",
+            "page": 21
+          },
+          {
+            "title": "Viruses",
+            "page": 24
+          }
+        ],
+        "fileId": "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4",
+        "publishedAt": "2026-11-29T23:56:34.676Z"
+      },
+      "published": {
+        "pageCount": 26,
+        "settings": {
+          "background": "#edf1eb",
+          "pageTurnMs": 750,
+          "hardCover": true,
+          "showDownload": true,
+          "showThumbnails": true,
+          "direction": "ltr"
+        },
+        "overlays": [],
+        "contents": [
+          {
+            "title": "Exercises & activity of integration",
+            "page": 1
+          },
+          {
+            "title": "Cell biology & cell structure",
+            "page": 2
+          },
+          {
+            "title": "Cellular organization",
+            "page": 3
+          },
+          {
+            "title": "Specialized cells",
+            "page": 5
+          },
+          {
+            "title": "Microscopes",
+            "page": 6
+          },
+          {
+            "title": "Magnification",
+            "page": 7
+          },
+          {
+            "title": "Classification",
+            "page": 9
+          },
+          {
+            "title": "The five kingdoms · Monera",
+            "page": 12
+          },
+          {
+            "title": "Protoctista",
+            "page": 13
+          },
+          {
+            "title": "Fungi",
+            "page": 15
+          },
+          {
+            "title": "Plantae",
+            "page": 16
+          },
+          {
+            "title": "Animalia",
+            "page": 17
+          },
+          {
+            "title": "Arthropods",
+            "page": 20
+          },
+          {
+            "title": "Chordates",
+            "page": 21
+          },
+          {
+            "title": "Viruses",
+            "page": 24
+          }
+        ],
+        "fileId": "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4",
+        "publishedAt": "2026-11-29T23:56:34.676Z"
+      },
+      "updatedAt": "2026-11-29T23:56:34.676Z"
+    }
+  ]
+}
