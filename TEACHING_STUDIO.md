@@ -63,3 +63,22 @@ OMP_NUM_THREADS=4 .local/voice-envs/kokoro/bin/python scripts/build-video-exampl
 ```
 
 The example's script is `voice/projects/membrane-example.json`; finished MP4, script and caption files are in `public/lessons/cell-membrane/`. Vercel can serve those files. It cannot host the CPU renderer or reach a model server running on your personal computer's loopback address. Hosted admin users can import finished videos through Editor → Video.
+
+## Biology Listen & follow edition
+
+The existing Biology reader has a **Listen & follow** control for its original 26-page PDF. It adds a separately authored teaching guide; it does not edit or remove anything in the PDF. The original copying/housekeeping instructions and contact footers are skipped in the recorded guide. Author credit and exercises remain in the book.
+
+The guide uses three recorded Kokoro characters, automatically advances to the relevant page, highlights a related passage or diagram region, and displays diagram close-ups while those cues play. It is teaching-style explanation, not a verbatim audiobook or word-level forced alignment. Students can pause, seek to a narrated page, change speed, disable diagram close-ups and close narration. Manual navigation, opening another lesson and backgrounding the browser pause playback. There is no autoplay on opening the ebook.
+
+The authored guide also avoids repeating an outdated vaccine statement on original page 25 and explains that hepatitis B vaccines and vaccines for some Ebola virus species exist. The printed source remains unchanged. This is educational explanation, not personal medical advice.
+
+To regenerate the guide on CPU from the repository root:
+
+```sh
+UV_CACHE_DIR=/tmp/uv-cache python voice/setup.py --engine kokoro --download-models
+OMP_NUM_THREADS=4 .local/voice-envs/kokoro/bin/python scripts/build-biology-read-along.py
+```
+
+The editable script is `voice/projects/biology-guide.json`. PyMuPDF extracts the actual PDF regions; Kokoro generates the speech; ffmpeg produces the MP3s. The build verifies that the PDF checksum is unchanged. Output is `public/ebooks/biology-read-along/manifest.json`, recorded MP3s and diagram crops. Publish those static files with the website; students need neither a model nor an API key.
+
+This guide is tied to this specific Biology resource and source file ID. Replacing its PDF disables the launch until a new guide is authored and mapped to the replacement; it must not reuse coordinates from an unrelated PDF. Other books can still use the Teaching studio's per-page lessons. Generic read-along authoring for arbitrary uploads is not yet an admin feature.

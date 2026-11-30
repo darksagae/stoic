@@ -1,0 +1,214 @@
+{
+  "id": "biology-read-along",
+  "description": "Teaching-style guided explanations across all 26 original pages; not a verbatim audiobook. Housekeeping instructions and contact footers are not narrated.",
+  "pages": [
+    {
+      "page": 1,
+      "title": "Living things",
+      "anchor": "EXERCISE ONE",
+      "teacher": "What makes a tree different from a table? Living things carry out life processes. Think about feeding, respiration, growth and reproduction. These questions are about understanding living things, not copying pages.",
+      "secondRole": "host",
+      "second": "Name one living thing and one non-living thing around you. What evidence supports your choice?"
+    },
+    {
+      "page": 2,
+      "title": "Meet the cell",
+      "anchor": "CHAPTER 2",
+      "teacher": "A cell is the basic structural and functional unit of life. Imagine a busy school: different parts have different jobs. The membrane regulates entry and exit. The nucleus contains genetic instructions, and mitochondria release usable energy during respiration.",
+      "secondRole": "student",
+      "second": "Look closely at the animal and plant cell diagrams. Plants have mitochondria too! Can you find a structure shared by both cells?"
+    },
+    {
+      "page": 3,
+      "title": "Plant extras and organisation",
+      "anchor": "Ribosomes",
+      "teacher": "Ribosomes make proteins. A plant cell also has a cellulose wall, and a large permanent vacuole containing cell sap. Chloroplasts absorb light for photosynthesis in green plant cells. Cells form tissues, tissues form organs, and organs work together in systems.",
+      "secondRole": "host",
+      "second": "Which structure absorbs light: a chloroplast or a mitochondrion? A chloroplast. Now explain why root cells generally lack chloroplasts."
+    },
+    {
+      "page": 4,
+      "title": "Working as a team",
+      "anchor": "Organ system",
+      "teacher": "An organ system is a group of organs working together. The heart and blood vessels transport materials. The digestive system breaks down food for absorption. In a unicellular organism, one cell carries out the functions needed for life.",
+      "secondRole": "student",
+      "second": "So one tiny cell can be a whole organism! Compare that with your body, where many specialised cells share the work."
+    },
+    {
+      "page": 5,
+      "title": "Specialised cells",
+      "anchor": "SPECIALIZED CELLS",
+      "teacher": "A multicellular organism contains many cells. Specialised cells have structures suited to particular jobs. Your arm contains several tissues working together: muscles help movement, nerves carry signals, and connective tissues support and join structures.",
+      "secondRole": "host",
+      "second": "Before looking at the labels, point to a tissue in the arm diagram. What job does it help perform?"
+    },
+    {
+      "page": 6,
+      "title": "Structure fits function",
+      "anchor": "White blood",
+      "teacher": "Notice how structure supports function. A red blood cell's biconcave shape gives a large surface area for oxygen exchange. A root hair cell has a long extension for absorption. Palisade cells contain many chloroplasts for photosynthesis.",
+      "secondRole": "student",
+      "second": "The root hair is not just an unusual shape. Its extension increases the surface area for absorbing water and mineral ions."
+    },
+    {
+      "page": 7,
+      "title": "Meet the microscope",
+      "anchor": "Functions of the parts",
+      "teacher": "A microscope helps us examine tiny structures. The stage supports the slide. The objective and eyepiece lenses magnify the image. Coarse adjustment brings the image into initial focus; fine adjustment sharpens it. Begin with a low-power objective.",
+      "secondRole": "host",
+      "second": "Look at the microscope diagram. Which control makes small focusing changes? The fine adjustment knob. Find it before moving on."
+    },
+    {
+      "page": 8,
+      "title": "Magnification without panic",
+      "anchor": "magnification",
+      "teacher": "Magnification compares image size with actual size. For a compound light microscope, multiply eyepiece magnification by objective magnification. An eyepiece of fifteen times and an objective of five times give seventy-five times overall magnification.",
+      "secondRole": "student",
+      "second": "That is multiplication, not addition! Try an eyepiece of ten times and an objective of four times. The answer is forty times."
+    },
+    {
+      "page": 9,
+      "title": "Sorting living things",
+      "anchor": "CHAPTER 3",
+      "teacher": "A hand lens is useful for larger specimens. Move it until the image is clear. Now think about classification: organisms are grouped using shared characteristics. Taxonomy helps organise information and communicate about living things.",
+      "secondRole": "host",
+      "second": "If you grouped animals only by colour, would that always show their important similarities? Think about which structural features would be more useful."
+    },
+    {
+      "page": 10,
+      "title": "Names that travel",
+      "anchor": "binomial",
+      "teacher": "Scientific names help people communicate across languages. A species name uses a genus name followed by a specific epithet. The genus begins with a capital letter; the second word is lower case. Printed scientific names are usually italicised.",
+      "secondRole": "student",
+      "second": "So the order and capital letters matter. Compare the names on this page and practise writing a two-part scientific name correctly."
+    },
+    {
+      "page": 11,
+      "title": "Follow a classification key",
+      "anchor": "Example",
+      "teacher": "A classification key works through choices about observable characteristics. Follow the chart one decision at a time. Do not guess an animal from its position on the page: check the feature at each branch.",
+      "secondRole": "host",
+      "second": "Choose one animal in the chart. Trace its route from the first choice to the final label. Can you explain each decision?"
+    },
+    {
+      "page": 12,
+      "title": "Meet the bacteria",
+      "anchor": "KINGDOM",
+      "teacher": "This handout uses the traditional five-kingdom framework. Bacteria are single-celled organisms whose DNA is not enclosed in a membrane-bound nucleus. They have different shapes. Some cause disease, while others support decomposition, nutrient cycling and food production.",
+      "secondRole": "student",
+      "second": "Bacteria are not all harmful. Think about yoghurt, decomposition and soil nutrients as you compare useful and harmful examples."
+    },
+    {
+      "page": 13,
+      "title": "Tiny organisms, different tools",
+      "anchor": "KINGDOM PROTOCTISTA",
+      "teacher": "Protoctists have cells with a true nucleus. An amoeba changes shape and uses extensions called pseudopodia. Paramecium moves using cilia. These are different ways of moving and obtaining food; compare their structures in the notes.",
+      "secondRole": "host",
+      "second": "Match the movement to the organism: cilia with Paramecium, or pseudopodia with amoeba. Now explain what those structures help it do."
+    },
+    {
+      "page": 14,
+      "title": "Protoctists in the environment",
+      "anchor": "Euglena",
+      "teacher": "Examine these organisms carefully. Some algae carry out photosynthesis and contribute oxygen to aquatic ecosystems. Other protoctists cause disease. The important habit is to connect each organism with its own structures and effects, rather than assuming every member behaves alike.",
+      "secondRole": "student",
+      "second": "A name alone is not enough. Look for the organism's shape, movement and feeding features in each diagram."
+    },
+    {
+      "page": 15,
+      "title": "Fungi: useful and harmful",
+      "anchor": "KINGDOM FUNGI",
+      "teacher": "Fungi include mushrooms, moulds and yeasts. Their cell walls contain chitin. They absorb nutrients rather than making food by photosynthesis. Fungi are important decomposers; some are used in food production and medicines, while others cause disease or spoil food.",
+      "secondRole": "host",
+      "second": "Why are fungi important when dead material breaks down? They help recycle nutrients. Give one useful example and one harmful example."
+    },
+    {
+      "page": 16,
+      "title": "Four plant groups",
+      "anchor": "KINGDOM PLANTAE",
+      "teacher": "Compare plant groups using clear features. Mosses lack vascular tissue. Ferns have vascular tissue and reproduce using spores. Gymnosperms produce seeds not enclosed in an ovary. Angiosperms produce flowers, with seeds enclosed in an ovary.",
+      "secondRole": "student",
+      "second": "Vascular means having transport tissues. Use that feature, then ask about spores, seeds and flowers to organise the groups."
+    },
+    {
+      "page": 17,
+      "title": "Monocots and dicots",
+      "anchor": "Classification of angiosperms",
+      "teacher": "Monocots have one seed leaf, or cotyledon. Dicots have two. Compare typical leaf veins, root systems and flower-part arrangements. Use several features together: a single characteristic is not always enough for a confident identification.",
+      "secondRole": "host",
+      "second": "Compare maize and beans. Which is a monocot? Maize. Now use the table to explain a second difference beyond the number of cotyledons."
+    },
+    {
+      "page": 18,
+      "title": "Backbone or no backbone",
+      "anchor": "backbone",
+      "teacher": "Animals with backbones are vertebrates. Invertebrates lack a backbone. These words help organise comparisons, but there is great diversity within both groups. Chordates include vertebrates; not every chordate is a vertebrate.",
+      "secondRole": "student",
+      "second": "That last distinction matters. Look for the actual feature being described, rather than treating group names as interchangeable."
+    },
+    {
+      "page": 19,
+      "title": "Compare animal body plans",
+      "anchor": "Phylum",
+      "teacher": "Compare the body plans in the diagrams. Sponges are simple aquatic animals. Flatworms have flattened bodies. Roundworms are cylindrical. Annelids have segmented bodies. Molluscs have soft bodies, and many have a muscular foot.",
+      "secondRole": "host",
+      "second": "Choose two pictured animals. Compare segmentation, symmetry and movement. Which differences would help you distinguish them?"
+    },
+    {
+      "page": 20,
+      "title": "The arthropod toolkit",
+      "anchor": "Arthropods",
+      "teacher": "Arthropods have segmented bodies, jointed appendages and an external skeleton. Insects have three pairs of legs and three main body regions. Arachnids typically have four pairs of walking legs and two main body regions.",
+      "secondRole": "student",
+      "second": "Count the legs before guessing from the animal's size. A spider is an arachnid, not an insect!"
+    },
+    {
+      "page": 21,
+      "title": "Many legs and body temperature",
+      "anchor": "Myriapoda",
+      "teacher": "Centipedes typically have one pair of legs per body segment. Millipedes typically have two pairs on most apparent segments. Ectotherms depend strongly on environmental heat; endotherms generate substantial metabolic heat to regulate body temperature.",
+      "secondRole": "host",
+      "second": "Look closely at the leg arrangements. Then compare an ectotherm, such as a lizard, with an endotherm, such as a bird."
+    },
+    {
+      "page": 22,
+      "title": "Vertebrate comparisons",
+      "anchor": "Pisces",
+      "teacher": "Compare fish, amphibians, reptiles, birds and mammals. Look at breathing structures, body coverings, temperature regulation and reproduction. Birds have feathers; mammals have hair and mammary glands. Avoid assuming every bird flies or every mammal lives on land.",
+      "secondRole": "student",
+      "second": "A whale is a mammal, even though it lives in water. Features give stronger evidence than habitat alone."
+    },
+    {
+      "page": 23,
+      "title": "An animal picture challenge",
+      "anchor": "Chordate album",
+      "teacher": "Use this picture page as an observation challenge. Choose an animal and identify visible features that support its classification. Check body covering, limbs and overall body form before you name the group.",
+      "secondRole": "host",
+      "second": "Can you justify your answer with two features? Say your reasoning aloud, then compare it with the table on the previous page."
+    },
+    {
+      "page": 24,
+      "title": "Viruses need host cells",
+      "anchor": "VIRUSES",
+      "teacher": "A virus is not a cell. It contains genetic material inside a protective structure and depends on a host cell to replicate. Compare the virus diagram with a cell diagram: their organisation and capabilities are very different.",
+      "secondRole": "student",
+      "second": "So a virus cannot reproduce independently like a bacterium. That helps explain why host cells are central to viral infections."
+    },
+    {
+      "page": 25,
+      "title": "An update to the health notes",
+      "anchor": "Examples of viruses",
+      "teacher": "Some medical statements in this older handout are outdated. Vaccines exist for hepatitis B and for some Ebola virus species. Antibiotics do not treat viral infections. HIV treatment can suppress the virus and support long-term health; use current professional health guidance.",
+      "secondRole": "host",
+      "second": "Separate the organism, the disease and its prevention. Do not use an old handout as your only source of medical advice. The original page remains visible for reference."
+    },
+    {
+      "page": 26,
+      "title": "Bring the ideas together",
+      "anchor": "CHAPTER 4",
+      "teacher": "Biology helps explain living systems, disease prevention and the roles of organisms in our environment. You have explored cells, classification and viruses. The next chapter heading introduces economically important insects, including useful pollinators and harmful pests.",
+      "secondRole": "student",
+      "second": "Before you finish, explain one cell structure, one classification feature and one way biology helps everyday decisions. You can revisit any page at your own pace."
+    }
+  ]
+}

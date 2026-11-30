@@ -1,0 +1,1126 @@
+{
+  "id": "biology-read-along",
+  "description": "Teaching-style guided explanations across all 26 original pages; not a verbatim audiobook. Housekeeping instructions and contact footers are not narrated.",
+  "sourceSha256": "a53b6136aee8d69acbaf8689eafcf8cf7eabbe1b187ae173a2389a86d94e2b61",
+  "pageCount": 26,
+  "cues": [
+    {
+      "id": "p1-0",
+      "page": 1,
+      "title": "Living things",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "What makes a tree different from a table? Living things carry out life processes. Think about feeding, respiration, growth and reproduction. These questions are about understanding living things, not copying pages.",
+      "file": "p1-0-e4bfb6a48126.mp3",
+      "duration": 13.56,
+      "pauseMs": 450,
+      "highlight": [
+        38.37,
+        14.78,
+        49.86,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p1-1",
+      "page": 1,
+      "title": "Living things",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Name one living thing and one non-living thing around you. What evidence supports your choice?",
+      "file": "p1-1-82b76336a966.mp3",
+      "duration": 5.21,
+      "pauseMs": 1700,
+      "highlight": [
+        38.37,
+        14.78,
+        49.86,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p2-0",
+      "page": 2,
+      "title": "Meet the cell",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "A cell is the basic structural and functional unit of life. Imagine a busy school: different parts have different jobs. The membrane regulates entry and exit. The nucleus contains genetic instructions, and mitochondria release usable energy during respiration.",
+      "file": "p2-0-2979466e20a8.mp3",
+      "duration": 17.57,
+      "pauseMs": 450,
+      "highlight": [
+        33.23,
+        36.77,
+        55.0,
+        11.91
+      ],
+      "focus": null
+    },
+    {
+      "id": "p2-1",
+      "page": 2,
+      "title": "Meet the cell",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "Look closely at the animal and plant cell diagrams. Plants have mitochondria too! Can you find a structure shared by both cells?",
+      "file": "p2-1-c9768e7a284a.mp3",
+      "duration": 8.09,
+      "pauseMs": 450,
+      "highlight": [
+        10.46,
+        45.2,
+        79.0,
+        21.43
+      ],
+      "focus": {
+        "file": "page-2-diagram.png",
+        "rect": [
+          10.46,
+          45.2,
+          79.0,
+          21.43
+        ]
+      }
+    },
+    {
+      "id": "p3-0",
+      "page": 3,
+      "title": "Plant extras and organisation",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Ribosomes make proteins. A plant cell also has a cellulose wall, and a large permanent vacuole containing cell sap. Chloroplasts absorb light for photosynthesis in green plant cells. Cells form tissues, tissues form organs, and organs work together in systems.",
+      "file": "p3-0-6941df6ec3db.mp3",
+      "duration": 18.7,
+      "pauseMs": 450,
+      "highlight": [
+        14.64,
+        8.46,
+        73.6,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p3-1",
+      "page": 3,
+      "title": "Plant extras and organisation",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Which structure absorbs light: a chloroplast or a mitochondrion? A chloroplast. Now explain why root cells generally lack chloroplasts.",
+      "file": "p3-1-34633f349c6f.mp3",
+      "duration": 8.3,
+      "pauseMs": 1700,
+      "highlight": [
+        14.64,
+        8.46,
+        73.6,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p4-0",
+      "page": 4,
+      "title": "Working as a team",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "An organ system is a group of organs working together. The heart and blood vessels transport materials. The digestive system breaks down food for absorption. In a unicellular organism, one cell carries out the functions needed for life.",
+      "file": "p4-0-837e70c163a0.mp3",
+      "duration": 15.41,
+      "pauseMs": 450,
+      "highlight": [
+        16.83,
+        8.46,
+        71.4,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p4-1",
+      "page": 4,
+      "title": "Working as a team",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "So one tiny cell can be a whole organism! Compare that with your body, where many specialised cells share the work.",
+      "file": "p4-1-4276bab5d6b0.mp3",
+      "duration": 7.22,
+      "pauseMs": 450,
+      "highlight": [
+        16.34,
+        16.53,
+        50.28,
+        24.17
+      ],
+      "focus": {
+        "file": "page-4-diagram.png",
+        "rect": [
+          16.34,
+          16.53,
+          50.28,
+          24.17
+        ]
+      }
+    },
+    {
+      "id": "p5-0",
+      "page": 5,
+      "title": "Specialised cells",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "A multicellular organism contains many cells. Specialised cells have structures suited to particular jobs. Your arm contains several tissues working together: muscles help movement, nerves carry signals, and connective tissues support and join structures.",
+      "file": "p5-0-2b167bef7b43.mp3",
+      "duration": 17.35,
+      "pauseMs": 450,
+      "highlight": [
+        37.35,
+        70.51,
+        50.89,
+        11.91
+      ],
+      "focus": null
+    },
+    {
+      "id": "p5-1",
+      "page": 5,
+      "title": "Specialised cells",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Before looking at the labels, point to a tissue in the arm diagram. What job does it help perform?",
+      "file": "p5-1-2406c42fe043.mp3",
+      "duration": 5.47,
+      "pauseMs": 1700,
+      "highlight": [
+        11.04,
+        46.09,
+        56.41,
+        25.98
+      ],
+      "focus": {
+        "file": "page-5-diagram.png",
+        "rect": [
+          11.04,
+          46.09,
+          56.41,
+          25.98
+        ]
+      }
+    },
+    {
+      "id": "p6-0",
+      "page": 6,
+      "title": "Structure fits function",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Notice how structure supports function. A red blood cell's biconcave shape gives a large surface area for oxygen exchange. A root hair cell has a long extension for absorption. Palisade cells contain many chloroplasts for photosynthesis.",
+      "file": "p6-0-718002ac535e.mp3",
+      "duration": 16.68,
+      "pauseMs": 450,
+      "highlight": [
+        75.28,
+        8.52,
+        12.96,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p6-1",
+      "page": 6,
+      "title": "Structure fits function",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "The root hair is not just an unusual shape. Its extension increases the surface area for absorbing water and mineral ions.",
+      "file": "p6-1-7e48982ae483.mp3",
+      "duration": 8.3,
+      "pauseMs": 450,
+      "highlight": [
+        75.28,
+        8.52,
+        12.96,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p7-0",
+      "page": 7,
+      "title": "Meet the microscope",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "A microscope helps us examine tiny structures. The stage supports the slide. The objective and eyepiece lenses magnify the image. Coarse adjustment brings the image into initial focus; fine adjustment sharpens it. Begin with a low-power objective.",
+      "file": "p7-0-4ce91128816b.mp3",
+      "duration": 17.3,
+      "pauseMs": 450,
+      "highlight": [
+        38.05,
+        31.02,
+        50.18,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p7-1",
+      "page": 7,
+      "title": "Meet the microscope",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Look at the microscope diagram. Which control makes small focusing changes? The fine adjustment knob. Find it before moving on.",
+      "file": "p7-1-90616550fa81.mp3",
+      "duration": 7.61,
+      "pauseMs": 1700,
+      "highlight": [
+        10.46,
+        8.08,
+        54.94,
+        24.6
+      ],
+      "focus": {
+        "file": "page-7-diagram.png",
+        "rect": [
+          10.46,
+          8.08,
+          54.94,
+          24.6
+        ]
+      }
+    },
+    {
+      "id": "p8-0",
+      "page": 8,
+      "title": "Magnification without panic",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Magnification compares image size with actual size. For a compound light microscope, multiply eyepiece magnification by objective magnification. An eyepiece of fifteen times and an objective of five times give seventy-five times overall magnification.",
+      "file": "p8-0-b8de56238e66.mp3",
+      "duration": 18.38,
+      "pauseMs": 450,
+      "highlight": [
+        23.26,
+        8.46,
+        64.98,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p8-1",
+      "page": 8,
+      "title": "Magnification without panic",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "That is multiplication, not addition! Try an eyepiece of ten times and an objective of four times. The answer is forty times.",
+      "file": "p8-1-ec5b93002439.mp3",
+      "duration": 8.5,
+      "pauseMs": 450,
+      "highlight": [
+        23.26,
+        8.46,
+        64.98,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p9-0",
+      "page": 9,
+      "title": "Sorting living things",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "A hand lens is useful for larger specimens. Move it until the image is clear. Now think about classification: organisms are grouped using shared characteristics. Taxonomy helps organise information and communicate about living things.",
+      "file": "p9-0-0cba54baa398.mp3",
+      "duration": 15.89,
+      "pauseMs": 450,
+      "highlight": [
+        28.64,
+        31.26,
+        59.6,
+        12.24
+      ],
+      "focus": null
+    },
+    {
+      "id": "p9-1",
+      "page": 9,
+      "title": "Sorting living things",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "If you grouped animals only by colour, would that always show their important similarities? Think about which structural features would be more useful.",
+      "file": "p9-1-95c2c6727125.mp3",
+      "duration": 7.97,
+      "pauseMs": 1700,
+      "highlight": [
+        10.7,
+        8.08,
+        43.42,
+        12.15
+      ],
+      "focus": {
+        "file": "page-9-diagram.png",
+        "rect": [
+          10.7,
+          8.08,
+          43.42,
+          12.15
+        ]
+      }
+    },
+    {
+      "id": "p10-0",
+      "page": 10,
+      "title": "Names that travel",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Scientific names help people communicate across languages. A species name uses a genus name followed by a specific epithet. The genus begins with a capital letter; the second word is lower case. Printed scientific names are usually italicised.",
+      "file": "p10-0-7ce926bc8d85.mp3",
+      "duration": 16.92,
+      "pauseMs": 450,
+      "highlight": [
+        31.9,
+        16.89,
+        56.33,
+        11.91
+      ],
+      "focus": null
+    },
+    {
+      "id": "p10-1",
+      "page": 10,
+      "title": "Names that travel",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "So the order and capital letters matter. Compare the names on this page and practise writing a two-part scientific name correctly.",
+      "file": "p10-1-2e46403f6ba3.mp3",
+      "duration": 8.04,
+      "pauseMs": 450,
+      "highlight": [
+        16.34,
+        40.1,
+        66.69,
+        16.42
+      ],
+      "focus": {
+        "file": "page-10-diagram.png",
+        "rect": [
+          16.34,
+          40.1,
+          66.69,
+          16.42
+        ]
+      }
+    },
+    {
+      "id": "p11-0",
+      "page": 11,
+      "title": "Follow a classification key",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "A classification key works through choices about observable characteristics. Follow the chart one decision at a time. Do not guess an animal from its position on the page: check the feature at each branch.",
+      "file": "p11-0-8419e6b61ab5.mp3",
+      "duration": 12.91,
+      "pauseMs": 450,
+      "highlight": [
+        10.95,
+        8.46,
+        77.28,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p11-1",
+      "page": 11,
+      "title": "Follow a classification key",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Choose one animal in the chart. Trace its route from the first choice to the final label. Can you explain each decision?",
+      "file": "p11-1-2060f7148dd7.mp3",
+      "duration": 6.74,
+      "pauseMs": 1700,
+      "highlight": [
+        19.01,
+        12.3,
+        61.97,
+        38.16
+      ],
+      "focus": {
+        "file": "page-11-diagram.png",
+        "rect": [
+          19.01,
+          12.3,
+          61.97,
+          38.16
+        ]
+      }
+    },
+    {
+      "id": "p12-0",
+      "page": 12,
+      "title": "Meet the bacteria",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "This handout uses the traditional five-kingdom framework. Bacteria are single-celled organisms whose DNA is not enclosed in a membrane-bound nucleus. They have different shapes. Some cause disease, while others support decomposition, nutrient cycling and food production.",
+      "file": "p12-0-6ed9b781b01c.mp3",
+      "duration": 18.12,
+      "pauseMs": 450,
+      "highlight": [
+        38.32,
+        12.69,
+        49.92,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p12-1",
+      "page": 12,
+      "title": "Meet the bacteria",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "Bacteria are not all harmful. Think about yoghurt, decomposition and soil nutrients as you compare useful and harmful examples.",
+      "file": "p12-1-4e294534d9f8.mp3",
+      "duration": 8.59,
+      "pauseMs": 450,
+      "highlight": [
+        11.04,
+        20.75,
+        73.54,
+        21.09
+      ],
+      "focus": {
+        "file": "page-12-diagram.png",
+        "rect": [
+          11.04,
+          20.75,
+          73.54,
+          21.09
+        ]
+      }
+    },
+    {
+      "id": "p13-0",
+      "page": 13,
+      "title": "Tiny organisms, different tools",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Protoctists have cells with a true nucleus. An amoeba changes shape and uses extensions called pseudopodia. Paramecium moves using cilia. These are different ways of moving and obtaining food; compare their structures in the notes.",
+      "file": "p13-0-7a3d2eea6034.mp3",
+      "duration": 15.07,
+      "pauseMs": 450,
+      "highlight": [
+        16.83,
+        38.01,
+        71.4,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p13-1",
+      "page": 13,
+      "title": "Tiny organisms, different tools",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Match the movement to the organism: cilia with Paramecium, or pseudopodia with amoeba. Now explain what those structures help it do.",
+      "file": "p13-1-cf9fadc74b2b.mp3",
+      "duration": 7.99,
+      "pauseMs": 1700,
+      "highlight": [
+        16.34,
+        56.64,
+        71.38,
+        18.11
+      ],
+      "focus": {
+        "file": "page-13-diagram.png",
+        "rect": [
+          16.34,
+          56.64,
+          71.38,
+          18.11
+        ]
+      }
+    },
+    {
+      "id": "p14-0",
+      "page": 14,
+      "title": "Protoctists in the environment",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Examine these organisms carefully. Some algae carry out photosynthesis and contribute oxygen to aquatic ecosystems. Other protoctists cause disease. The important habit is to connect each organism with its own structures and effects, rather than assuming every member behaves alike.",
+      "file": "p14-0-e09f8d39c229.mp3",
+      "duration": 18.98,
+      "pauseMs": 450,
+      "highlight": [
+        16.83,
+        29.0,
+        71.4,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p14-1",
+      "page": 14,
+      "title": "Protoctists in the environment",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "A name alone is not enough. Look for the organism's shape, movement and feeding features in each diagram.",
+      "file": "p14-1-154c1c4d93de.mp3",
+      "duration": 6.84,
+      "pauseMs": 450,
+      "highlight": [
+        16.87,
+        8.08,
+        66.26,
+        20.46
+      ],
+      "focus": {
+        "file": "page-14-diagram.png",
+        "rect": [
+          16.87,
+          8.08,
+          66.26,
+          20.46
+        ]
+      }
+    },
+    {
+      "id": "p15-0",
+      "page": 15,
+      "title": "Fungi: useful and harmful",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Fungi include mushrooms, moulds and yeasts. Their cell walls contain chitin. They absorb nutrients rather than making food by photosynthesis. Fungi are important decomposers; some are used in food production and medicines, while others cause disease or spoil food.",
+      "file": "p15-0-25621e38ad0e.mp3",
+      "duration": 18.0,
+      "pauseMs": 450,
+      "highlight": [
+        43.43,
+        10.55,
+        44.81,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p15-1",
+      "page": 15,
+      "title": "Fungi: useful and harmful",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Why are fungi important when dead material breaks down? They help recycle nutrients. Give one useful example and one harmful example.",
+      "file": "p15-1-60bc278065bf.mp3",
+      "duration": 8.18,
+      "pauseMs": 1700,
+      "highlight": [
+        10.46,
+        54.53,
+        44.12,
+        15.75
+      ],
+      "focus": {
+        "file": "page-15-diagram.png",
+        "rect": [
+          10.46,
+          54.53,
+          44.12,
+          15.75
+        ]
+      }
+    },
+    {
+      "id": "p16-0",
+      "page": 16,
+      "title": "Four plant groups",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Compare plant groups using clear features. Mosses lack vascular tissue. Ferns have vascular tissue and reproduce using spores. Gymnosperms produce seeds not enclosed in an ovary. Angiosperms produce flowers, with seeds enclosed in an ovary.",
+      "file": "p16-0-38629922344d.mp3",
+      "duration": 16.75,
+      "pauseMs": 450,
+      "highlight": [
+        16.83,
+        8.43,
+        71.4,
+        11.91
+      ],
+      "focus": null
+    },
+    {
+      "id": "p16-1",
+      "page": 16,
+      "title": "Four plant groups",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "Vascular means having transport tissues. Use that feature, then ask about spores, seeds and flowers to organise the groups.",
+      "file": "p16-1-ec071c58a05e.mp3",
+      "duration": 8.11,
+      "pauseMs": 450,
+      "highlight": [
+        9.48,
+        81.44,
+        82.19,
+        18.56
+      ],
+      "focus": {
+        "file": "page-16-diagram.png",
+        "rect": [
+          9.48,
+          81.44,
+          82.19,
+          18.56
+        ]
+      }
+    },
+    {
+      "id": "p17-0",
+      "page": 17,
+      "title": "Monocots and dicots",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Monocots have one seed leaf, or cotyledon. Dicots have two. Compare typical leaf veins, root systems and flower-part arrangements. Use several features together: a single characteristic is not always enough for a confident identification.",
+      "file": "p17-0-530c87f5202d.mp3",
+      "duration": 16.25,
+      "pauseMs": 450,
+      "highlight": [
+        10.95,
+        10.57,
+        77.28,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p17-1",
+      "page": 17,
+      "title": "Monocots and dicots",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Compare maize and beans. Which is a monocot? Maize. Now use the table to explain a second difference beyond the number of cotyledons.",
+      "file": "p17-1-ae0b4122bf53.mp3",
+      "duration": 8.09,
+      "pauseMs": 1700,
+      "highlight": [
+        10.95,
+        10.57,
+        77.28,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p18-0",
+      "page": 18,
+      "title": "Backbone or no backbone",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Animals with backbones are vertebrates. Invertebrates lack a backbone. These words help organise comparisons, but there is great diversity within both groups. Chordates include vertebrates; not every chordate is a vertebrate.",
+      "file": "p18-0-c52e3d55eb4c.mp3",
+      "duration": 14.47,
+      "pauseMs": 450,
+      "highlight": [
+        29.05,
+        8.46,
+        59.19,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p18-1",
+      "page": 18,
+      "title": "Backbone or no backbone",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "That last distinction matters. Look for the actual feature being described, rather than treating group names as interchangeable.",
+      "file": "p18-1-cac2b9c430b9.mp3",
+      "duration": 8.04,
+      "pauseMs": 450,
+      "highlight": [
+        29.05,
+        8.46,
+        59.19,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p19-0",
+      "page": 19,
+      "title": "Compare animal body plans",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Compare the body plans in the diagrams. Sponges are simple aquatic animals. Flatworms have flattened bodies. Roundworms are cylindrical. Annelids have segmented bodies. Molluscs have soft bodies, and many have a muscular foot.",
+      "file": "p19-0-6513920d7b6b.mp3",
+      "duration": 16.08,
+      "pauseMs": 450,
+      "highlight": [
+        28.93,
+        11.58,
+        59.3,
+        11.01
+      ],
+      "focus": null
+    },
+    {
+      "id": "p19-1",
+      "page": 19,
+      "title": "Compare animal body plans",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Choose two pictured animals. Compare segmentation, symmetry and movement. Which differences would help you distinguish them?",
+      "file": "p19-1-df7f758aa1d9.mp3",
+      "duration": 7.08,
+      "pauseMs": 1700,
+      "highlight": [
+        17.81,
+        10.61,
+        8.99,
+        20.96
+      ],
+      "focus": {
+        "file": "page-19-diagram.png",
+        "rect": [
+          17.81,
+          10.61,
+          8.99,
+          20.96
+        ]
+      }
+    },
+    {
+      "id": "p20-0",
+      "page": 20,
+      "title": "The arthropod toolkit",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Arthropods have segmented bodies, jointed appendages and an external skeleton. Insects have three pairs of legs and three main body regions. Arachnids typically have four pairs of walking legs and two main body regions.",
+      "file": "p20-0-3bbdc3cb0b4e.mp3",
+      "duration": 14.69,
+      "pauseMs": 450,
+      "highlight": [
+        21.65,
+        13.68,
+        66.58,
+        12.24
+      ],
+      "focus": null
+    },
+    {
+      "id": "p20-1",
+      "page": 20,
+      "title": "The arthropod toolkit",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "Count the legs before guessing from the animal's size. A spider is an arachnid, not an insect!",
+      "file": "p20-1-7ad5f617f6dd.mp3",
+      "duration": 5.93,
+      "pauseMs": 450,
+      "highlight": [
+        21.65,
+        13.68,
+        66.58,
+        12.24
+      ],
+      "focus": null
+    },
+    {
+      "id": "p21-0",
+      "page": 21,
+      "title": "Many legs and body temperature",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Centipedes typically have one pair of legs per body segment. Millipedes typically have two pairs on most apparent segments. Ectotherms depend strongly on environmental heat; endotherms generate substantial metabolic heat to regulate body temperature.",
+      "file": "p21-0-0fc5b17d0eb4.mp3",
+      "duration": 16.3,
+      "pauseMs": 450,
+      "highlight": [
+        11.87,
+        8.52,
+        76.36,
+        11.58
+      ],
+      "focus": null
+    },
+    {
+      "id": "p21-1",
+      "page": 21,
+      "title": "Many legs and body temperature",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Look closely at the leg arrangements. Then compare an ectotherm, such as a lizard, with an endotherm, such as a bird.",
+      "file": "p21-1-6874ea8b3a4c.mp3",
+      "duration": 6.55,
+      "pauseMs": 1700,
+      "highlight": [
+        47.75,
+        56.46,
+        41.22,
+        14.07
+      ],
+      "focus": {
+        "file": "page-21-diagram.png",
+        "rect": [
+          47.75,
+          56.46,
+          41.22,
+          14.07
+        ]
+      }
+    },
+    {
+      "id": "p22-0",
+      "page": 22,
+      "title": "Vertebrate comparisons",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Compare fish, amphibians, reptiles, birds and mammals. Look at breathing structures, body coverings, temperature regulation and reproduction. Birds have feathers; mammals have hair and mammary glands. Avoid assuming every bird flies or every mammal lives on land.",
+      "file": "p22-0-0facc6e4f5f2.mp3",
+      "duration": 17.81,
+      "pauseMs": 450,
+      "highlight": [
+        14.81,
+        8.52,
+        73.42,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p22-1",
+      "page": 22,
+      "title": "Vertebrate comparisons",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "A whale is a mammal, even though it lives in water. Features give stronger evidence than habitat alone.",
+      "file": "p22-1-5e581cf1cb31.mp3",
+      "duration": 6.6,
+      "pauseMs": 450,
+      "highlight": [
+        14.81,
+        8.52,
+        73.42,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p23-0",
+      "page": 23,
+      "title": "An animal picture challenge",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Use this picture page as an observation challenge. Choose an animal and identify visible features that support its classification. Check body covering, limbs and overall body form before you name the group.",
+      "file": "p23-0-c25b2a37142d.mp3",
+      "duration": 13.8,
+      "pauseMs": 450,
+      "highlight": [
+        10.95,
+        10.57,
+        77.28,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p23-1",
+      "page": 23,
+      "title": "An animal picture challenge",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Can you justify your answer with two features? Say your reasoning aloud, then compare it with the table on the previous page.",
+      "file": "p23-1-67c7a4c249b8.mp3",
+      "duration": 6.96,
+      "pauseMs": 1700,
+      "highlight": [
+        44.28,
+        48.54,
+        42.12,
+        40.09
+      ],
+      "focus": {
+        "file": "page-23-diagram.png",
+        "rect": [
+          44.28,
+          48.54,
+          42.12,
+          40.09
+        ]
+      }
+    },
+    {
+      "id": "p24-0",
+      "page": 24,
+      "title": "Viruses need host cells",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "A virus is not a cell. It contains genetic material inside a protective structure and depends on a host cell to replicate. Compare the virus diagram with a cell diagram: their organisation and capabilities are very different.",
+      "file": "p24-0-29fd081a46c9.mp3",
+      "duration": 15.07,
+      "pauseMs": 450,
+      "highlight": [
+        43.41,
+        40.85,
+        44.83,
+        11.91
+      ],
+      "focus": null
+    },
+    {
+      "id": "p24-1",
+      "page": 24,
+      "title": "Viruses need host cells",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "So a virus cannot reproduce independently like a bacterium. That helps explain why host cells are central to viral infections.",
+      "file": "p24-1-2fede45c73ad.mp3",
+      "duration": 8.62,
+      "pauseMs": 450,
+      "highlight": [
+        23.82,
+        8.08,
+        52.25,
+        34.41
+      ],
+      "focus": {
+        "file": "page-24-diagram.png",
+        "rect": [
+          23.82,
+          8.08,
+          52.25,
+          34.41
+        ]
+      }
+    },
+    {
+      "id": "p25-0",
+      "page": 25,
+      "title": "An update to the health notes",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Some medical statements in this older handout are outdated. Vaccines exist for hepatitis B and for some Ebola virus species. Antibiotics do not treat viral infections. HIV treatment can suppress the virus and support long-term health; use current professional health guidance.",
+      "file": "p25-0-f5d231c5779b.mp3",
+      "duration": 19.22,
+      "pauseMs": 450,
+      "highlight": [
+        39.35,
+        25.35,
+        48.89,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p25-1",
+      "page": 25,
+      "title": "An update to the health notes",
+      "role": "host",
+      "name": "Quiz host",
+      "voice": "bf_emma",
+      "text": "Separate the organism, the disease and its prevention. Do not use an old handout as your only source of medical advice. The original page remains visible for reference.",
+      "file": "p25-1-5e0d9882a655.mp3",
+      "duration": 9.77,
+      "pauseMs": 1700,
+      "highlight": [
+        39.35,
+        25.35,
+        48.89,
+        11.56
+      ],
+      "focus": null
+    },
+    {
+      "id": "p26-0",
+      "page": 26,
+      "title": "Bring the ideas together",
+      "role": "teacher",
+      "name": "Teacher",
+      "voice": "af_heart",
+      "text": "Biology helps explain living systems, disease prevention and the roles of organisms in our environment. You have explored cells, classification and viruses. The next chapter heading introduces economically important insects, including useful pollinators and harmful pests.",
+      "file": "p26-0-5609cbae01f3.mp3",
+      "duration": 18.46,
+      "pauseMs": 450,
+      "highlight": [
+        18.83,
+        35.91,
+        69.4,
+        12.28
+      ],
+      "focus": null
+    },
+    {
+      "id": "p26-1",
+      "page": 26,
+      "title": "Bring the ideas together",
+      "role": "student",
+      "name": "Curious learner",
+      "voice": "am_puck",
+      "text": "Before you finish, explain one cell structure, one classification feature and one way biology helps everyday decisions. You can revisit any page at your own pace.",
+      "file": "p26-1-e284feaf3a33.mp3",
+      "duration": 10.49,
+      "pauseMs": 450,
+      "highlight": [
+        18.83,
+        35.91,
+        69.4,
+        12.28
+      ],
+      "focus": null
+    }
+  ],
+  "audioSeconds": 629.03,
+  "generatedSeconds": 316.73
+}

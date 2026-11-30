@@ -1,0 +1,223 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
+export default function ReadAlong({ onCue, onClose, pauseSignal }) {
+  const [guide, setGuide] = useState(null),
+    [index, setIndex] = useState(0),
+    [playing, setPlaying] = useState(false),
+    [rate, setRate] = useState(1),
+    [focus, setFocus] = useState(true),
+    [error, setError] = useState(""),
+    [finished, setFinished] = useState(false),
+    [options, setOptions] = useState(false);
+  const audio = useRef(null),
+    timer = useRef(null);
+  const base = "/ebooks/biology-read-along/",
+    cue = guide?.cues[index];
+  useEffect(() => {
+    const c = new AbortController();
+    fetch(base + "manifest.json", { signal: c.signal })
+      .then((r) => {
+        if (!r.ok) throw Error("Narrated edition is unavailable.");
+        return r.json();
+      })
+      .then(setGuide)
+      .catch((e) => {
+        if (e.name !== "AbortError") setError(e.message);
+      });
+    return () => c.abort();
+  }, []);
+  useEffect(() => {
+    const element = audio.current;
+    const hide = () => {
+      if (document.hidden) setPlaying(false);
+    };
+    document.addEventListener("visibilitychange", hide);
+    return () => {
+      clearTimeout(timer.current);
+      element?.pause();
+      document.removeEventListener("visibilitychange", hide);
+    };
+  }, [!!guide]);
+  useEffect(() => {
+    if (cue) onCue(cue);
+  }, [cue?.id, onCue]);
+  useEffect(() => {
+    if (playing && cue) onCue(cue);
+  }, [playing, onCue]);
+  useEffect(() => {
+    setPlaying(false);
+    clearTimeout(timer.current);
+    audio.current?.pause();
+  }, [pauseSignal]);
+  useEffect(() => {
+    clearTimeout(timer.current);
+    const element = audio.current;
+    if (!element) return;
+    if (!playing) {
+      element.pause();
+      return;
+    }
+    let cancelled = false;
+    timer.current = setTimeout(() => {
+      element.playbackRate = rate;
+      element.play().catch(() => {
+        if (!cancelled) {
+          setPlaying(false);
+          setError("Press Play to start the narration.");
+        }
+      });
+    }, 650);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer.current);
+      element.pause();
+    };
+  }, [cue?.id, playing]);
+  useEffect(() => {
+    if (audio.current) audio.current.playbackRate = rate;
+  }, [rate]);
+  function move(n) {
+    setFinished(false);
+    setError("");
+    setIndex(Math.max(0, Math.min(guide.cues.length - 1, n)));
+  }
+  return (
+    <section className="ebook-read-along" aria-label="Guided reading">
+      <div className="ebook-read-along-head">
+        <strong>Listen & follow</strong>
+        <span>Teaching explanations · passage highlights · 3 AI voices</span>
+        <button onClick={onClose}>Close narration</button>
+      </div>
+      {error && <p role="alert">{error}</p>}
+      {!guide && !error && <p role="status">Opening the narrated guide…</p>}
+      {cue && (
+        <>
+          <div
+            className={"ebook-read-controls" + (options ? " show-options" : "")}
+          >
+            <button disabled={index === 0} onClick={() => move(index - 1)}>
+              Previous passage
+            </button>
+            <button
+              onClick={() => {
+                setError("");
+                if (audio.current?.ended) audio.current.currentTime = 0;
+                setPlaying((v) => !v);
+                setFinished(false);
+              }}
+            >
+              {playing ? "Pause narration" : "Play narration"}
+            </button>
+            <button
+              disabled={index === guide.cues.length - 1}
+              onClick={() => move(index + 1)}
+            >
+              Next passage
+            </button>
+            <button
+              className="ebook-read-options-toggle"
+              aria-expanded={options}
+              onClick={() => setOptions((v) => !v)}
+            >
+              Reading options
+            </button>
+            <label>
+              Speed
+              <select
+                aria-label="Narration speed"
+                value={rate}
+                onChange={(e) => setRate(Number(e.target.value))}
+              >
+                <option value=".85">0.85×</option>
+                <option value="1">1×</option>
+                <option value="1.15">1.15×</option>
+                <option value="1.3">1.3×</option>
+              </select>
+            </label>
+            <label>
+              Choose narrated page
+              <select
+                aria-label="Choose narrated page"
+                value={cue.page}
+                onChange={(e) =>
+                  move(
+                    guide.cues.findIndex(
+                      (c) => c.page === Number(e.target.value),
+                    ),
+                  )
+                }
+              >
+                {guide.cues
+                  .filter((c, i, a) => i === 0 || c.page !== a[i - 1].page)
+                  .map((c) => (
+                    <option key={c.page} value={c.page}>
+                      {c.page}. {c.title}
+                    </option>
+                  ))}
+              </select>
+            </label>
+            <label>
+              <input
+                type="checkbox"
+                checked={focus}
+                onChange={(e) => setFocus(e.target.checked)}
+              />{" "}
+              Diagram close-ups
+            </label>
+          </div>
+          <div className="ebook-read-caption">
+            <div>
+              <span className="ebook-read-speaker">
+                {cue.name} · Page {cue.page} · {index + 1}/{guide.cues.length}
+              </span>
+              <p aria-live="polite">{cue.text}</p>
+              {finished && (
+                <strong>
+                  Guided reading complete. Explore or replay any page.
+                </strong>
+              )}
+            </div>
+            {focus && cue.focus && (
+              <figure className="ebook-read-focus">
+                <img
+                  src={base + cue.focus.file}
+                  alt={"Diagram close-up: " + cue.title}
+                />
+                <figcaption>{cue.title} · diagram close-up</figcaption>
+              </figure>
+            )}
+          </div>
+          <audio
+            ref={audio}
+            src={base + cue.file}
+            preload="auto"
+            onError={() => {
+              setPlaying(false);
+              setError(
+                "This recording could not load. Retry Play or choose another passage.",
+              );
+            }}
+            onEnded={() => {
+              if (!playing) return;
+              if (index === guide.cues.length - 1) {
+                setPlaying(false);
+                setFinished(true);
+                return;
+              }
+              timer.current = setTimeout(() => move(index + 1), cue.pauseMs);
+            }}
+          />
+          <details>
+            <summary>About this guided edition</summary>
+            <p>
+              {guide.description} Highlights follow the related passage, not
+              individual words. The PDF and its author credit are unchanged. The
+              guide skips copying instructions and contact footers. It includes
+              an updated explanation of the older health notes on page 25.
+            </p>
+          </details>
+        </>
+      )}
+    </section>
+  );
+}

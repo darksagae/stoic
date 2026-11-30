@@ -4,6 +4,7 @@ import { createPortal } from "react-dom";
 import { DEFAULT_SETTINGS } from "@/lib/library/ebook-schema";
 import { usePdf } from "./pdf";
 import TeachingPlayer from "./TeachingPlayer";
+import ReadAlong from "./ReadAlong";
 import LessonPlayer from "./LessonPlayer";
 import PdfPage from "./PdfPage";
 import MediaElement from "./MediaElement";
@@ -17,20 +18,43 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
     shell = useRef(null),
     stage = useRef(null),
     session = useRef(null);
-  const [nodes, setNodes] = useState([]),
+  const [readAlong, setReadAlong] = useState(false),
+    [guideCue, setGuideCue] = useState(null),
+    [narrationPause, setNarrationPause] = useState(0),
+    [nodes, setNodes] = useState([]),
     [page, setPage] = useState(0),
     [portrait, setPortrait] = useState(false),
     [error, setError] = useState(""),
     [plain, setPlain] = useState(false),
     [thumbs, setThumbs] = useState(false),
     [jump, setJump] = useState("1"),
-    [teachingOpen,setTeachingOpen] = useState(null),
-    [activeLessonId,setActiveLessonId]=useState("inside-a-cell"),
+    [teachingOpen, setTeachingOpen] = useState(null),
+    [activeLessonId, setActiveLessonId] = useState("inside-a-cell"),
     [lessonOpen, setLessonOpen] = useState(false),
     [expanded, setExpanded] = useState(
       embedded || (!draft && book.settings.fitToScreen !== false),
     ),
     [layout, setLayout] = useState(null);
+  const guideCueRef = useRef(null);
+  guideCueRef.current = guideCue;
+  const followCue = useCallback((cue) => setGuideCue({ ...cue }), []);
+  useEffect(() => {
+    if (lessonOpen || teachingOpen) setNarrationPause((n) => n + 1);
+  }, [lessonOpen, teachingOpen]);
+  useEffect(() => {
+    if (!guideCue || !doc) return;
+    const n = guideCue.page - 1,
+      instance = flip.current,
+      current = instance?.getCurrentPageIndex() ?? page;
+    const spread = instance?.getOrientation() === "landscape" && current > 0;
+    if (n !== current && !(spread && n === current + 1)) {
+      if (instance && !matchMedia("(prefers-reduced-motion: reduce)").matches)
+        instance.flip(n, "top");
+      else instance?.turnToPage(n);
+      setPage(n);
+      setJump(String(n + 1));
+    }
+  }, [guideCue, doc, nodes]);
   const closeLesson = useCallback(() => setLessonOpen(false), []);
   const count = doc?.numPages || 0;
   const lesson = book.overlays.find(
@@ -235,12 +259,14 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
     };
   }, [doc, plain, settings, layout]);
   function go(n) {
+    setNarrationPause((v) => v + 1);
     n = Math.max(0, Math.min(count - 1, n));
     setPage(n);
     setJump(String(n + 1));
     flip.current?.turnToPage(n);
   }
   function turn(d) {
+    setNarrationPause((v) => v + 1);
     if (plain) {
       go(page + d);
       return;
@@ -255,6 +281,18 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
     return (
       <>
         <PdfPage doc={doc} number={n} active={active} />
+        {readAlong && guideCue?.page === n && (
+          <div
+            className="ebook-read-highlight"
+            aria-hidden="true"
+            style={{
+              left: guideCue.highlight[0] + "%",
+              top: guideCue.highlight[1] + "%",
+              width: guideCue.highlight[2] + "%",
+              height: guideCue.highlight[3] + "%",
+            }}
+          />
+        )}
         {visible &&
           book.overlays
             .filter((o) => o.page === n)
@@ -280,7 +318,10 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
                   bookId={book.id}
                   draft={draft}
                   onInteract={() => track("media", { elementId: o.id })}
-                  onOpenLesson={id=>{setActiveLessonId(id);setLessonOpen(true);}}
+                  onOpenLesson={(id) => {
+                    setActiveLessonId(id);
+                    setLessonOpen(true);
+                  }}
                 />
               </div>
             ))}
@@ -335,20 +376,55 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
           <button onClick={() => setPlain(!plain)}>
             {plain ? "Flipbook view" : "Page view"}
           </button>
-          {book.overlays.filter(o=>o.kind==="teaching").map(o=><button key={o.id} onClick={()=>{go(o.page-1);setTeachingOpen(o);track("media",{elementId:o.id});}}>▶ {o.teaching.title}</button>)}
-          {book.overlays.some(o=>o.lessonId==="cell-membrane-video")&&<button onClick={()=>{setActiveLessonId("cell-membrane-video");setLessonOpen(true);}}>▶ Watch teaching video</button>}
+          {book.overlays
+            .filter((o) => o.kind === "teaching")
+            .map((o) => (
+              <button
+                key={o.id}
+                onClick={() => {
+                  go(o.page - 1);
+                  setTeachingOpen(o);
+                  track("media", { elementId: o.id });
+                }}
+              >
+                ▶ {o.teaching.title}
+              </button>
+            ))}
+          {book.overlays.some((o) => o.lessonId === "cell-membrane-video") && (
+            <button
+              onClick={() => {
+                setActiveLessonId("cell-membrane-video");
+                setLessonOpen(true);
+              }}
+            >
+              ▶ Watch teaching video
+            </button>
+          )}
           {lesson && (
             <button
               className="ebook-lesson-launch"
               onClick={() => {
                 go(lesson.page - 1);
-                setActiveLessonId("inside-a-cell");setLessonOpen(true);
+                setActiveLessonId("inside-a-cell");
+                setLessonOpen(true);
                 track("media", { elementId: lesson.id });
               }}
             >
               ▶ Play cell lesson
             </button>
           )}
+          {book.id === "55bb2e41-374b-45e5-8e1f-25bb768a522d" &&
+            book.fileId === "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4" && (
+              <button
+                aria-pressed={readAlong}
+                onClick={() => {
+                  setReadAlong((v) => !v);
+                  setGuideCue(null);
+                }}
+              >
+                Listen & follow
+              </button>
+            )}
           {settings.showThumbnails && (
             <button onClick={() => setThumbs(!thumbs)} aria-expanded={thumbs}>
               Pages & chapters
@@ -377,6 +453,16 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
           )}
         </div>
       </div>
+      {readAlong && (
+        <ReadAlong
+          onCue={followCue}
+          pauseSignal={narrationPause}
+          onClose={() => {
+            setReadAlong(false);
+            setGuideCue(null);
+          }}
+        />
+      )}
       {(pdfError || error) && (
         <p role="alert" className="ebook-error">
           {pdfError || error}
@@ -401,8 +487,19 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
           ))}
         </nav>
       )}
-      {teachingOpen&&<TeachingPlayer lesson={teachingOpen.teaching} bookId={book.id} draft={draft} onClose={()=>setTeachingOpen(null)}/>}
-      <LessonPlayer lessonId={activeLessonId} open={lessonOpen} onClose={closeLesson} />
+      {teachingOpen && (
+        <TeachingPlayer
+          lesson={teachingOpen.teaching}
+          bookId={book.id}
+          draft={draft}
+          onClose={() => setTeachingOpen(null)}
+        />
+      )}
+      <LessonPlayer
+        lessonId={activeLessonId}
+        open={lessonOpen}
+        onClose={closeLesson}
+      />
       {doc && (
         <>
           <div
@@ -419,6 +516,9 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
                     (settings.direction === "rtl" ? -1 : 1),
                 );
               }
+            }}
+            onPointerDownCapture={() => {
+              if (guideCueRef.current) setNarrationPause((n) => n + 1);
             }}
             onTouchStart={(e) => {
               if (
