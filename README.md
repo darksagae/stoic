@@ -42,3 +42,7 @@ The provided 26-page Senior One Biology PDF and its 15 chapter shortcuts are inc
 ## Ebook studio tools
 
 Open `/library/manage/ebooks` for Editor, Embed, View stats, Replace PDF and Customize. The reader fits the browser/iframe viewport on opening. Local development uses SQLite/files; a configured Supabase project supports live ebook edits on Vercel without a rebuild after each publish. See `EBOOK_CLOUD_SETUP.md` for account-side setup and limits. `scripts/generate-ebook-audio.mjs` provides a dry run by default and requires explicit `--generate` plus secure ElevenLabs credentials for a billable narration request.
+
+## Cell City — working interactive lesson
+
+Open the Biology ebook and choose **Play cell lesson**, or use the page 2 badge. Students can watch an animated explanation, explore cell structures, compare a green plant cell and answer three challenges with feedback and sound. The activity is self-contained at `public/lessons/inside-a-cell/index.html`, so it needs no paid generation service. Optional narration uses available browser/device speech voices. The studio can insert it with **+ Lesson**.

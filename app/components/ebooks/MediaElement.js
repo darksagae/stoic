@@ -1,4 +1,5 @@
 "use client";
+import LessonPlayer from "./LessonPlayer";
 import { useState } from "react";
 import { videoEmbed, safeEmbedUrl } from "@/lib/library/ebook-schema";
 export default function MediaElement({
@@ -7,8 +8,10 @@ export default function MediaElement({
   draft = false,
   editing = false,
   onInteract,
+  onOpenLesson,
 }) {
   const [loaded, setLoaded] = useState(false);
+  const [lessonOpen, setLessonOpen] = useState(false);
   const src = item.assetId
     ? `/api/library/ebooks/${bookId}/assets/${item.assetId}${draft ? "?draft=1" : ""}`
     : item.url;
@@ -18,6 +21,28 @@ export default function MediaElement({
         <b>{item.kind.toUpperCase()}</b>
         <span>{item.kind === "text" ? item.text : item.label}</span>
       </div>
+    );
+  if (item.kind === "lesson")
+    return (
+      <>
+        <button
+          className="ebook-cell-mission"
+          onClick={(event) => {
+            event.stopPropagation();
+            if (onOpenLesson) onOpenLesson(item.lessonId);
+            else setLessonOpen(true);
+            onInteract?.();
+          }}
+        >
+          <span className="mission-play">▶</span>
+          <span>
+            <b>Cell City</b>
+            <small>Tap, explore & solve 3 challenges</small>
+          </span>
+          <span aria-hidden="true">↗</span>
+        </button>
+        <LessonPlayer open={lessonOpen} onClose={() => setLessonOpen(false)} />
+      </>
     );
   if (item.kind === "text")
     return <div className="ebook-text">{item.text}</div>;

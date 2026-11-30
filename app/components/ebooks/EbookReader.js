@@ -3,6 +3,7 @@ import { useEffect, useRef, useState, useMemo, useCallback } from "react";
 import { createPortal } from "react-dom";
 import { DEFAULT_SETTINGS } from "@/lib/library/ebook-schema";
 import { usePdf } from "./pdf";
+import LessonPlayer from "./LessonPlayer";
 import PdfPage from "./PdfPage";
 import MediaElement from "./MediaElement";
 import "./ebooks.css";
@@ -22,11 +23,28 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
     [plain, setPlain] = useState(false),
     [thumbs, setThumbs] = useState(false),
     [jump, setJump] = useState("1"),
+    [lessonOpen, setLessonOpen] = useState(false),
     [expanded, setExpanded] = useState(
       embedded || (!draft && book.settings.fitToScreen !== false),
     ),
     [layout, setLayout] = useState(null);
+  const closeLesson = useCallback(() => setLessonOpen(false), []);
   const count = doc?.numPages || 0;
+  const lesson = book.overlays.find(
+    (item) => item.kind === "lesson" && item.lessonId === "inside-a-cell",
+  );
+  const autoLessonOpened = useRef(false);
+  useEffect(() => {
+    if (!lesson || autoLessonOpened.current || !nodes.length) return;
+    if (
+      new URLSearchParams(window.location.search).get("lesson") ===
+      "inside-a-cell"
+    ) {
+      autoLessonOpened.current = true;
+      flip.current?.turnToPage(lesson.page - 1);
+      setLessonOpen(true);
+    }
+  }, [nodes.length, lesson]);
   const settings = useMemo(
     () => ({ ...DEFAULT_SETTINGS, ...book.settings }),
     [book.settings],
@@ -259,6 +277,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
                   bookId={book.id}
                   draft={draft}
                   onInteract={() => track("media", { elementId: o.id })}
+                  onOpenLesson={() => setLessonOpen(true)}
                 />
               </div>
             ))}
@@ -313,6 +332,18 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
           <button onClick={() => setPlain(!plain)}>
             {plain ? "Flipbook view" : "Page view"}
           </button>
+          {lesson && (
+            <button
+              className="ebook-lesson-launch"
+              onClick={() => {
+                go(lesson.page - 1);
+                setLessonOpen(true);
+                track("media", { elementId: lesson.id });
+              }}
+            >
+              ▶ Play cell lesson
+            </button>
+          )}
           {settings.showThumbnails && (
             <button onClick={() => setThumbs(!thumbs)} aria-expanded={thumbs}>
               Pages & chapters
@@ -365,6 +396,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
           ))}
         </nav>
       )}
+      <LessonPlayer open={lessonOpen} onClose={closeLesson} />
       {doc && (
         <>
           <div

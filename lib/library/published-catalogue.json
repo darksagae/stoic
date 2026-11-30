@@ -56,7 +56,7 @@
   "ebooks": [
     {
       "id": "55bb2e41-374b-45e5-8e1f-25bb768a522d",
-      "revision": 3,
+      "revision": 4,
       "draft": {
         "pageCount": 26,
         "settings": {
@@ -67,7 +67,22 @@
           "showThumbnails": true,
           "direction": "ltr"
         },
-        "overlays": [],
+        "overlays": [
+          {
+            "id": "bece11ab-bac0-49cd-a611-c8184fdc962f",
+            "kind": "lesson",
+            "lessonId": "inside-a-cell",
+            "page": 2,
+            "label": "Cell City — interactive cell biology lesson",
+            "url": "",
+            "assetId": "",
+            "text": "",
+            "x": 5,
+            "y": 0,
+            "width": 90,
+            "height": 9
+          }
+        ],
         "contents": [
           {
             "title": "Exercises & activity of integration",
@@ -131,7 +146,7 @@
           }
         ],
         "fileId": "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4",
-        "publishedAt": "2026-11-29T23:56:34.676Z"
+        "publishedAt": "2026-11-30T01:35:59.663223Z"
       },
       "published": {
         "pageCount": 26,
@@ -143,7 +158,22 @@
           "showThumbnails": true,
           "direction": "ltr"
         },
-        "overlays": [],
+        "overlays": [
+          {
+            "id": "bece11ab-bac0-49cd-a611-c8184fdc962f",
+            "kind": "lesson",
+            "lessonId": "inside-a-cell",
+            "page": 2,
+            "label": "Cell City — interactive cell biology lesson",
+            "url": "",
+            "assetId": "",
+            "text": "",
+            "x": 5,
+            "y": 0,
+            "width": 90,
+            "height": 9
+          }
+        ],
         "contents": [
           {
             "title": "Exercises & activity of integration",
@@ -207,9 +237,9 @@
           }
         ],
         "fileId": "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4",
-        "publishedAt": "2026-11-29T23:56:34.676Z"
+        "publishedAt": "2026-11-30T01:35:59.663223Z"
       },
-      "updatedAt": "2026-11-29T23:56:34.676Z"
+      "updatedAt": "2026-11-30T01:35:59.663223Z"
     }
   ]
 }

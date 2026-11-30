@@ -158,8 +158,14 @@ export default function EbookStudio({ id, initialPanel = "Editor" }) {
     const item = {
       id: crypto.randomUUID(),
       kind,
+      ...(kind === "lesson" ? { lessonId: "inside-a-cell" } : {}),
       page,
-      label: kind === "text" ? "Study note" : `New ${kind}`,
+      label:
+        kind === "text"
+          ? "Study note"
+          : kind === "lesson"
+            ? "Cell City interactive lesson"
+            : `New ${kind}`,
       text: kind === "text" ? "Write your note here." : "",
       url: "",
       assetId: "",
@@ -480,7 +486,15 @@ export default function EbookStudio({ id, initialPanel = "Editor" }) {
           </aside>
           <section className="ebook-editor">
             <div className="ebook-add-toolbar" aria-label="Add page content">
-              {["video", "audio", "image", "link", "text", "embed"].map((k) => (
+              {[
+                "video",
+                "audio",
+                "image",
+                "link",
+                "text",
+                "embed",
+                "lesson",
+              ].map((k) => (
                 <button key={k} disabled={!doc || busy} onClick={() => add(k)}>
                   + {k[0].toUpperCase() + k.slice(1)}
                 </button>
@@ -599,7 +613,14 @@ export default function EbookStudio({ id, initialPanel = "Editor" }) {
                         }
                       />
                     </label>
-                    {item.kind === "text" ? (
+                    {item.kind === "lesson" ? (
+                      <p className="ebook-help">
+                        Cell City is a built-in interactive Biology lesson: an
+                        animated cell tour, clickable parts, three challenges
+                        and optional device narration. It opens over the ebook
+                        and returns students to their page.
+                      </p>
+                    ) : item.kind === "text" ? (
                       <label>
                         Text
                         <textarea

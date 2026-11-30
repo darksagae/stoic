@@ -31,3 +31,9 @@ For a persistent Node deployment, securely configure `ADMIN_API_SECRET` and `LIB
 ## Current studio navigation
 
 `/library/manage/ebooks` lists ebooks with Editor, Embed, View stats, Replace PDF and Customize shortcuts. Embed supplies an iframe for `/embed/ebooks/ID`. Customize includes background presets, automatic viewport fitting and anonymous-statistics controls. The student reader keeps the full page and its controls inside the available viewport; browser fullscreen is optional. No cloud account or credentials are created by this repository.
+
+## Playable Cell City sample
+
+The published Senior One Biology ebook now includes a Cell City activity on page 2. Use **Play cell lesson** in the reader toolbar or tap the page badge. The lesson opens over the book and returns to the same page. It includes an animated explanation, clickable animal/green-plant cells, three challenges, retry hints, sound effects and earned stars. Optional device narration depends on browser voices; it is not a paid ElevenLabs recording. The student activity runs from public static assets without a database, API key or provider account.
+
+The studio offers **+ Lesson** to insert the registered Cell City companion into a draft. Only registered lesson IDs are accepted; arbitrary embedded scripts are not used. The direct demo URL is `/library/ebooks/55bb2e41-374b-45e5-8e1f-25bb768a522d?lesson=inside-a-cell`.
