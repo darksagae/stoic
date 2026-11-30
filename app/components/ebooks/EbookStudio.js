@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePdf } from "./pdf";
 import PdfPage from "./PdfPage";
 import EbookReader from "./EbookReader";
+import TeachingStudio from "./TeachingStudio";
 import MediaElement from "./MediaElement";
 import { EmbedPanel, StatsPanel, ReplacePdfPanel } from "./StudioPanels";
 import { DEFAULT_SETTINGS } from "@/lib/library/ebook-schema";
@@ -334,7 +335,7 @@ export default function EbookStudio({ id, initialPanel = "Editor" }) {
       )}
       {busy && <p role="status">Saving…</p>}
       <nav className="ebook-studio-nav" aria-label="Ebook tools">
-        {["Editor", "Embed", "View stats", "Replace PDF", "Customize"].map(
+        {["Editor", "Teaching", "Embed", "View stats", "Replace PDF", "Customize"].map(
           (name) => (
             <button
               key={name}
@@ -360,7 +361,9 @@ export default function EbookStudio({ id, initialPanel = "Editor" }) {
           ),
         )}
       </nav>
-      {panel === "Embed" ? (
+      {panel === "Teaching" ? (
+        <TeachingStudio id={id} config={config} patch={patch} page={page} onRecord={setRecord} published={record.published}/>
+      ) : panel === "Embed" ? (
         <EmbedPanel id={id} published={!!record.published} />
       ) : panel === "View stats" ? (
         <StatsPanel id={id} overlays={config.overlays} />

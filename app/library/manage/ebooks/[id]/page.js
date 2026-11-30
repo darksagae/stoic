@@ -11,6 +11,7 @@ export default async function StudioPage({ params, searchParams }) {
         initialPanel={
           [
             "Editor",
+            "Teaching",
             "Embed",
             "View stats",
             "Replace PDF",

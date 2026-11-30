@@ -1,3 +1,4 @@
+import { teachingAssets } from "@/lib/library/teaching";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { get, libraryRoot } from "@/lib/library/store";
@@ -21,7 +22,7 @@ export async function GET(request, { params }) {
       : await readPublishedEbook(id);
   } catch {}
   const asset = await readEbookFile(id, assetId, "media");
-  if (!book || !asset || !book.overlays.some((o) => o.assetId === assetId))
+  if (!book || !asset || (!draft && !(book.overlays.some((o) => o.assetId === assetId) || teachingAssets(book).includes(assetId))))
     return new Response("Media not found.", { status: 404 });
   if (asset.storagePath) {
     try {

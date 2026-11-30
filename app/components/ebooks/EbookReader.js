@@ -3,6 +3,7 @@ import { useEffect, useRef, useState, useMemo, useCallback } from "react";
 import { createPortal } from "react-dom";
 import { DEFAULT_SETTINGS } from "@/lib/library/ebook-schema";
 import { usePdf } from "./pdf";
+import TeachingPlayer from "./TeachingPlayer";
 import LessonPlayer from "./LessonPlayer";
 import PdfPage from "./PdfPage";
 import MediaElement from "./MediaElement";
@@ -23,6 +24,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
     [plain, setPlain] = useState(false),
     [thumbs, setThumbs] = useState(false),
     [jump, setJump] = useState("1"),
+    [teachingOpen,setTeachingOpen] = useState(null),
     [lessonOpen, setLessonOpen] = useState(false),
     [expanded, setExpanded] = useState(
       embedded || (!draft && book.settings.fitToScreen !== false),
@@ -332,6 +334,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
           <button onClick={() => setPlain(!plain)}>
             {plain ? "Flipbook view" : "Page view"}
           </button>
+          {book.overlays.filter(o=>o.kind==="teaching").map(o=><button key={o.id} onClick={()=>{go(o.page-1);setTeachingOpen(o);track("media",{elementId:o.id});}}>▶ {o.teaching.title}</button>)}
           {lesson && (
             <button
               className="ebook-lesson-launch"
@@ -396,6 +399,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
           ))}
         </nav>
       )}
+      {teachingOpen&&<TeachingPlayer lesson={teachingOpen.teaching} bookId={book.id} draft={draft} onClose={()=>setTeachingOpen(null)}/>}
       <LessonPlayer open={lessonOpen} onClose={closeLesson} />
       {doc && (
         <>

@@ -1,4 +1,5 @@
 "use client";
+import TeachingPlayer from "./TeachingPlayer";
 import LessonPlayer from "./LessonPlayer";
 import { useState } from "react";
 import { videoEmbed, safeEmbedUrl } from "@/lib/library/ebook-schema";
@@ -22,6 +23,7 @@ export default function MediaElement({
         <span>{item.kind === "text" ? item.text : item.label}</span>
       </div>
     );
+  if(item.kind === "teaching") return <><button className="ebook-cell-mission" onClick={e=>{e.stopPropagation();setLessonOpen(true);onInteract?.();}}><span className="mission-play">▶</span><span><b>{item.teaching.title}</b><small>Listen, think & learn</small></span></button>{lessonOpen&&<TeachingPlayer lesson={item.teaching} bookId={bookId} draft={draft} onClose={()=>setLessonOpen(false)}/>}</>;
   if (item.kind === "lesson")
     return (
       <>
