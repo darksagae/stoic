@@ -1,6 +1,6 @@
 // Run beside the local admin. One job at a time; Vercel never runs inference.
 import { cloudEbooksConfigured } from "../lib/library/ebook-cloud.js";
-import { all, put } from "../lib/library/store.js";
+import { all, put, libraryRoot } from "../lib/library/store.js";
 import { uploadEbookFile } from "../lib/library/ebook-service.js";
 import { mkdtemp, writeFile, readFile, rm, open } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -75,6 +75,33 @@ try {
       const dir = await mkdtemp(join(tmpdir(), "stoic-voice-"));
       put("voice_jobs", { ...job, state: "running" });
       try {
+        if (job.type === "video") {
+          const scenes = job.lesson.lines.map((l) => ({
+            name: job.lesson.cast[l.role].name,
+            text: l.text,
+            pauseMs: l.pauseMs,
+            audio: join(libraryRoot(), "media", l.assetId),
+          }));
+          await writeFile(
+            join(dir, "video.json"),
+            JSON.stringify({ title: job.lesson.title, scenes }),
+          );
+          await run([
+            "scripts/render-teaching-video.py",
+            "--input",
+            join(dir, "video.json"),
+            "--output",
+            join(dir, "lesson.mp4"),
+          ]);
+          const bytes = await readFile(join(dir, "lesson.mp4"));
+          const { file } = await uploadEbookFile(
+            job.bookId,
+            new File([bytes], "lesson.mp4", { type: "video/mp4" }),
+            "video",
+          );
+          put("voice_jobs", { ...job, state: "complete", assetId: file.id });
+          continue;
+        }
         await writeFile(join(dir, "script.txt"), job.text);
         await run([
           "voice/make_audio.py",

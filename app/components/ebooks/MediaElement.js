@@ -38,12 +38,12 @@ export default function MediaElement({
         >
           <span className="mission-play">▶</span>
           <span>
-            <b>Cell City</b>
-            <small>Tap, explore & solve 3 challenges</small>
+            <b>{item.lessonId==="cell-membrane-video"?"Watch the teaching video":"Cell City"}</b>
+            <small>{item.lessonId==="cell-membrane-video"?"Teacher + learner + quiz host":"Tap, explore & solve 3 challenges"}</small>
           </span>
           <span aria-hidden="true">↗</span>
         </button>
-        <LessonPlayer open={lessonOpen} onClose={() => setLessonOpen(false)} />
+        <LessonPlayer lessonId={item.lessonId} open={lessonOpen} onClose={() => setLessonOpen(false)} />
       </>
     );
   if (item.kind === "text")

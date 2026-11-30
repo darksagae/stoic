@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:04,533
+Teacher: Imagine your school gate let absolutely anything inside. What could go wrong?
+
+2
+00:00:05,033 --> 00:00:09,018
+Curious learner: Even goats could walk into class! Does a cell need a gatekeeper too?
+
+3
+00:00:09,418 --> 00:00:12,926
+Teacher: Exactly! The cell membrane regulates what enters and leaves the cell. It is
+
+4
+00:00:12,926 --> 00:00:16,434
+Teacher: selectively permeable. Think selective: some substances pass more easily than
+
+5
+00:00:16,434 --> 00:00:19,943
+Teacher: others.
+
+6
+00:00:20,543 --> 00:00:23,597
+Quiz host: Your turn. Which structure controls entry and exit: the membrane, or the
+
+7
+00:00:23,597 --> 00:00:26,652
+Quiz host: nucleus? Take a moment to choose.
+
+8
+00:00:29,652 --> 00:00:34,078
+Teacher: The cell membrane! The nucleus has a different job. It contains DNA, the genetic
+
+9
+00:00:34,078 --> 00:00:38,505
+Teacher: instructions that help control the cell’s activities.
+
+10
+00:00:39,005 --> 00:00:42,501
+Curious learner: Got it! Membrane for entry and exit. Nucleus for genetic instructions. Now I can
+
+11
+00:00:42,501 --> 00:00:45,997
+Curious learner: explain the difference!

@@ -25,6 +25,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
     [thumbs, setThumbs] = useState(false),
     [jump, setJump] = useState("1"),
     [teachingOpen,setTeachingOpen] = useState(null),
+    [activeLessonId,setActiveLessonId]=useState("inside-a-cell"),
     [lessonOpen, setLessonOpen] = useState(false),
     [expanded, setExpanded] = useState(
       embedded || (!draft && book.settings.fitToScreen !== false),
@@ -279,7 +280,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
                   bookId={book.id}
                   draft={draft}
                   onInteract={() => track("media", { elementId: o.id })}
-                  onOpenLesson={() => setLessonOpen(true)}
+                  onOpenLesson={id=>{setActiveLessonId(id);setLessonOpen(true);}}
                 />
               </div>
             ))}
@@ -335,12 +336,13 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
             {plain ? "Flipbook view" : "Page view"}
           </button>
           {book.overlays.filter(o=>o.kind==="teaching").map(o=><button key={o.id} onClick={()=>{go(o.page-1);setTeachingOpen(o);track("media",{elementId:o.id});}}>▶ {o.teaching.title}</button>)}
+          {book.overlays.some(o=>o.lessonId==="cell-membrane-video")&&<button onClick={()=>{setActiveLessonId("cell-membrane-video");setLessonOpen(true);}}>▶ Watch teaching video</button>}
           {lesson && (
             <button
               className="ebook-lesson-launch"
               onClick={() => {
                 go(lesson.page - 1);
-                setLessonOpen(true);
+                setActiveLessonId("inside-a-cell");setLessonOpen(true);
                 track("media", { elementId: lesson.id });
               }}
             >
@@ -400,7 +402,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
         </nav>
       )}
       {teachingOpen&&<TeachingPlayer lesson={teachingOpen.teaching} bookId={book.id} draft={draft} onClose={()=>setTeachingOpen(null)}/>}
-      <LessonPlayer open={lessonOpen} onClose={closeLesson} />
+      <LessonPlayer lessonId={activeLessonId} open={lessonOpen} onClose={closeLesson} />
       {doc && (
         <>
           <div

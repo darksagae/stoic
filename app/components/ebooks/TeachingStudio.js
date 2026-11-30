@@ -5,6 +5,7 @@ import {
   VOICES,
   ROLES,
   lineKey,
+  videoKey,
   readyLine,
   starterLesson,
 } from "@/lib/library/teaching";
@@ -32,10 +33,23 @@ export default function TeachingStudio({
     [busy, setBusy] = useState(false),
     [preview, setPreview] = useState(false),
     [audition, setAudition] = useState(""),
-    [favorites, setFavorites] = useState([]);
+    [favorites, setFavorites] = useState([]),
+    [draftAvailable, setDraftAvailable] = useState(false),
+    [draftLocal, setDraftLocal] = useState(false),
+    [draftTitle, setDraftTitle] = useState("Cell biology"),
+    [source, setSource] = useState(""),
+    [candidate, setCandidate] = useState(null);
   const audio = useRef(null);
   const item = lessons.find((l) => l.id === selected) || lessons[0],
     lesson = item?.teaching;
+  useEffect(() => {
+    api("/api/library/admin/drafting")
+      .then((s) => {
+        setDraftAvailable(s.available);
+        setDraftLocal(s.local);
+      })
+      .catch(() => {});
+  }, []);
   useEffect(() => {
     try {
       setFavorites(
@@ -66,6 +80,48 @@ export default function TeachingStudio({
       audio.current?.pause();
     };
   }, [id]);
+  function applyCandidate() {
+    const teaching = {
+      ...candidate,
+      cast: structuredClone(config.teachingCast || candidate.cast),
+      lines: candidate.lines.map((l) => ({
+        ...l,
+        id: crypto.randomUUID(),
+        assetId: "",
+        audioKey: "",
+      })),
+    };
+    const o = {
+      id: crypto.randomUUID(),
+      kind: "teaching",
+      label: teaching.title,
+      page,
+      x: 5,
+      y: 1,
+      width: 90,
+      height: 9,
+      text: "",
+      url: "",
+      assetId: "",
+      linkUrl: "",
+      teaching,
+    };
+    patch({ overlays: [...config.overlays, o] });
+    setSelected(o.id);
+    setCandidate(null);
+    setMessage(
+      "Draft added. Review the facts and wording before generating audio.",
+    );
+  }
+  async function queueVideo() {
+    const job = await api(`/api/library/admin/ebooks/${id}/voices`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action: "video", lesson }),
+    });
+    setJobs((old) => [job, ...old.filter((j) => j.id !== job.id)]);
+    setMessage("Video job " + job.state + ". Keep the CPU worker running.");
+  }
   function update(next) {
     patch({
       overlays: config.overlays.map((o) =>
@@ -190,6 +246,83 @@ export default function TeachingStudio({
           </select>
         </label>
       )}
+      <section className="teaching-line">
+        <h3>Draft a teaching script</h3>
+        <p>
+          {draftAvailable
+            ? draftLocal
+              ? "Connected local AI model. No provider API credits used."
+              : "Connected AI drafting provider. A request may use your provider credits."
+            : "No AI drafting provider connected. Manual writing and the labelled example work without one."}
+        </p>
+        <label>
+          Draft topic
+          <input
+            value={draftTitle}
+            maxLength={120}
+            onChange={(e) => setDraftTitle(e.target.value)}
+          />
+        </label>
+        <label>
+          Reference notes for the draft
+          <textarea
+            value={source}
+            maxLength={12000}
+            onChange={(e) => setSource(e.target.value)}
+            placeholder="Paste the specific notes this explanation should teach."
+          />
+        </label>
+        <button
+          disabled={busy || !draftAvailable || source.trim().length < 40}
+          onClick={() =>
+            action(async () => {
+              const d = await api("/api/library/admin/drafting", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ title: draftTitle, source }),
+              });
+              setCandidate(d.lesson);
+            })
+          }
+        >
+          Draft with connected AI
+        </button>
+        <button
+          disabled={busy}
+          onClick={() =>
+            action(async () => {
+              const d = await api("/lessons/cell-membrane/script.json");
+              setCandidate(d);
+              setMessage(
+                "Loaded the AI-authored Biology example prepared for this project. This is an example, not a live drafting request.",
+              );
+            })
+          }
+        >
+          Load Biology example
+        </button>{" "}
+        <a
+          href="/lessons/cell-membrane/index.html"
+          target="_blank"
+          rel="noopener"
+        >
+          Watch the finished example ↗
+        </a>
+        {candidate && (
+          <div>
+            <h4>Review draft: {candidate.title}</h4>
+            {candidate.lines.map((l, i) => (
+              <p key={i}>
+                <strong>{candidate.cast[l.role].name}:</strong> {l.text}
+              </p>
+            ))}
+            <button onClick={applyCandidate}>
+              Add reviewed draft as a new lesson
+            </button>
+            <button onClick={() => setCandidate(null)}>Discard draft</button>
+          </div>
+        )}
+      </section>
       {lesson && (
         <>
           <div className="teaching-fields">
@@ -626,6 +759,65 @@ export default function TeachingStudio({
           >
             Export script for local generation
           </button>
+          <section className="teaching-line">
+            <h3>Make a captioned lesson video</h3>
+            <p>
+              Combines your finished character recordings with gently moving
+              visual cards and captions. No presenter avatar or generative video
+              service is used. Maximum 12 lines and six minutes.
+            </p>
+            <button
+              disabled={
+                busy ||
+                !available ||
+                lesson.lines.some((l) => !readyLine(l, lesson.cast)) ||
+                lesson.lines.length > 12
+              }
+              onClick={() => action(queueVideo)}
+            >
+              Render captioned video on CPU
+            </button>
+            {jobs
+              .filter((j) => j.type === "video" && j.key === videoKey(lesson))
+              .slice(0, 1)
+              .map((j) => (
+                <div key={j.id}>
+                  <p>
+                    Video: {j.state} {j.error || ""}
+                  </p>
+                  {j.state === "complete" && (
+                    <button
+                      onClick={() => {
+                        patch({
+                          overlays: [
+                            ...config.overlays,
+                            {
+                              id: crypto.randomUUID(),
+                              kind: "video",
+                              label: lesson.title + " — video",
+                              page: item.page,
+                              x: 5,
+                              y: 12,
+                              width: 90,
+                              height: 45,
+                              text: "",
+                              url: "",
+                              assetId: j.assetId,
+                              linkUrl: "",
+                            },
+                          ],
+                        });
+                        setMessage(
+                          "Video added to the page. Save and preview; adjust its placement in Editor.",
+                        );
+                      }}
+                    >
+                      Attach video to this page
+                    </button>
+                  )}
+                </div>
+              ))}
+          </section>
           <p>
             <strong>
               {lesson.lines.filter((l) => readyLine(l, lesson.cast)).length} /{" "}

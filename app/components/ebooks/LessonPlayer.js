@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
-export default function LessonPlayer({ open, onClose }) {
+export default function LessonPlayer({ open, onClose, lessonId="inside-a-cell" }) {
   const frame = useRef(null),
     close = useRef(null);
   useEffect(() => {
@@ -28,7 +28,7 @@ export default function LessonPlayer({ open, onClose }) {
       className="cell-lesson-modal"
       role="dialog"
       aria-modal="true"
-      aria-label="Cell City interactive lesson"
+      aria-label={lessonId==="cell-membrane-video"?"Cell membrane teaching video":"Cell City interactive lesson"}
       onKeyDown={(event) => {
         event.stopPropagation();
         if (event.key === "Escape") onClose();
@@ -49,7 +49,7 @@ export default function LessonPlayer({ open, onClose }) {
       <header>
         <div>
           <span>STOIC LABS · INSIDE YOUR EBOOK</span>
-          <strong>Cell City — explore, play, learn.</strong>
+          <strong>{lessonId==="cell-membrane-video"?"The cell’s smart boundary — video lesson":"Cell City — explore, play, learn."}</strong>
         </div>
         <button ref={close} onClick={onClose}>
           ← Back to book
@@ -57,8 +57,8 @@ export default function LessonPlayer({ open, onClose }) {
       </header>
       <iframe
         ref={frame}
-        src="/lessons/inside-a-cell/index.html"
-        title="Cell City interactive lesson"
+        src={lessonId==="cell-membrane-video"?"/lessons/cell-membrane/index.html":"/lessons/inside-a-cell/index.html"}
+        title={lessonId==="cell-membrane-video"?"Cell membrane teaching video":"Cell City interactive lesson"}
         allow="autoplay"
       />
     </section>,

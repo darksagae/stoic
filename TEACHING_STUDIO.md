@@ -42,3 +42,24 @@ Upload the resulting files to their matching dialogue lines. Local generation to
 Included: 28-voice auditions, favorites, cast per ebook, editable/reorderable multi-speaker dialogue, thinking pauses, optional multiple-choice checkpoints with feedback, cached CPU jobs, matching-audio import, draft/publication checks, published-edition restore, transcript player and page placement. Optional AI drafting, animated video production, scored quizzes for newly authored lessons, historical version archives and lesson-specific analytics are future work. The existing Cell City interactive quiz remains available.
 
 Validation: schema/publication tests plus browser flow covering admin authentication, import, actual Kokoro CPU generation, cast persistence, attachment, publication, outdated audio rejection, student playback, pause and close. Tests use an isolated library database.
+
+## AI drafting and captioned video production
+
+The Teaching tab now includes **Draft a teaching script**, a review step and **Render captioned video on CPU**.
+
+- **Load Biology example** loads a labelled AI-authored example prepared for this project. It does not call a provider or consume credits. Review it and choose **Add reviewed draft as a new lesson**. The finished 46-second example is at `/lessons/cell-membrane/index.html` and is attached to page 2 of the packaged Biology ebook.
+- **Draft with connected AI** uses reference notes you paste. Provider output is validated, given fresh line IDs and presented for review; it never silently replaces the current lesson or publishes. Review scientific facts, analogies and pronunciation yourself.
+- For a local, OpenAI-compatible model server (for example Ollama), set `TEACHING_AI_URL=http://127.0.0.1:11434/v1/chat/completions` and `TEACHING_AI_MODEL` to a model actually installed on your machine. No API key is required for loopback HTTP. A local model is NOT installed in this environment; blocked model downloads remain a prerequisite. This connector is contract-tested with simulated provider responses, not verified against a running local language model.
+- For a hosted OpenAI-compatible provider, set `TEACHING_AI_URL` to its full HTTPS chat-completions endpoint, `TEACHING_AI_MODEL` to its supported model and `TEACHING_AI_KEY` securely. The provider must support JSON-object responses. A click may incur that provider's fees. No hosted key is configured here and no billable drafting request has been made. Never put a key in browser code or in a script export.
+
+After narration is ready, render the video, keep `node scripts/voice-worker.mjs` running, and click **Attach video to this page** when it completes. Save and preview before publishing. The local worker creates an MP4 using your recorded voices, gently moving visual cards and burned-in captions. It does not create a human presenter or invent topic-specific diagrams. The supplied Biology example includes a deliberately authored cell diagram. Caption phrase timings are approximate; review them before publication. Video jobs are limited to 12 lines and six minutes and use the existing 20 MB upload cap.
+
+CPU rendering needs ffmpeg/ffprobe with libx264 and libass, Pillow (included in `voice/requirements/kokoro.txt`), and DejaVu Sans at `/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf`. This renderer was tested on Linux. For Windows, use a suitable Linux/WSL setup; other operating systems need font-path configuration before video rendering.
+
+To rebuild the supplied example from the repository root:
+
+```sh
+OMP_NUM_THREADS=4 .local/voice-envs/kokoro/bin/python scripts/build-video-example.py
+```
+
+The example's script is `voice/projects/membrane-example.json`; finished MP4, script and caption files are in `public/lessons/cell-membrane/`. Vercel can serve those files. It cannot host the CPU renderer or reach a model server running on your personal computer's loopback address. Hosted admin users can import finished videos through Editor → Video.

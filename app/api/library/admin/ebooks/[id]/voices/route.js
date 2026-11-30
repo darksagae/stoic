@@ -1,12 +1,17 @@
 import { cloudEbooksConfigured } from "@/lib/library/ebook-cloud";
 import { randomUUID } from "node:crypto";
-import { all, put } from "@/lib/library/store";
+import { all, put, get } from "@/lib/library/store";
 import {
   requireEbookAdmin,
   readEbookRecord,
 } from "@/lib/library/ebook-service";
 import { jsonInput, failure } from "@/lib/library/http";
-import { teachingSchema, lineKey } from "@/lib/library/teaching";
+import {
+  teachingSchema,
+  lineKey,
+  readyLine,
+  videoKey,
+} from "@/lib/library/teaching";
 export const runtime = "nodejs";
 export async function GET(request, { params }) {
   const denied = requireEbookAdmin(request);
@@ -37,6 +42,42 @@ export async function POST(request, { params }) {
     await readEbookRecord(id);
     const input = await jsonInput(request, 100000);
     const lesson = teachingSchema.parse(input.lesson);
+    if (input.action === "video") {
+      if (lesson.lines.length > 12)
+        throw Error("Use at most 12 lines per video.");
+      if (
+        lesson.lines.some(
+          (l) =>
+            !readyLine(l, lesson.cast) ||
+            get("media", l.assetId)?.kind !== "audio",
+        )
+      )
+        throw Error("Finish every audio line before making the video.");
+      const key = videoKey(lesson),
+        old = all("voice_jobs").find(
+          (j) =>
+            j.bookId === id &&
+            j.key === key &&
+            ["queued", "running", "complete"].includes(j.state),
+        );
+      if (old) return Response.json(old);
+      if (
+        all("voice_jobs").filter((j) => ["queued", "running"].includes(j.state))
+          .length >= 60
+      )
+        throw Error("The queue is full.");
+      return Response.json(
+        put("voice_jobs", {
+          id: randomUUID(),
+          bookId: id,
+          key,
+          type: "video",
+          lesson,
+          state: "queued",
+          createdAt: new Date().toISOString(),
+        }),
+      );
+    }
     const line = lesson.lines.find((l) => l.id === input.lineId);
     if (!line) throw Error("Choose a dialogue line.");
     const key = lineKey(line, lesson.cast);
