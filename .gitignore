@@ -34,3 +34,7 @@ preview*.png
 
 # Recreated by npm postinstall
 /public/vendor/pdf/
+
+# Python voice worker caches
+__pycache__/
+*.pyc

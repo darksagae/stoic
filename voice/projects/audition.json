@@ -1,0 +1,60 @@
+{
+  "id": "cell-city-audition",
+  "title": "Cell City — three-character neural voice pack",
+  "cast": {
+    "teacher": {
+      "name": "Teacher",
+      "engine": "kokoro",
+      "style": "Warm, clear and curious. Conversational teaching with gentle emphasis.",
+      "speed": 0.98,
+      "voices": {
+        "kokoro": "af_heart",
+        "qwen": "Ryan",
+        "parler": "Laura",
+        "dia2": "S1",
+        "csm": "0"
+      },
+      "referenceText": "Hi! I’m your Biology teacher. Let’s explore Cell City together. Every tiny part has a job, and you’re about to find out why."
+    },
+    "student": {
+      "name": "Curious learner",
+      "engine": "kokoro",
+      "style": "Bright, curious and lightly surprised. Natural questions, not exaggerated shouting.",
+      "speed": 1.03,
+      "voices": {
+        "kokoro": "am_puck",
+        "qwen": "Aiden",
+        "parler": "Jon",
+        "dia2": "S2",
+        "csm": "1"
+      },
+      "referenceText": "Wait, a whole city inside one cell? That sounds amazing! I’ve got questions. Who keeps the instructions, and who checks what gets inside?"
+    },
+    "host": {
+      "name": "Quiz host",
+      "engine": "kokoro",
+      "style": "Friendly and energetic. Clear game-show pacing without shouting.",
+      "speed": 1.04,
+      "voices": {
+        "kokoro": "bf_emma",
+        "qwen": "Aiden",
+        "parler": "David",
+        "csm": "2"
+      },
+      "referenceText": "Welcome, Cell City recruit! Three challenges, three stars. Listen for clues, tap your answer, and let’s see what you know!"
+    }
+  },
+  "segments": [
+    {
+      "id": "sample-teacher",
+      "role": "teacher",
+      "text": "Hi! I’m your Biology teacher. Let’s explore Cell City together. Every tiny part has a job, and you’re about to find out why."
+    },
+    {
+      "id": "sample-student",
+      "role": "student",
+      "text": "Wait, a whole city inside one cell? That sounds amazing! I’ve got questions. Who keeps the instructions, and who checks what gets inside?"
+    }
+  ],
+  "dialogues": {}
+}

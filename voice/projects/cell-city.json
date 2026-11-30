@@ -1,0 +1,242 @@
+{
+  "id": "cell-city-voices",
+  "title": "Cell City — three-character neural voice pack",
+  "cast": {
+    "teacher": {
+      "name": "Teacher",
+      "engine": "kokoro",
+      "style": "Warm, clear and curious. Conversational teaching with gentle emphasis.",
+      "speed": 0.98,
+      "voices": {
+        "kokoro": "af_heart",
+        "qwen": "Ryan",
+        "parler": "Laura",
+        "dia2": "S1",
+        "csm": "0"
+      },
+      "referenceText": "Hi! I’m your Biology teacher. Let’s explore Cell City together. Every tiny part has a job, and you’re about to find out why."
+    },
+    "student": {
+      "name": "Curious learner",
+      "engine": "kokoro",
+      "style": "Bright, curious and lightly surprised. Natural questions, not exaggerated shouting.",
+      "speed": 1.03,
+      "voices": {
+        "kokoro": "am_puck",
+        "qwen": "Aiden",
+        "parler": "Jon",
+        "dia2": "S2",
+        "csm": "1"
+      },
+      "referenceText": "Wait, a whole city inside one cell? That sounds amazing! I’ve got questions. Who keeps the instructions, and who checks what gets inside?"
+    },
+    "host": {
+      "name": "Quiz host",
+      "engine": "kokoro",
+      "style": "Friendly and energetic. Clear game-show pacing without shouting.",
+      "speed": 1.04,
+      "voices": {
+        "kokoro": "bf_emma",
+        "qwen": "Aiden",
+        "parler": "David",
+        "csm": "2"
+      },
+      "referenceText": "Welcome, Cell City recruit! Three challenges, three stars. Listen for clues, tap your answer, and let’s see what you know!"
+    }
+  },
+  "segments": [
+    {
+      "id": "tour0-1",
+      "role": "teacher",
+      "text": "Welcome to Cell City! Think of a cell as a busy school, with different teams doing different jobs."
+    },
+    {
+      "id": "tour0-2",
+      "role": "student",
+      "text": "A school inside a cell? Then who keeps all the instructions?"
+    },
+    {
+      "id": "tour0-3",
+      "role": "teacher",
+      "text": "The nucleus. It contains D N A: instructions that help control the cell’s activities."
+    },
+    {
+      "id": "tour1-1",
+      "role": "student",
+      "text": "So what stops just anything from rushing inside?"
+    },
+    {
+      "id": "tour1-2",
+      "role": "teacher",
+      "text": "The cell membrane. It regulates what enters and leaves. Think of a smart boundary, not an open gate."
+    },
+    {
+      "id": "tour2-1",
+      "role": "teacher",
+      "text": "Inside the boundary, there is work to do. Many chemical reactions happen in the cytoplasm."
+    },
+    {
+      "id": "tour2-2",
+      "role": "student",
+      "text": "So the cytoplasm is our busy workshop. Got it!"
+    },
+    {
+      "id": "tour3-1",
+      "role": "student",
+      "text": "All that work needs energy. Where does the cell get it?"
+    },
+    {
+      "id": "tour3-2",
+      "role": "teacher",
+      "text": "Mitochondria release usable energy from food during respiration. Plant cells have them too!"
+    },
+    {
+      "id": "tour4-1",
+      "role": "teacher",
+      "text": "Now for the plant twist. A plant cell has a cellulose wall for support, and a large vacuole holding cell sap."
+    },
+    {
+      "id": "tour4-2",
+      "role": "student",
+      "text": "Same core team, plus some extra tools. I like it!"
+    },
+    {
+      "id": "tour5-1",
+      "role": "teacher",
+      "text": "Chloroplasts contain chlorophyll, which absorbs light for photosynthesis."
+    },
+    {
+      "id": "tour5-2",
+      "role": "student",
+      "text": "Does every plant cell have chloroplasts?"
+    },
+    {
+      "id": "tour5-3",
+      "role": "teacher",
+      "text": "No. Green leaf cells have them. Root cells generally do not."
+    },
+    {
+      "id": "fact-nucleus",
+      "role": "teacher",
+      "text": "Think of the nucleus as the instruction library. It contains DNA, which helps control what the cell does."
+    },
+    {
+      "id": "fact-membrane",
+      "role": "teacher",
+      "text": "The membrane is a smart boundary. It regulates what enters and leaves the cell."
+    },
+    {
+      "id": "fact-cytoplasm",
+      "role": "teacher",
+      "text": "The cytoplasm is a busy workshop. Many of the cell’s chemical reactions happen here."
+    },
+    {
+      "id": "fact-mitochondrion",
+      "role": "teacher",
+      "text": "Mitochondria release usable energy from food during respiration. Plant cells have them too."
+    },
+    {
+      "id": "fact-wall",
+      "role": "teacher",
+      "text": "The plant cell wall gives support. The membrane is still there, just inside it."
+    },
+    {
+      "id": "fact-chloroplast",
+      "role": "teacher",
+      "text": "Chloroplasts are light catchers. Their chlorophyll absorbs light for photosynthesis. Not every plant cell has chloroplasts."
+    },
+    {
+      "id": "fact-vacuole",
+      "role": "teacher",
+      "text": "The large vacuole contains cell sap. Water inside helps the plant cell stay firm."
+    },
+    {
+      "id": "question-0",
+      "role": "host",
+      "text": "A cell needs to control what gets in and out. Which part takes the job?"
+    },
+    {
+      "id": "correct-0",
+      "role": "teacher",
+      "text": "The membrane regulates entry and exit. A cell needs the right substances—not everything around it."
+    },
+    {
+      "id": "question-1",
+      "role": "host",
+      "text": "The cell needs its genetic instructions. Where should it look?"
+    },
+    {
+      "id": "correct-1",
+      "role": "teacher",
+      "text": "The nucleus contains DNA, the instructions that help control the cell’s activities."
+    },
+    {
+      "id": "question-2",
+      "role": "host",
+      "text": "A green leaf cell wants to absorb light for photosynthesis. Which part helps?"
+    },
+    {
+      "id": "correct-2",
+      "role": "teacher",
+      "text": "Chloroplasts contain chlorophyll, which absorbs light. Mitochondria have a different job: respiration."
+    },
+    {
+      "id": "retry",
+      "role": "host",
+      "text": "Good try! Think about the job in the question, and try another teammate."
+    },
+    {
+      "id": "yes",
+      "role": "host",
+      "text": "Yes! That’s the teammate. You earned a star!"
+    },
+    {
+      "id": "win",
+      "role": "host",
+      "text": "Mission complete! Three stars! You know your cell team. Return to page two of your notes and label the diagrams for yourself."
+    },
+    {
+      "id": "sample-teacher",
+      "role": "teacher",
+      "text": "Hi! I’m your Biology teacher. Let’s explore Cell City together. Every tiny part has a job, and you’re about to find out why."
+    },
+    {
+      "id": "sample-student",
+      "role": "student",
+      "text": "Wait, a whole city inside one cell? That sounds amazing! I’ve got questions. Who keeps the instructions, and who checks what gets inside?"
+    },
+    {
+      "id": "sample-host",
+      "role": "host",
+      "text": "Welcome, Cell City recruit! Three challenges, three stars. Listen for clues, tap your answer, and let’s see what you know!"
+    }
+  ],
+  "dialogues": {
+    "tour0": [
+      "tour0-1",
+      "tour0-2",
+      "tour0-3"
+    ],
+    "tour1": [
+      "tour1-1",
+      "tour1-2"
+    ],
+    "tour2": [
+      "tour2-1",
+      "tour2-2"
+    ],
+    "tour3": [
+      "tour3-1",
+      "tour3-2"
+    ],
+    "tour4": [
+      "tour4-1",
+      "tour4-2"
+    ],
+    "tour5": [
+      "tour5-1",
+      "tour5-2",
+      "tour5-3"
+    ]
+  }
+}

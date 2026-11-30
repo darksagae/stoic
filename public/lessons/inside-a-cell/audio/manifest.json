@@ -1,0 +1,409 @@
+{
+  "id": "cell-city-voices",
+  "engine": "kokoro",
+  "cast": {
+    "teacher": {
+      "name": "Teacher",
+      "engine": "kokoro",
+      "style": "Warm, clear and curious. Conversational teaching with gentle emphasis.",
+      "speed": 0.98,
+      "voices": {
+        "kokoro": "af_heart",
+        "qwen": "Ryan",
+        "parler": "Laura",
+        "dia2": "S1",
+        "csm": "0"
+      },
+      "referenceText": "Hi! I\u2019m your Biology teacher. Let\u2019s explore Cell City together. Every tiny part has a job, and you\u2019re about to find out why."
+    },
+    "student": {
+      "name": "Curious learner",
+      "engine": "kokoro",
+      "style": "Bright, curious and lightly surprised. Natural questions, not exaggerated shouting.",
+      "speed": 1.03,
+      "voices": {
+        "kokoro": "am_puck",
+        "qwen": "Aiden",
+        "parler": "Jon",
+        "dia2": "S2",
+        "csm": "1"
+      },
+      "referenceText": "Wait, a whole city inside one cell? That sounds amazing! I\u2019ve got questions. Who keeps the instructions, and who checks what gets inside?"
+    },
+    "host": {
+      "name": "Quiz host",
+      "engine": "kokoro",
+      "style": "Friendly and energetic. Clear game-show pacing without shouting.",
+      "speed": 1.04,
+      "voices": {
+        "kokoro": "bf_emma",
+        "qwen": "Aiden",
+        "parler": "David",
+        "csm": "2"
+      },
+      "referenceText": "Welcome, Cell City recruit! Three challenges, three stars. Listen for clues, tap your answer, and let\u2019s see what you know!"
+    }
+  },
+  "dialogues": {
+    "tour0": [
+      "tour0-1",
+      "tour0-2",
+      "tour0-3"
+    ],
+    "tour1": [
+      "tour1-1",
+      "tour1-2"
+    ],
+    "tour2": [
+      "tour2-1",
+      "tour2-2"
+    ],
+    "tour3": [
+      "tour3-1",
+      "tour3-2"
+    ],
+    "tour4": [
+      "tour4-1",
+      "tour4-2"
+    ],
+    "tour5": [
+      "tour5-1",
+      "tour5-2",
+      "tour5-3"
+    ]
+  },
+  "cues": {
+    "tour0-1": {
+      "text": "Welcome to Cell City! Think of a cell as a busy school, with different teams doing different jobs.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "tour0-1-b090147921.mp3",
+      "duration": 5.904,
+      "fingerprint": "b090147921a239152b6f0911cde146d9de68ac9fc3c1b058b1a5a2cf1e0437a0",
+      "sha256": "049bbeb419e8130263c234fe9e9517f467e0f65a143952bdaf4c5d8a4d04752d"
+    },
+    "tour0-2": {
+      "text": "A school inside a cell? Then who keeps all the instructions?",
+      "role": "student",
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "file": "tour0-2-b77580e15e.mp3",
+      "duration": 3.336,
+      "fingerprint": "b77580e15e4928c75539ad2d93961d740bbe0bd6c0c3033ee8fd108d60bfa577",
+      "sha256": "b95d40a917e0e71928d0c02d257d1e9336e8e1226a514bcf02ab49e3ed013252"
+    },
+    "tour0-3": {
+      "text": "The nucleus. It contains D N A: instructions that help control the cell\u2019s activities.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "tour0-3-1990d3dd9d.mp3",
+      "duration": 5.76,
+      "fingerprint": "1990d3dd9de1256699b17ac877038c57e8d54e02d62318b064d7851af458d8e0",
+      "sha256": "a9ce58776d2ea66eb59d5c59417ecef8caba3c322bc8e211c1f7e9a9ae156a81"
+    },
+    "tour1-1": {
+      "text": "So what stops just anything from rushing inside?",
+      "role": "student",
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "file": "tour1-1-a9ec582ea6.mp3",
+      "duration": 2.832,
+      "fingerprint": "a9ec582ea64ab8a9fdcc73855046461b7e8d748075b688bdea05d46907c7467c",
+      "sha256": "839662a8101f8c224c9b3440978044b59c078c0beedf5e1be4877f9f4bfcfa86"
+    },
+    "tour1-2": {
+      "text": "The cell membrane. It regulates what enters and leaves. Think of a smart boundary, not an open gate.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "tour1-2-5ed9f14ed8.mp3",
+      "duration": 6.576,
+      "fingerprint": "5ed9f14ed88edc1f19786d67e34b5f8f4cb51384d615a0bcd8aa0caabc7809d9",
+      "sha256": "ed802a0b1507739ae1411c953f36730a13f42637b9f8e5f417947ea5b1b5261f"
+    },
+    "tour2-1": {
+      "text": "Inside the boundary, there is work to do. Many chemical reactions happen in the cytoplasm.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "tour2-1-b616873662.mp3",
+      "duration": 5.952,
+      "fingerprint": "b616873662fc8f92f7f6942109409cdeda7d4a6f4be6b7e517e6995f9c8d7e0b",
+      "sha256": "b725fc6254160b03f112c09b00583e24866c5c1b2169368e246fde80402ec7d0"
+    },
+    "tour2-2": {
+      "text": "So the cytoplasm is our busy workshop. Got it!",
+      "role": "student",
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "file": "tour2-2-b2eb07a673.mp3",
+      "duration": 3.408,
+      "fingerprint": "b2eb07a6735ddc00422f669ebf3952de2752b1763e1b6aceb6e477b8b5722fa2",
+      "sha256": "91c60aa485084d21c951765c859a70db34829919342efbefb3224633b1d00b4b"
+    },
+    "tour3-1": {
+      "text": "All that work needs energy. Where does the cell get it?",
+      "role": "student",
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "file": "tour3-1-46a2a7a2a1.mp3",
+      "duration": 3.264,
+      "fingerprint": "46a2a7a2a1fb2b9613f74104966f2aee10f61cf0ba3f4d47ccaa6d428d82fbfd",
+      "sha256": "a625fb8e8c33932a12234e2cc05abbe8044840fe8154dff00d5845ecacd55216"
+    },
+    "tour3-2": {
+      "text": "Mitochondria release usable energy from food during respiration. Plant cells have them too!",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "tour3-2-0279fc576e.mp3",
+      "duration": 6.168,
+      "fingerprint": "0279fc576e2650fc4697877201c84679852e8437ec84b40d0bcd48ab1f5c2701",
+      "sha256": "f6248b86a8d98885a6163faefab1ae78d608e2e7d624a35a07d00a1dfb9b0e06"
+    },
+    "tour4-1": {
+      "text": "Now for the plant twist. A plant cell has a cellulose wall for support, and a large vacuole holding cell sap.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "tour4-1-8920df5507.mp3",
+      "duration": 7.344,
+      "fingerprint": "8920df55070e382a2fa3f12a9d4d9a2e91d9c1291e358fee6dca7b44270309b7",
+      "sha256": "5f73eab62126a94712258aa8b9bc2bf3d855669041b467142095892506d27832"
+    },
+    "tour4-2": {
+      "text": "Same core team, plus some extra tools. I like it!",
+      "role": "student",
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "file": "tour4-2-84621d74a1.mp3",
+      "duration": 3.144,
+      "fingerprint": "84621d74a17c3cf165bdb6be996570e78268066bf53a60dad790a43e60f4e138",
+      "sha256": "73f59364eb22ca55f05cdbf09bcbe3403680f9ea4737ae4f44a719ca15ca0b96"
+    },
+    "tour5-1": {
+      "text": "Chloroplasts contain chlorophyll, which absorbs light for photosynthesis.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "tour5-1-91c01a2e72.mp3",
+      "duration": 4.848,
+      "fingerprint": "91c01a2e72074144882c17834cf430f98f5cc43efff93b0d5c704ee5306236bc",
+      "sha256": "b6cecf03c9195711ce3d73609ec89e629fbf93279e2a3d05bf0e249e9bca099c"
+    },
+    "tour5-2": {
+      "text": "Does every plant cell have chloroplasts?",
+      "role": "student",
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "file": "tour5-2-258e9cf6a5.mp3",
+      "duration": 2.232,
+      "fingerprint": "258e9cf6a5221d3ea6f111f9b1ac1a16bccc9f9aa216ef3cfe917ff64f80a320",
+      "sha256": "0e6ad32268c5836c8fd640dc111af8bf32a144c8f014f974b2899d09048e695f"
+    },
+    "tour5-3": {
+      "text": "No. Green leaf cells have them. Root cells generally do not.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "tour5-3-decd42a623.mp3",
+      "duration": 4.176,
+      "fingerprint": "decd42a623fe3648c3a030366b021a194e98533989262447fd988b75259c2737",
+      "sha256": "129082284aaa61dd22eefe39ae615fe9ae865f065434b91f7b13a415375c1b43"
+    },
+    "fact-nucleus": {
+      "text": "Think of the nucleus as the instruction library. It contains DNA, which helps control what the cell does.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "fact-nucleus-d28e9481fb.mp3",
+      "duration": 6.936,
+      "fingerprint": "d28e9481fb7ad6a06a2c840729517d7e7183abf5f723f014b2f80a65196c91a8",
+      "sha256": "44752044801eb0806397f2229dedc412c70b24bcac70a118e47e799bab37a092"
+    },
+    "fact-membrane": {
+      "text": "The membrane is a smart boundary. It regulates what enters and leaves the cell.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "fact-membrane-09592990e5.mp3",
+      "duration": 4.992,
+      "fingerprint": "09592990e54b3a462877f4aa68935b70177aa42deebf327a037a7a927aea1861",
+      "sha256": "3b3eee3a594d3653bb7a5da5911eb8fa625346d0f99e746e86e23406c3f0bb3a"
+    },
+    "fact-cytoplasm": {
+      "text": "The cytoplasm is a busy workshop. Many of the cell\u2019s chemical reactions happen here.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "fact-cytoplasm-4b631aad57.mp3",
+      "duration": 5.64,
+      "fingerprint": "4b631aad57d2df62274a3cae539d06099a2138c6a9cadc18fa645b615c9dcef2",
+      "sha256": "c1bb8336fce710a12046a2767902b3c33f512c1196de53ce0b7edf2ee9dac92c"
+    },
+    "fact-mitochondrion": {
+      "text": "Mitochondria release usable energy from food during respiration. Plant cells have them too.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "fact-mitochondrion-29e24e057d.mp3",
+      "duration": 6.168,
+      "fingerprint": "29e24e057df4391898aad634050f0bbdcaed274dff611a7a5459b11043c4259e",
+      "sha256": "8675dd57cbf24e16571724f0b5fe4f7035d2971a08ced71bd1131e4f7c06ce51"
+    },
+    "fact-wall": {
+      "text": "The plant cell wall gives support. The membrane is still there, just inside it.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "fact-wall-a48745c800.mp3",
+      "duration": 4.872,
+      "fingerprint": "a48745c8001eb9f469e3b4f7ab67c9bc6ca5673b028dae8d922ff8c001d10f8e",
+      "sha256": "7ba625622269990ac21fd2bda77381a148d09a8c7911e96324c4a804e6b0ec64"
+    },
+    "fact-chloroplast": {
+      "text": "Chloroplasts are light catchers. Their chlorophyll absorbs light for photosynthesis. Not every plant cell has chloroplasts.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "fact-chloroplast-b722b8a9c1.mp3",
+      "duration": 8.304,
+      "fingerprint": "b722b8a9c16e7584dbd7a56e166fa5ddeefb19dc5ece974dba4a64f9de7fa680",
+      "sha256": "1d499f4afad82d1acd4010571fd01012b293e29b5ddfcfe46600c7ae0d1c9a1d"
+    },
+    "fact-vacuole": {
+      "text": "The large vacuole contains cell sap. Water inside helps the plant cell stay firm.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "fact-vacuole-c6e14de6d1.mp3",
+      "duration": 5.448,
+      "fingerprint": "c6e14de6d124efe40226594cd59b5b87f15b88ef47b3bc5fa4a1edf5b1915f6d",
+      "sha256": "96d56536449aa4ea468b6fd64c6d2bca041015d897391163dbf8fd2bb6bfdd60"
+    },
+    "question-0": {
+      "text": "A cell needs to control what gets in and out. Which part takes the job?",
+      "role": "host",
+      "engine": "kokoro",
+      "voice": "bf_emma",
+      "file": "question-0-0467a6e193.mp3",
+      "duration": 4.296,
+      "fingerprint": "0467a6e19309a691d67220165152e906f3b66b47faba738e75c67493946c4628",
+      "sha256": "6a7722f09b67d726a45d4f56f37de4655f5c232ffaaefa04c68e07adf1e3387c"
+    },
+    "correct-0": {
+      "text": "The membrane regulates entry and exit. A cell needs the right substances\u2014not everything around it.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "correct-0-21a6cae7cd.mp3",
+      "duration": 6.672,
+      "fingerprint": "21a6cae7cd0240d40053f18ca353e138dc1ef30b6a000b76eae6aec09fef789a",
+      "sha256": "0b58caae5f00ec25816f8474a73691cde6f160685843b9615a642698b830634f"
+    },
+    "question-1": {
+      "text": "The cell needs its genetic instructions. Where should it look?",
+      "role": "host",
+      "engine": "kokoro",
+      "voice": "bf_emma",
+      "file": "question-1-0ea6f3b090.mp3",
+      "duration": 3.456,
+      "fingerprint": "0ea6f3b090e1ada869de49f4ee5ad37454594c32975b87cfb2042e9b9ec8217f",
+      "sha256": "53159dc75a623e1c86d1ae393b337112e0ef9c211844139c6f527282deeb6a72"
+    },
+    "correct-1": {
+      "text": "The nucleus contains DNA, the instructions that help control the cell\u2019s activities.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "correct-1-7615307cce.mp3",
+      "duration": 5.304,
+      "fingerprint": "7615307ccef55e25c60e95f204566c690b0a62473ca6eadb08425e51fd91d930",
+      "sha256": "a306b29939d200839c129fbab319a01bb7452516d870b13f41f4bf6fcb39e8dc"
+    },
+    "question-2": {
+      "text": "A green leaf cell wants to absorb light for photosynthesis. Which part helps?",
+      "role": "host",
+      "engine": "kokoro",
+      "voice": "bf_emma",
+      "file": "question-2-ce8e9c432f.mp3",
+      "duration": 4.68,
+      "fingerprint": "ce8e9c432f873d42999ad583ab796a54c86da09accfd0af7a7bdcee73677e96e",
+      "sha256": "73e055e696ea18f056648513ba1bf76c6169bf2ff135ff8739d80fd81bcdc41f"
+    },
+    "correct-2": {
+      "text": "Chloroplasts contain chlorophyll, which absorbs light. Mitochondria have a different job: respiration.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "correct-2-c9f1686a80.mp3",
+      "duration": 6.936,
+      "fingerprint": "c9f1686a8060caed9663c66df79a110c197b4176d0c7ff34e01bf460c48dc7af",
+      "sha256": "ac9a7576283f584ebc978dbd7e0fb6eabcaaf2df9e21de16aec60ce6aa40bf86"
+    },
+    "retry": {
+      "text": "Good try! Think about the job in the question, and try another teammate.",
+      "role": "host",
+      "engine": "kokoro",
+      "voice": "bf_emma",
+      "file": "retry-a05f8543cd.mp3",
+      "duration": 4.152,
+      "fingerprint": "a05f8543cd3fbfec9c08cd096c956fef54ad894b1ff82bca227c9f5ec464958d",
+      "sha256": "d4aff1c5351bf3bc799cf6b9582baa7d1abc6447e8605d6b0a67abf1fc58e5e2"
+    },
+    "yes": {
+      "text": "Yes! That\u2019s the teammate. You earned a star!",
+      "role": "host",
+      "engine": "kokoro",
+      "voice": "bf_emma",
+      "file": "yes-9b376a6b25.mp3",
+      "duration": 2.832,
+      "fingerprint": "9b376a6b25f4e90ba812a2702b0a78796caa41f4e72c93c065f767ffe6aaccaa",
+      "sha256": "372727080916d29001444c19c4706cac13cac87be53f1e2954be608b14bf7faf"
+    },
+    "win": {
+      "text": "Mission complete! Three stars! You know your cell team. Return to page two of your notes and label the diagrams for yourself.",
+      "role": "host",
+      "engine": "kokoro",
+      "voice": "bf_emma",
+      "file": "win-b147aac39e.mp3",
+      "duration": 7.008,
+      "fingerprint": "b147aac39e79fd84e778204abde511a1fe5037400796ca6fed5e6cf575a76fce",
+      "sha256": "2ea60d50ca58d6236034fe41ee921f2c31a0f2d00636b84b1a119de6243ae60d"
+    },
+    "sample-teacher": {
+      "text": "Hi! I\u2019m your Biology teacher. Let\u2019s explore Cell City together. Every tiny part has a job, and you\u2019re about to find out why.",
+      "role": "teacher",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "file": "sample-teacher-037b1bbaaa.mp3",
+      "duration": 8.328,
+      "fingerprint": "037b1bbaaad6feec16bbfe074a55d55c56375d8cb5dd76dfef1ad6eb24bbd9a3",
+      "sha256": "a6c37c51a063e5d2eb1dc3a6219bfad588bba77bdde77326f409d8278895e70f"
+    },
+    "sample-student": {
+      "text": "Wait, a whole city inside one cell? That sounds amazing! I\u2019ve got questions. Who keeps the instructions, and who checks what gets inside?",
+      "role": "student",
+      "engine": "kokoro",
+      "voice": "am_puck",
+      "file": "sample-student-e44a8d1adb.mp3",
+      "duration": 8.856,
+      "fingerprint": "e44a8d1adb1cc7e8cfded6691f2e3cba4afb251aad889fb98ef9caea46d47d01",
+      "sha256": "f1f7948e838d8d812788d97f24bb437d0559f568f9ea6c33c5f11e7ec87e0865"
+    },
+    "sample-host": {
+      "text": "Welcome, Cell City recruit! Three challenges, three stars. Listen for clues, tap your answer, and let\u2019s see what you know!",
+      "role": "host",
+      "engine": "kokoro",
+      "voice": "bf_emma",
+      "file": "sample-host-b44e004264.mp3",
+      "duration": 6.768,
+      "fingerprint": "b44e004264334f7626bd9eae3e5304ecc5587ab39ea39b7121b288c5aec7947c",
+      "sha256": "df5f3c558c3001bb0096805fd754e4ee13ecaf2e213f0bc5b4cc398d3698ff8a"
+    }
+  },
+  "renderedSeconds": 176.59,
+  "generationSeconds": 72.68
+}
