@@ -1,0 +1,258 @@
+{
+  "allPresetCount": 54,
+  "englishTestedCount": 28,
+  "allPresets": [
+    "af_alloy",
+    "af_aoede",
+    "af_bella",
+    "af_heart",
+    "af_jessica",
+    "af_kore",
+    "af_nicole",
+    "af_nova",
+    "af_river",
+    "af_sarah",
+    "af_sky",
+    "am_adam",
+    "am_echo",
+    "am_eric",
+    "am_fenrir",
+    "am_liam",
+    "am_michael",
+    "am_onyx",
+    "am_puck",
+    "am_santa",
+    "bf_alice",
+    "bf_emma",
+    "bf_isabella",
+    "bf_lily",
+    "bm_daniel",
+    "bm_fable",
+    "bm_george",
+    "bm_lewis",
+    "ef_dora",
+    "em_alex",
+    "em_santa",
+    "ff_siwis",
+    "hf_alpha",
+    "hf_beta",
+    "hm_omega",
+    "hm_psi",
+    "if_sara",
+    "im_nicola",
+    "jf_alpha",
+    "jf_gongitsune",
+    "jf_nezumi",
+    "jf_tebukuro",
+    "jm_kumo",
+    "pf_dora",
+    "pm_alex",
+    "pm_santa",
+    "zf_xiaobei",
+    "zf_xiaoni",
+    "zf_xiaoxiao",
+    "zf_xiaoyi",
+    "zm_yunjian",
+    "zm_yunxi",
+    "zm_yunxia",
+    "zm_yunyang"
+  ],
+  "results": [
+    {
+      "voice": "af_alloy",
+      "audioSeconds": 6.91,
+      "generationSeconds": 2.71,
+      "realtimeFactor": 0.39,
+      "sample": "af_alloy.wav"
+    },
+    {
+      "voice": "af_aoede",
+      "audioSeconds": 6.84,
+      "generationSeconds": 2.72,
+      "realtimeFactor": 0.4,
+      "sample": "af_aoede.wav"
+    },
+    {
+      "voice": "af_bella",
+      "audioSeconds": 7.01,
+      "generationSeconds": 2.69,
+      "realtimeFactor": 0.38,
+      "sample": "af_bella.wav"
+    },
+    {
+      "voice": "af_heart",
+      "audioSeconds": 6.59,
+      "generationSeconds": 2.47,
+      "realtimeFactor": 0.38,
+      "sample": "af_heart.wav"
+    },
+    {
+      "voice": "af_jessica",
+      "audioSeconds": 6.17,
+      "generationSeconds": 2.14,
+      "realtimeFactor": 0.35,
+      "sample": "af_jessica.wav"
+    },
+    {
+      "voice": "af_kore",
+      "audioSeconds": 7.11,
+      "generationSeconds": 2.39,
+      "realtimeFactor": 0.34,
+      "sample": "af_kore.wav"
+    },
+    {
+      "voice": "af_nicole",
+      "audioSeconds": 10.18,
+      "generationSeconds": 4.48,
+      "realtimeFactor": 0.44,
+      "sample": "af_nicole.wav"
+    },
+    {
+      "voice": "af_nova",
+      "audioSeconds": 6.73,
+      "generationSeconds": 2.08,
+      "realtimeFactor": 0.31,
+      "sample": "af_nova.wav"
+    },
+    {
+      "voice": "af_river",
+      "audioSeconds": 5.93,
+      "generationSeconds": 1.88,
+      "realtimeFactor": 0.32,
+      "sample": "af_river.wav"
+    },
+    {
+      "voice": "af_sarah",
+      "audioSeconds": 6.36,
+      "generationSeconds": 2.51,
+      "realtimeFactor": 0.39,
+      "sample": "af_sarah.wav"
+    },
+    {
+      "voice": "af_sky",
+      "audioSeconds": 6.65,
+      "generationSeconds": 2.35,
+      "realtimeFactor": 0.35,
+      "sample": "af_sky.wav"
+    },
+    {
+      "voice": "am_adam",
+      "audioSeconds": 6.29,
+      "generationSeconds": 2.7,
+      "realtimeFactor": 0.43,
+      "sample": "am_adam.wav"
+    },
+    {
+      "voice": "am_echo",
+      "audioSeconds": 6.73,
+      "generationSeconds": 2.6,
+      "realtimeFactor": 0.39,
+      "sample": "am_echo.wav"
+    },
+    {
+      "voice": "am_eric",
+      "audioSeconds": 5.82,
+      "generationSeconds": 2.16,
+      "realtimeFactor": 0.37,
+      "sample": "am_eric.wav"
+    },
+    {
+      "voice": "am_fenrir",
+      "audioSeconds": 7.07,
+      "generationSeconds": 3.02,
+      "realtimeFactor": 0.43,
+      "sample": "am_fenrir.wav"
+    },
+    {
+      "voice": "am_liam",
+      "audioSeconds": 6.12,
+      "generationSeconds": 2.96,
+      "realtimeFactor": 0.48,
+      "sample": "am_liam.wav"
+    },
+    {
+      "voice": "am_michael",
+      "audioSeconds": 7.28,
+      "generationSeconds": 3.99,
+      "realtimeFactor": 0.55,
+      "sample": "am_michael.wav"
+    },
+    {
+      "voice": "am_onyx",
+      "audioSeconds": 7.33,
+      "generationSeconds": 2.27,
+      "realtimeFactor": 0.31,
+      "sample": "am_onyx.wav"
+    },
+    {
+      "voice": "am_puck",
+      "audioSeconds": 7.02,
+      "generationSeconds": 3.12,
+      "realtimeFactor": 0.44,
+      "sample": "am_puck.wav"
+    },
+    {
+      "voice": "am_santa",
+      "audioSeconds": 7.63,
+      "generationSeconds": 2.48,
+      "realtimeFactor": 0.33,
+      "sample": "am_santa.wav"
+    },
+    {
+      "voice": "bf_alice",
+      "audioSeconds": 7.12,
+      "generationSeconds": 2.39,
+      "realtimeFactor": 0.34,
+      "sample": "bf_alice.wav"
+    },
+    {
+      "voice": "bf_emma",
+      "audioSeconds": 6.47,
+      "generationSeconds": 2.31,
+      "realtimeFactor": 0.36,
+      "sample": "bf_emma.wav"
+    },
+    {
+      "voice": "bf_isabella",
+      "audioSeconds": 6.5,
+      "generationSeconds": 2.31,
+      "realtimeFactor": 0.35,
+      "sample": "bf_isabella.wav"
+    },
+    {
+      "voice": "bf_lily",
+      "audioSeconds": 6.97,
+      "generationSeconds": 2.18,
+      "realtimeFactor": 0.31,
+      "sample": "bf_lily.wav"
+    },
+    {
+      "voice": "bm_daniel",
+      "audioSeconds": 6.52,
+      "generationSeconds": 2.12,
+      "realtimeFactor": 0.33,
+      "sample": "bm_daniel.wav"
+    },
+    {
+      "voice": "bm_fable",
+      "audioSeconds": 7.46,
+      "generationSeconds": 2.33,
+      "realtimeFactor": 0.31,
+      "sample": "bm_fable.wav"
+    },
+    {
+      "voice": "bm_george",
+      "audioSeconds": 7.29,
+      "generationSeconds": 2.57,
+      "realtimeFactor": 0.35,
+      "sample": "bm_george.wav"
+    },
+    {
+      "voice": "bm_lewis",
+      "audioSeconds": 7.18,
+      "generationSeconds": 2.51,
+      "realtimeFactor": 0.35,
+      "sample": "bm_lewis.wav"
+    }
+  ]
+}
