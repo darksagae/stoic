@@ -2,7 +2,12 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { get, libraryRoot } from "@/lib/library/store";
 import { isLibraryAdmin } from "@/lib/library/admin";
-import { ebookDraft, publishedEbook } from "@/lib/library/ebooks";
+import {
+  readEbookRecord,
+  readPublishedEbook,
+  readEbookFile,
+} from "@/lib/library/ebook-service";
+import { cloudReadFile } from "@/lib/library/ebook-cloud";
 export const runtime = "nodejs";
 export async function GET(request, { params }) {
   const { id, assetId } = await params;
@@ -11,11 +16,28 @@ export async function GET(request, { params }) {
     return new Response("Sign in required.", { status: 401 });
   let book;
   try {
-    book = draft ? ebookDraft(id).draft : publishedEbook(id);
+    book = draft
+      ? (await readEbookRecord(id)).draft
+      : await readPublishedEbook(id);
   } catch {}
-  const asset = get("media", assetId);
+  const asset = await readEbookFile(id, assetId, "media");
   if (!book || !asset || !book.overlays.some((o) => o.assetId === assetId))
     return new Response("Media not found.", { status: 404 });
+  if (asset.storagePath) {
+    try {
+      const upstream = await cloudReadFile(asset, request.headers.get("range"));
+      const headers = new Headers({
+        "Content-Type": asset.mime,
+        "Cache-Control": "private, no-store",
+        "X-Content-Type-Options": "nosniff",
+      });
+      for (const h of ["content-length", "content-range", "accept-ranges"])
+        if (upstream.headers.has(h)) headers.set(h, upstream.headers.get(h));
+      return new Response(upstream.body, { status: upstream.status, headers });
+    } catch {
+      return new Response("Media unavailable.", { status: 503 });
+    }
+  }
   try {
     const bytes = await readFile(join(libraryRoot(), "media", assetId));
     const headers = {

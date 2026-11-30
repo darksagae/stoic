@@ -1,11 +1,16 @@
-import { ebookDraft, saveEbook, unpublishEbook } from "@/lib/library/ebooks";
-import { requireAdmin, jsonInput, failure } from "@/lib/library/http";
+import {
+  readEbookRecord,
+  writeEbook,
+  withdrawEbook,
+  requireEbookAdmin,
+} from "@/lib/library/ebook-service";
+import { jsonInput, failure } from "@/lib/library/http";
 export const runtime = "nodejs";
 export async function GET(request, { params }) {
-  const denied = requireAdmin(request);
+  const denied = requireEbookAdmin(request);
   if (denied) return denied;
   try {
-    return Response.json(ebookDraft((await params).id), {
+    return Response.json(await readEbookRecord((await params).id), {
       headers: { "Cache-Control": "no-store" },
     });
   } catch (e) {
@@ -13,13 +18,13 @@ export async function GET(request, { params }) {
   }
 }
 export async function PUT(request, { params }) {
-  const denied = requireAdmin(request);
+  const denied = requireEbookAdmin(request);
   if (denied) return denied;
   try {
     const input = await jsonInput(request, 1800000);
     if (typeof input.publish !== "boolean" || !Number.isInteger(input.revision))
       throw new Error("Invalid save request.");
-    return Response.json(saveEbook((await params).id, input));
+    return Response.json(await writeEbook((await params).id, input));
   } catch (e) {
     return failure(
       e,
@@ -28,11 +33,11 @@ export async function PUT(request, { params }) {
   }
 }
 export async function DELETE(request, { params }) {
-  const denied = requireAdmin(request);
+  const denied = requireEbookAdmin(request);
   if (denied) return denied;
   try {
     await jsonInput(request);
-    return Response.json(unpublishEbook((await params).id));
+    return Response.json(await withdrawEbook((await params).id));
   } catch (e) {
     return failure(e);
   }

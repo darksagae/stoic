@@ -5,6 +5,7 @@ import { usePdf } from "./pdf";
 import PdfPage from "./PdfPage";
 import EbookReader from "./EbookReader";
 import MediaElement from "./MediaElement";
+import { EmbedPanel, StatsPanel, ReplacePdfPanel } from "./StudioPanels";
 import { DEFAULT_SETTINGS } from "@/lib/library/ebook-schema";
 import "./ebooks.css";
 async function api(url, options = {}) {
@@ -13,7 +14,7 @@ async function api(url, options = {}) {
   if (!r.ok) throw new Error(d.error || "Action failed.");
   return d;
 }
-export default function EbookStudio({ id }) {
+export default function EbookStudio({ id, initialPanel = "Editor" }) {
   const [record, setRecord] = useState(null),
     [config, setConfig] = useState(null),
     [key, setKey] = useState(""),
@@ -25,7 +26,13 @@ export default function EbookStudio({ id }) {
     [page, setPage] = useState(1),
     [selected, setSelected] = useState(""),
     [preview, setPreview] = useState(false),
-    [tab, setTab] = useState("Elements"),
+    [tab, setTab] = useState(
+      initialPanel === "Customize" ? "Settings" : "Elements",
+    ),
+    [panel, setPanel] = useState(
+      initialPanel === "Customize" ? "Editor" : initialPanel,
+    ),
+    [mediaPreview, setMediaPreview] = useState(false),
     [history, setHistory] = useState([]),
     [future, setFuture] = useState([]);
   const stage = useRef(null),
@@ -33,12 +40,17 @@ export default function EbookStudio({ id }) {
     configRef = useRef(config);
   configRef.current = config;
   const { doc, error: pdfError } = usePdf(
-    auth ? `/api/library/ebooks/${id}/file?draft=1` : null,
+    auth && record
+      ? `/api/library/ebooks/${id}/file?draft=1&file=${record.draft.fileId}`
+      : null,
   );
   async function load() {
     const r = await api(`/api/library/admin/ebooks/${id}`);
     setRecord(r);
-    setConfig(r.draft);
+    setConfig({
+      ...r.draft,
+      settings: { ...DEFAULT_SETTINGS, ...r.draft.settings },
+    });
     setHistory([]);
     setFuture([]);
     setDirty(false);
@@ -124,14 +136,17 @@ export default function EbookStudio({ id }) {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        fileId: record.resource.fileId,
+        fileId: record.draft.fileId,
         revision: record.revision,
         config: c,
         publish,
       }),
     });
     setRecord(r);
-    setConfig(r.draft);
+    setConfig({
+      ...r.draft,
+      settings: { ...DEFAULT_SETTINGS, ...r.draft.settings },
+    });
     setDirty(false);
     setMessage(
       publish
@@ -156,16 +171,20 @@ export default function EbookStudio({ id }) {
     patch({ overlays: [...config.overlays, item] });
     setSelected(item.id);
     setTab("Elements");
+    setMediaPreview(false);
   }
   const item = config?.overlays.find((o) => o.id === selected);
   async function upload(file) {
     if (!file || !item) return;
     const form = new FormData();
     form.set("file", file);
-    const asset = await api("/api/library/admin/assets", {
+    form.set("kind", item.kind);
+    const uploaded = await api(`/api/library/admin/ebooks/${id}/upload`, {
       method: "POST",
       body: form,
     });
+    const asset = uploaded.file;
+    if (uploaded.record) setRecord(uploaded.record);
     if (asset.kind !== item.kind)
       throw new Error(`Upload a ${item.kind} file for this element.`);
     elementPatch({ assetId: asset.id, url: "", label: asset.name });
@@ -249,7 +268,7 @@ export default function EbookStudio({ id }) {
       <header className="ebook-studio-header">
         <div>
           <Link
-            href="/library/manage"
+            href="/library/manage/ebooks"
             onClick={(e) => {
               if (
                 dirty &&
@@ -258,7 +277,7 @@ export default function EbookStudio({ id }) {
                 e.preventDefault();
             }}
           >
-            ← All notes & uploads
+            ← All ebooks
           </Link>
           <span className="ebook-kicker">STOIC LABS / EBOOK STUDIO</span>
           <h1>{record.resource.title}</h1>
@@ -308,7 +327,101 @@ export default function EbookStudio({ id }) {
         </p>
       )}
       {busy && <p role="status">Saving…</p>}
-      {preview ? (
+      <nav className="ebook-studio-nav" aria-label="Ebook tools">
+        {["Editor", "Embed", "View stats", "Replace PDF", "Customize"].map(
+          (name) => (
+            <button
+              key={name}
+              className={
+                panel === name ||
+                (name === "Customize" &&
+                  panel === "Editor" &&
+                  tab === "Settings")
+                  ? "active"
+                  : ""
+              }
+              disabled={busy}
+              onClick={() => {
+                if (name === "Customize") {
+                  setPanel("Editor");
+                  setTab("Settings");
+                  setPreview(false);
+                } else setPanel(name);
+              }}
+            >
+              {name}
+            </button>
+          ),
+        )}
+      </nav>
+      {panel === "Embed" ? (
+        <EmbedPanel id={id} published={!!record.published} />
+      ) : panel === "View stats" ? (
+        <StatsPanel id={id} overlays={config.overlays} />
+      ) : panel === "Replace PDF" ? (
+        <ReplacePdfPanel
+          dirty={dirty}
+          busy={busy}
+          onReplace={(file, keepLayout) =>
+            action(async () => {
+              if (file.size > 20 * 1024 * 1024)
+                throw new Error("Choose a PDF up to 20 MB.");
+              const pdf = await import("pdfjs-dist");
+              pdf.GlobalWorkerOptions.workerSrc =
+                "/vendor/pdf/pdf.worker.min.mjs";
+              const task = pdf.getDocument({
+                data: new Uint8Array(await file.arrayBuffer()),
+                isEvalSupported: false,
+                enableXfa: false,
+              });
+              let pageCount;
+              try {
+                const document = await task.promise;
+                pageCount = document.numPages;
+                if (pageCount > 300)
+                  throw new Error("Split PDFs over 300 pages into volumes.");
+              } finally {
+                await task.destroy();
+              }
+              const form = new FormData();
+              form.set("file", file);
+              form.set("kind", "pdf");
+              const uploaded = await api(
+                `/api/library/admin/ebooks/${id}/upload`,
+                { method: "POST", body: form },
+              );
+              const next = await api(
+                `/api/library/admin/ebooks/${id}/replace`,
+                {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    fileId: uploaded.file.id,
+                    pageCount,
+                    revision: uploaded.record?.revision ?? record.revision,
+                    keepLayout,
+                  }),
+                },
+              );
+              setRecord(next);
+              setConfig({
+                ...next.draft,
+                settings: { ...DEFAULT_SETTINGS, ...next.draft.settings },
+              });
+              setDirty(false);
+              setHistory([]);
+              setFuture([]);
+              setPage(1);
+              setSelected("");
+              setPreview(false);
+              setPanel("Editor");
+              setMessage(
+                "Draft PDF replaced. Review the retained elements, then publish when ready.",
+              );
+            })
+          }
+        />
+      ) : preview ? (
         <>
           <p className="ebook-notice">
             Saved draft preview. Test your media panels, page turns and chapters
@@ -367,7 +480,7 @@ export default function EbookStudio({ id }) {
           </aside>
           <section className="ebook-editor">
             <div className="ebook-add-toolbar" aria-label="Add page content">
-              {["video", "audio", "image", "link", "text"].map((k) => (
+              {["video", "audio", "image", "link", "text", "embed"].map((k) => (
                 <button key={k} disabled={!doc || busy} onClick={() => add(k)}>
                   + {k[0].toUpperCase() + k.slice(1)}
                 </button>
@@ -468,8 +581,8 @@ export default function EbookStudio({ id }) {
                 </div>
                 {!item ? (
                   <p className="ebook-help">
-                    Choose + Video, Audio, Image, Link or Text above the page,
-                    then select it to edit.
+                    Choose + Video, Audio, Image, Link, Text or Embed above the
+                    page, then select it to edit.
                   </p>
                 ) : (
                   <div className="ebook-fields">
@@ -501,13 +614,15 @@ export default function EbookStudio({ id }) {
                     ) : (
                       <>
                         <label>
-                          {item.kind === "video"
-                            ? "YouTube, Vimeo or direct video HTTPS URL"
-                            : item.kind === "link"
-                              ? "Destination HTTPS URL"
-                              : "Media HTTPS URL"}
+                          {item.kind === "embed"
+                            ? "Embed URL or iframe code"
+                            : item.kind === "video"
+                              ? "YouTube, Vimeo or direct video HTTPS URL"
+                              : item.kind === "link"
+                                ? "Destination HTTPS URL"
+                                : "Media HTTPS URL"}
                           <input
-                            type="url"
+                            type={item.kind === "embed" ? "text" : "url"}
                             value={item.url}
                             placeholder="https://…"
                             onChange={(e) =>
@@ -515,7 +630,7 @@ export default function EbookStudio({ id }) {
                             }
                           />
                         </label>
-                        {item.kind !== "link" && (
+                        {["video", "audio", "image"].includes(item.kind) && (
                           <label>
                             Or upload {item.kind}
                             <input
@@ -538,6 +653,40 @@ export default function EbookStudio({ id }) {
                               <small>Uploaded media selected ✓</small>
                             )}
                           </label>
+                        )}
+                      </>
+                    )}
+                    {item.kind === "image" && (
+                      <label>
+                        Image destination link (optional)
+                        <input
+                          type="url"
+                          value={item.linkUrl || ""}
+                          onChange={(e) =>
+                            elementPatch({ linkUrl: e.target.value })
+                          }
+                        />
+                      </label>
+                    )}
+                    {item.kind !== "text" && (
+                      <>
+                        <button
+                          type="button"
+                          onClick={() => setMediaPreview(!mediaPreview)}
+                        >
+                          {mediaPreview
+                            ? "Hide media preview"
+                            : "Preview media"}
+                        </button>
+                        {mediaPreview && (
+                          <div className="ebook-inspector-media">
+                            <MediaElement
+                              key={item.id + item.url}
+                              item={item}
+                              bookId={id}
+                              draft
+                            />
+                          </div>
                         )}
                       </>
                     )}
@@ -585,6 +734,7 @@ export default function EbookStudio({ id }) {
                     <label>
                       Move to page
                       <select
+                        aria-label="Move to page"
                         value={item.page}
                         onChange={(e) => {
                           const n = Number(e.target.value);
@@ -719,6 +869,23 @@ export default function EbookStudio({ id }) {
                     }
                   />
                 </label>
+                <div className="ebook-color-presets">
+                  {["#edf1eb", "#f5efe2", "#202b35", "#ffffff", "#dfe8f5"].map(
+                    (color) => (
+                      <button
+                        key={color}
+                        type="button"
+                        aria-label={`Use background ${color}`}
+                        style={{ background: color }}
+                        onClick={() =>
+                          patch({
+                            settings: { ...config.settings, background: color },
+                          })
+                        }
+                      />
+                    ),
+                  )}
+                </div>
                 <label>
                   Page-turn speed (ms)
                   <input
@@ -755,6 +922,8 @@ export default function EbookStudio({ id }) {
                   </select>
                 </label>
                 {[
+                  ["fitToScreen", "Fit the screen automatically when opened"],
+                  ["trackViews", "Collect anonymous reading statistics"],
                   ["hardCover", "Hard covers"],
                   ["showDownload", "Show Open PDF button"],
                   ["showThumbnails", "Show page & chapter navigation"],

@@ -1,28 +1,148 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useMemo, useCallback } from "react";
 import { createPortal } from "react-dom";
+import { DEFAULT_SETTINGS } from "@/lib/library/ebook-schema";
 import { usePdf } from "./pdf";
 import PdfPage from "./PdfPage";
 import MediaElement from "./MediaElement";
 import "./ebooks.css";
-export default function EbookReader({ book, draft = false }) {
+export default function EbookReader({ book, draft = false, embedded = false }) {
   const { doc, error: pdfError } = usePdf(
-    `/api/library/ebooks/${book.id}/file${draft ? "?draft=1" : ""}`,
+    `/api/library/ebooks/${book.id}/file?file=${encodeURIComponent(book.fileId)}${draft ? "&draft=1" : ""}`,
   );
   const host = useRef(null),
     flip = useRef(null),
-    shell = useRef(null);
+    shell = useRef(null),
+    stage = useRef(null),
+    session = useRef(null);
   const [nodes, setNodes] = useState([]),
     [page, setPage] = useState(0),
     [portrait, setPortrait] = useState(false),
     [error, setError] = useState(""),
     [plain, setPlain] = useState(false),
     [thumbs, setThumbs] = useState(false),
-    [jump, setJump] = useState("1");
-  const count = doc?.numPages || 0,
-    settings = book.settings;
+    [jump, setJump] = useState("1"),
+    [expanded, setExpanded] = useState(
+      embedded || (!draft && book.settings.fitToScreen !== false),
+    ),
+    [layout, setLayout] = useState(null);
+  const count = doc?.numPages || 0;
+  const settings = useMemo(
+    () => ({ ...DEFAULT_SETTINGS, ...book.settings }),
+    [book.settings],
+  );
+  const track = useCallback(
+    (kind, detail = {}) => {
+      if (
+        draft ||
+        settings.trackViews === false ||
+        !session.current ||
+        document.visibilityState !== "visible"
+      )
+        return;
+      fetch(`/api/library/ebooks/${book.id}/events`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ session: session.current, kind, ...detail }),
+        keepalive: true,
+      }).catch(() => {});
+    },
+    [book.id, draft, settings.trackViews],
+  );
   useEffect(() => {
-    if (!doc || plain) return;
+    if (draft || settings.trackViews === false) return;
+    const key = `stoic-reader-session-${book.id}`;
+    let saved;
+    try {
+      saved = JSON.parse(sessionStorage.getItem(key) || "null");
+    } catch {}
+    if (!saved || Date.now() - saved.at > 30 * 60 * 1000)
+      saved = { id: crypto.randomUUID(), at: Date.now() };
+    session.current = saved.id;
+    try {
+      sessionStorage.setItem(key, JSON.stringify(saved));
+    } catch {}
+    track("open");
+  }, [book.id, draft, settings.trackViews, track]);
+  useEffect(() => {
+    if (doc) {
+      track("page", { page: page + 1 });
+      if (
+        !plain &&
+        !portrait &&
+        (!settings.hardCover || page !== 0) &&
+        page + 1 < count
+      )
+        track("page", { page: page + 2 });
+    }
+  }, [doc, page, track, plain, portrait, settings.hardCover, count]);
+  useEffect(() => {
+    if (!expanded) return;
+    document.body.classList.add("ebook-focus-open");
+    const previous = document.activeElement;
+    shell.current?.focus({ preventScroll: true });
+    return () => {
+      document.body.classList.remove("ebook-focus-open");
+      previous?.focus?.({ preventScroll: true });
+    };
+  }, [expanded]);
+  useEffect(() => {
+    if (!doc || !stage.current) return;
+    let disposed = false,
+      observer;
+    (async () => {
+      const first = await doc.getPage(1);
+      if (disposed) return;
+      const v = first.getViewport({ scale: 1 }),
+        ratio = v.height / v.width;
+      const measure = () => {
+        const el = stage.current;
+        if (!el) return;
+        const r = el.getBoundingClientRect(),
+          style = getComputedStyle(el);
+        const availableWidth = Math.max(
+          80,
+          r.width -
+            parseFloat(style.paddingLeft) -
+            parseFloat(style.paddingRight),
+        );
+        const availableHeight = Math.max(
+          80,
+          r.height -
+            parseFloat(style.paddingTop) -
+            parseFloat(style.paddingBottom),
+        );
+        const portrait = availableWidth < 640;
+        const width = Math.max(
+          40,
+          Math.floor(
+            Math.min(
+              availableWidth / (portrait ? 1 : 2),
+              availableHeight / ratio,
+            ),
+          ),
+        );
+        const next = { width, height: Math.round(width * ratio), portrait };
+        setLayout((old) =>
+          old &&
+          old.width === next.width &&
+          old.height === next.height &&
+          old.portrait === next.portrait
+            ? old
+            : next,
+        );
+      };
+      measure();
+      observer = new ResizeObserver(measure);
+      observer.observe(stage.current);
+    })();
+    return () => {
+      disposed = true;
+      observer?.disconnect();
+    };
+  }, [doc, expanded, plain, thumbs]);
+  useEffect(() => {
+    if (!doc || plain || !layout) return;
     let disposed = false,
       instance;
     setNodes([]);
@@ -34,8 +154,8 @@ export default function EbookReader({ book, draft = false }) {
         const pdfPage = await doc.getPage(1);
         if (disposed) return;
         const v = pdfPage.getViewport({ scale: 1 });
-        const width = 430,
-          height = Math.round((width * v.height) / v.width);
+        const { width, height } = layout;
+        host.current.style.width = `${width * (layout.portrait ? 1 : 2)}px`;
         const root = document.createElement("div");
         const pages = Array.from({ length: doc.numPages }, (_, i) => {
           const el = document.createElement("div");
@@ -49,13 +169,13 @@ export default function EbookReader({ book, draft = false }) {
         instance = new PageFlip(root, {
           width,
           height,
-          size: "stretch",
-          minWidth: 240,
-          maxWidth: 430,
+          size: "fixed",
+          minWidth: Math.min(240, width),
+          maxWidth: Math.max(430, width),
           minHeight: Math.round((height * 240) / 430),
           maxHeight: height,
           showCover: settings.hardCover,
-          usePortrait: true,
+          usePortrait: layout.portrait,
           flippingTime: matchMedia("(prefers-reduced-motion: reduce)").matches
             ? 1
             : settings.pageTurnMs,
@@ -92,7 +212,7 @@ export default function EbookReader({ book, draft = false }) {
         instance?.destroy();
       } catch {}
     };
-  }, [doc, plain, settings]);
+  }, [doc, plain, settings, layout]);
   function go(n) {
     n = Math.max(0, Math.min(count - 1, n));
     setPage(n);
@@ -134,7 +254,12 @@ export default function EbookReader({ book, draft = false }) {
                   height: `${o.height}%`,
                 }}
               >
-                <MediaElement item={o} bookId={book.id} draft={draft} />
+                <MediaElement
+                  item={o}
+                  bookId={book.id}
+                  draft={draft}
+                  onInteract={() => track("media", { elementId: o.id })}
+                />
               </div>
             ))}
       </>
@@ -146,7 +271,30 @@ export default function EbookReader({ book, draft = false }) {
       (page >= (portrait || plain ? count - 1 : count - 2) && page !== 0);
   return (
     <section
-      className="ebook-reader"
+      className={`ebook-reader${expanded ? " is-fit-screen" : ""}`}
+      role={expanded ? "dialog" : "region"}
+      aria-modal={expanded || undefined}
+      tabIndex={-1}
+      onKeyDown={(e) => {
+        if (expanded && e.key === "Tab") {
+          const focusable = shell.current.querySelectorAll(
+            'button:not([disabled]),a[href],input:not([disabled]),select,iframe,[tabindex="0"]',
+          );
+          const first = focusable[0],
+            last = focusable[focusable.length - 1];
+          if (
+            e.shiftKey &&
+            (document.activeElement === first ||
+              document.activeElement === shell.current)
+          ) {
+            e.preventDefault();
+            last?.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first?.focus();
+          }
+        }
+      }}
       ref={shell}
       style={{ "--ebook-bg": settings.background }}
       aria-label={`${book.title} interactive reader`}
@@ -157,6 +305,11 @@ export default function EbookReader({ book, draft = false }) {
           {draft ? " · Draft preview" : ""}
         </strong>
         <div>
+          {!embedded && (
+            <button onClick={() => setExpanded(!expanded)}>
+              {expanded ? "Exit screen-fit" : "Fit screen"}
+            </button>
+          )}
           <button onClick={() => setPlain(!plain)}>
             {plain ? "Flipbook view" : "Page view"}
           </button>
@@ -179,7 +332,7 @@ export default function EbookReader({ book, draft = false }) {
           </button>
           {settings.showDownload && (
             <a
-              href={`/api/library/ebooks/${book.id}/file${draft ? "?draft=1" : ""}`}
+              href={`/api/library/ebooks/${book.id}/file?file=${encodeURIComponent(book.fileId)}${draft ? "&draft=1" : ""}`}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -216,6 +369,7 @@ export default function EbookReader({ book, draft = false }) {
         <>
           <div
             className="ebook-reading-stage"
+            ref={stage}
             tabIndex={0}
             aria-label="Reader. Use arrow keys to turn pages."
             onKeyDown={(e) => {

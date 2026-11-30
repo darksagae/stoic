@@ -8,7 +8,7 @@ Private local files and keys are excluded by `.gitignore`, `.vercelignore` and N
 
 The user deployed the repository at https://stoic-beige.vercel.app/. This Cloud environment has no Vercel login and its network policy blocks live Vercel HTTP/API checks, so deployment status cannot be verified from here. GitHub-connected projects normally redeploy when main is updated; otherwise use Vercel → Deployments → Redeploy after confirming the latest commit.
 
-The ebook studio is implemented for a persistent Node deployment; see `EBOOK_STUDIO.md`. Vercel uploads remain disabled until shared durable database and media storage are integrated. The admin sign-in page is visible and reports this limitation.
+The ebook studio is implemented for a persistent Node deployment; see `EBOOK_STUDIO.md`. A Supabase adapter is now implemented for ebook customization, replacement PDFs, private media and statistics; configure it as described in EBOOK_CLOUD_SETUP.md. Without that connection, Vercel serves the read-only packaged book. The admin sign-in page is visible and reports this limitation.
 
 ## Published ebook snapshot
 

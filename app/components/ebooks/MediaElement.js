@@ -1,11 +1,12 @@
 "use client";
 import { useState } from "react";
-import { videoEmbed } from "@/lib/library/ebook-schema";
+import { videoEmbed, safeEmbedUrl } from "@/lib/library/ebook-schema";
 export default function MediaElement({
   item,
   bookId,
   draft = false,
   editing = false,
+  onInteract,
 }) {
   const [loaded, setLoaded] = useState(false);
   const src = item.assetId
@@ -38,18 +39,21 @@ export default function MediaElement({
         onClick={(e) => {
           e.stopPropagation();
           setLoaded(true);
+          onInteract?.();
         }}
       >
         {item.kind === "image"
           ? "▧ Show image"
           : item.kind === "audio"
             ? "♫ Load audio"
-            : "▶ Load video"}
+            : item.kind === "embed"
+              ? "▣ Load interactive embed"
+              : "▶ Load video"}
         <small>{item.label}</small>
       </button>
     );
-  if (item.kind === "image")
-    return (
+  if (item.kind === "image") {
+    const image = (
       <img
         className="ebook-image"
         src={src}
@@ -58,14 +62,29 @@ export default function MediaElement({
         referrerPolicy="no-referrer"
       />
     );
+    return item.linkUrl ? (
+      <a
+        className="ebook-image-link"
+        href={item.linkUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {image}
+      </a>
+    ) : (
+      image
+    );
+  }
   if (item.kind === "audio")
     return <audio aria-label={item.label} src={src} controls preload="none" />;
-  const embed = !item.assetId && videoEmbed(src);
+  const embed =
+    !item.assetId &&
+    (item.kind === "embed" ? safeEmbedUrl(src) : videoEmbed(src));
   return embed ? (
     <iframe
       src={embed}
       title={item.label}
-      sandbox="allow-scripts allow-same-origin allow-presentation"
+      sandbox="allow-scripts allow-same-origin allow-presentation allow-forms"
       allow="fullscreen; picture-in-picture"
       allowFullScreen
       referrerPolicy="strict-origin-when-cross-origin"

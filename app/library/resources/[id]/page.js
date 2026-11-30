@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { get } from "@/lib/library/store";
 import { publicResource } from "@/lib/library/catalogue";
-import { publishedEbook } from "@/lib/library/ebooks";
+import { readPublishedEbook, readEbookFile } from "@/lib/library/ebook-service";
 import EbookReader from "@/app/components/ebooks/EbookReader";
 import ResourceSave from "../../../components/library/ResourceSave";
 export const runtime = "nodejs";
@@ -10,7 +10,10 @@ export const dynamic = "force-dynamic";
 export default async function ResourcePage({ params }) {
   const r = publicResource(get("resources", (await params).id));
   if (!r) notFound();
-  const ebook = publishedEbook(r.id);
+  const ebook = await readPublishedEbook(r.id);
+  const readerFile = ebook ? await readEbookFile(r.id, ebook.fileId) : null;
+  const pages = ebook?.pageCount || r.pages,
+    size = readerFile?.size || r.size;
   return (
     <main className="lib-page section">
       <nav className="lib-breadcrumb">
@@ -31,8 +34,8 @@ export default async function ResourcePage({ params }) {
         <div>
           <dt>Pages &amp; file size</dt>
           <dd>
-            {r.pages ? `${r.pages} pages · ` : ""}
-            {(r.size / 1024 / 1024).toFixed(1)} MB · PDF
+            {pages ? `${pages} pages · ` : ""}
+            {(size / 1024 / 1024).toFixed(1)} MB · PDF
           </dd>
         </div>
         <div>

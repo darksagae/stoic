@@ -1,11 +1,11 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { publishedEbook } from "@/lib/library/ebooks";
+import { readPublishedEbook } from "@/lib/library/ebook-service";
 import EbookReader from "@/app/components/ebooks/EbookReader";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 export default async function EbookPage({ params }) {
-  const book = publishedEbook((await params).id);
+  const book = await readPublishedEbook((await params).id);
   if (!book) notFound();
   return (
     <main className="ebook-route">
