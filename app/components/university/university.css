@@ -65,3 +65,5 @@
  .uni-selected h3 { font-size: 16px; } .uni-selected-label { display: none; }
  .uni-choice { min-height: 84px; } .uni-section-head h2 { font-size: 20px; }
 }
+
+.uni-directory-logo{display:block;max-width:120px;height:auto;object-fit:contain;margin-bottom:12px;}.uni-choice-name{min-width:0;}

@@ -52,8 +52,8 @@ export default function MenuDrawer({ open, onClose }) {
           ))}
         </div>
 
-        <p className="menu-h">University pilot</p>
-        <div className="menu-links"><Link href="/kiu" onClick={onClose}>KIU Main Campus</Link></div>
+        <p className="menu-h">Universities</p>
+        <div className="menu-links"><Link href="/universities" onClick={onClose}>Browse all universities</Link><Link href="/kiu" onClick={onClose}>KIU programme guide</Link></div>
 
         <p className="menu-h">Help</p>
         <div className="menu-links">

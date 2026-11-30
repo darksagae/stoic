@@ -38,6 +38,7 @@ export default function KiuBrowser({ initialProgrammeId = '' }) {
   return <main className="uni-page section kiu-page">
     <nav className="uni-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span>{programme ? <><Link href="/kiu">KIU Main Campus</Link><span>/</span><span aria-current="page">Programme</span></> : <span aria-current="page">KIU Main Campus</span>}</nav>
     <header className="uni-intro">
+      <img className="kiu-official-logo" src="/images/universities/kiu.png" alt="Kampala International University" width="352" height="144" />
       <span className="uni-eyebrow">STOIC LABS · KIU MAIN CAMPUS</span>
       <h1>{programme ? programme.name : <>Your programme.<br />Your next chapter.</>}</h1>
       <p>{programme ? 'Choose your year, semester and subject to find uploaded notes.' : 'Choose your programme, then filter notes by year, semester, subject and resource type.'}</p>

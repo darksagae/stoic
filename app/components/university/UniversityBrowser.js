@@ -101,18 +101,19 @@ export default function UniversityBrowser() {
 
       <section className="uni-directory" aria-labelledby="uni-directory-title">
         <div className="uni-section-head"><div><h2 id="uni-directory-title">Choose your university</h2><p>{UNIVERSITIES.length} universities · listed alphabetically</p></div>{university && <button className="uni-text-button" onClick={() => choose('')}>Change university</button>}</div>
-        {university ? <div className="uni-selected"><span className="uni-monogram" aria-hidden="true">{university.name.split(' ').slice(0, 2).map((s) => s[0]).join('')}</span><div><h3>{university.name}</h3>{university.town && <p>{university.town}</p>}</div><span className="uni-selected-label">Selected</span></div> : <>
+        {university ? <div className="uni-selected">{university.id === "kampala-international-university" && <img className="uni-directory-logo" src="/images/universities/kiu.png" alt="Kampala International University logo" width="120" height="49"/>}<div><h3>{university.name}</h3>{university.town && <p>{university.town}</p>}</div><span className="uni-selected-label">Selected</span></div> : <>
           <label className="uni-search-label" htmlFor="university-search">Search by university or town</label>
           <input id="university-search" className="uni-search" type="search" value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Try Makerere, Kyambogo or Kampala…" />
           <p className="uni-result-count" role="status">{universities.length} {universities.length === 1 ? 'university' : 'universities'} found</p>
           <div className="uni-directory-grid">
-            {universities.map((u) => <button key={u.id} className="uni-choice" onClick={() => choose(u.id)}><span><strong>{u.name}</strong>{u.town && <small>{u.town}</small>}</span><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></button>)}
+            {universities.map((u) => <button key={u.id} className="uni-choice" onClick={() => choose(u.id)}><span className="uni-choice-name">{u.id === "kampala-international-university" && <img className="uni-directory-logo" src="/images/universities/kiu.png" alt="" width="88" height="36"/>}<strong>{u.name}</strong>{u.town && <small>{u.town}</small>}</span><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></button>)}
           </div>
           {!universities.length && <div className="uni-empty"><h3>No matching university</h3><p>Try another name or town.</p><button className="uni-button uni-button-light" onClick={() => setSearch('')}>Show all universities</button></div>}
         </>}
       </section>
 
       {university && <>
+        {university.id === "kampala-international-university" && <p><Link className="uni-text-button" href="/kiu">Browse the KIU programme guide →</Link></p>}
         <section className="uni-study" aria-labelledby="study-title">
           <div className="uni-section-head"><div><h2 id="study-title">Choose your study details</h2><p>No programmes listed yet? Enter yours to request the right notes.</p></div></div>
           <div className="uni-fields">
