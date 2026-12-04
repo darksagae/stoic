@@ -49,7 +49,7 @@ jobs:
         if: ${{ always() && !cancelled() }}
         run: |
           mkdir -p output
-          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core blender -b -noaudio --python-exit-code 1 --python-expr "import bpy; s=bpy.context.scene; s.render.engine='CYCLES'; s.cycles.device='CPU'; s.cycles.samples=8; s.render.resolution_x=320; s.render.resolution_y=240; s.render.resolution_percentage=100; s.render.image_settings.file_format='PNG'; s.render.filepath='/out/blender.png'; bpy.ops.render.render(write_still=True)"
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core blender -b -noaudio --python-exit-code 1 --python-expr "import bpy; s=bpy.context.scene; s.render.engine='CYCLES'; s.cycles.device='CPU'; s.cycles.samples=8; s.cycles.use_denoising=False; s.render.resolution_x=320; s.render.resolution_y=240; s.render.resolution_percentage=100; s.render.image_settings.file_format='PNG'; s.render.filepath='/out/blender.png'; bpy.ops.render.render(write_still=True)"
           test -s output/blender.png
       - name: Validate FFmpeg image and video encoding
         if: ${{ always() && hashFiles('output/blender.png') != '' }}
