@@ -1,0 +1,126 @@
+{
+  "title": "My First Sentences",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. My First Sentences. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/3986d5b88f196ddb4dc432482037a1f985f224b1b2b3e2dbe2f6799374e23801.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 4.11,
+      "sha256": "4cb403455ed8136d36d4a44c8fe1a46d4d66155f9d847dcf037aa943bd67aaf8"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A sentence communicates a complete idea. In writing, start with a capital letter and finish with an appropriate punctuation mark.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/d4638dd760cce5f487794f437992af35bbd4e26613b91204eedd0bfd32e74d8b.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 10.0,
+      "sha256": "7938517ffb926586afac1c74e4fc5a2d8c76e94bf3d9fc71a02a95ff10a64ef1"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. \u201cThe girl reads.\u201d starts with a capital T and ends with a full stop.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/c31470f1ddd47fa3d1f3734093e059cd720088bb364609c3423fd42cbb1c99a9.mp3",
+      "voice": "bm_george",
+      "name": "George \u00b7 Student",
+      "duration": 6.72,
+      "sha256": "f0802be0200621e2b3cf64ffc9c785c887a301c60f51ee68744919d1696fb408"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Add a capital letter and full stop to: the cat sleeps Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/2605406c3495aa2c111ca684dcd9f23f49084a42e91bf20385156b57517219d1.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Host",
+      "duration": 5.44,
+      "sha256": "01c6bbbaa168465c925d00c565c62a1d7cd011766d339696d59551d0a9af13e6"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. The cat sleeps.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/cab645fe490c1432b3376b846bb08354af0e832a9ea707c5068b75aa00b47d5a.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 2.98,
+      "sha256": "c05bd5feddf9af9a757121a7c3a6bd3ef1033357b8a00c9039c98817675da06c"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/ade382eb09b54c8d53b35d80ce9075aa1dd28b674aca97a8ea0726e56b3535f8.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Host",
+      "duration": 5.55,
+      "sha256": "937ff9e12a3942afcffff0eb415c0d7c2669b164d70bc1e2dbac21df750315e6"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bm_fable",
+    "student": "bm_george",
+    "host": "am_echo"
+  }
+}

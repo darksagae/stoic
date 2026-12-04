@@ -1,0 +1,126 @@
+{
+  "title": "The Art of Close Reading",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. The Art of Close Reading. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/171e608ac62770dfdd3697c6e3a4df0d925a682652becdca3aa167cc276a1a42.mp3",
+      "voice": "af_bella",
+      "name": "Bella \u00b7 Teacher",
+      "duration": 3.41,
+      "sha256": "c3afd87760db5930e403a0adff9439f34bd826f7ec1393c06448095ec9669ef4"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Close reading examines how a text creates meaning. Identify a claim about the text, choose a brief piece of evidence and explain how it supports your interpretation.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/6d328188b43b67011d69e1fb649bf9591cfe4aa6880e8c3b68d1a32c4d1b5bb4.mp3",
+      "voice": "af_bella",
+      "name": "Bella \u00b7 Teacher",
+      "duration": 12.18,
+      "sha256": "c20dc941ae3c0786b7d7a6f43906c2ca0468301c6a7c84acfd369dc91d6322f4"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. \u201cThe empty road swallowed her footsteps\u201d personifies the road and may create a lonely mood.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/791f914688045a7045b58d0af1d4b5979f349cefb271e71a3fd5a5b47e6f20db.mp3",
+      "voice": "af_sky",
+      "name": "Sky \u00b7 Student",
+      "duration": 7.17,
+      "sha256": "b079ea282d5be268850de8dd163c061c1c2bfe0524079753c28da65e23050840"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "What effect does personification create in this example? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/2aa2a75f6f572ca6b3b6343d43c8c09338ea778cf9aef6baaee7bb72506d12dc.mp3",
+      "voice": "am_eric",
+      "name": "Eric \u00b7 Host",
+      "duration": 5.37,
+      "sha256": "15b5a0b78d1e0822ae3dd3a3da2a581e10055f7c27cbdb6641070e0933da03e2"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. It makes the road seem active and emphasizes the character\u2019s isolation.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/5c51100f56d968f1bb95c683b9440917558912b0bd1f03a6d2db367f69bfd4f7.mp3",
+      "voice": "af_bella",
+      "name": "Bella \u00b7 Teacher",
+      "duration": 6.01,
+      "sha256": "7e48fef96b22ee8dd9a0fb2d0bf2d1115d36ec1dd01c50f0618e6ade061e9052"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/eeaec55df808b013746d6b2313e0c32ad052bb8acbbcc15fb14a06ff3582ed75.mp3",
+      "voice": "am_eric",
+      "name": "Eric \u00b7 Host",
+      "duration": 5.11,
+      "sha256": "4fb14578abe1ab37fe317962246ce3177c2382e3283c8e2727e5607a8f7d2c10"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_bella",
+    "student": "af_sky",
+    "host": "am_eric"
+  }
+}

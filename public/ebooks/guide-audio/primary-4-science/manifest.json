@@ -1,0 +1,126 @@
+{
+  "title": "Food Chains and Habitats",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Food Chains and Habitats. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/b610f2dd90ce1b155d24d83ca6075ce49d2f376876395f016ddfa816fbe7dd8d.mp3",
+      "voice": "af_nova",
+      "name": "Nova \u00b7 Teacher",
+      "duration": 3.88,
+      "sha256": "dc98c52aea680bd067b111e6e647d6582d98b51cee15cd31487a4ec449056927"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A food chain shows how energy passes when one organism eats another. Producers make their own food. Consumers obtain energy by eating other organisms.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/1e702f857c5423f6c89e8b9488ff26927419c2ae2e17bc94ffc4dbca7c27d1e3.mp3",
+      "voice": "af_nova",
+      "name": "Nova \u00b7 Teacher",
+      "duration": 11.34,
+      "sha256": "ab6db516ef9aba2563d19ee0904e772246a63808b522da7631f143c5c1ab029b"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Grass \u2192 grasshopper \u2192 frog is a simple food chain. The arrows show energy transfer.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/def32ca717ec19ce7083aba88abe43f0ac24b6245d684285b8cb273cedfb9fb2.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Student",
+      "duration": 7.56,
+      "sha256": "dba55c705b7db33682940bdbcdf3e2c1db55c6c34af0c25ec4d997e7cb19092d"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "What might happen to frogs if their insect food becomes scarce? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/d539b0dca33026b520003e36c005d6d8a9e0280375ce8944e505c134bb923563.mp3",
+      "voice": "am_onyx",
+      "name": "Onyx \u00b7 Host",
+      "duration": 6.16,
+      "sha256": "f9737d807d9394b72f784a681e04b96e28b209de601ce21e24afd2fed60bca32"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Their numbers may decline because less food is available.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/4271643637c1ca295bdeb611661775e390e039aab16a9d0d855f5602c56ef569.mp3",
+      "voice": "af_nova",
+      "name": "Nova \u00b7 Teacher",
+      "duration": 4.71,
+      "sha256": "dd4443324b51bd96b57631158cd608b5f2a7640d4a36e74b2c027509cbbb7420"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/b812ecdb63891aaaf06bd32c24bc50c5d1bf8224cb0558b0f8d92401fb015127.mp3",
+      "voice": "am_onyx",
+      "name": "Onyx \u00b7 Host",
+      "duration": 5.89,
+      "sha256": "3c1aec4b1ffdad4fba040d2a18cd46cd19955eca1cd6033d8def8f1e5a0df7cf"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_nova",
+    "student": "bm_daniel",
+    "host": "am_onyx"
+  }
+}

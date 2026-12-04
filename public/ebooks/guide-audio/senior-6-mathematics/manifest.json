@@ -1,0 +1,126 @@
+{
+  "title": "Integration and Change",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Integration and Change. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/6c2a0d22030caf2613961eab01b32bf666e2cd7071787dda10469ecd3efa0c79.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 3.51,
+      "sha256": "1b380326b9db66c88c10ed32eb7de8fab5ff12036db14dc0ad14a94fd59f894d"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Integration can reverse differentiation. An indefinite integral includes a constant because differentiating a constant gives zero.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/8690a4eac37e19bd1575f4724a93906b799df3ff63f74c7f463756f8e7195fc5.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 9.42,
+      "sha256": "f709507d85f7e42899c877b5c4f234e48bf593bba756543c6677c34d8328e6ec"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. The integral of 2x with respect to x is x\u00b2 + C. Differentiating x\u00b2 + C returns 2x.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/5a35cfff91111ed3d067089d3aec0318863865404337f373dd59c4834b87406b.mp3",
+      "voice": "am_onyx",
+      "name": "Onyx \u00b7 Student",
+      "duration": 9.19,
+      "sha256": "d423b9856fe31d76634eeb5264924a2954fb70d30e5fb0fe548236fc3f29904d"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Find the integral of 3x\u00b2 with respect to x. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/55cfda9bd882e6121c37c84005cc9cfa1391822f040953674145d99827caefe4.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Host",
+      "duration": 5.14,
+      "sha256": "37cf4ab129425e50c1c1d237bf79dd20d6d89499f44c5ef08fb290b81746ff20"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. x\u00b3 + C.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/9aa1738506b3c5bc439e42addc74b3c98bca40df9be51ee261b64c7af9e96c41.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 2.96,
+      "sha256": "293390001ed3e5532ad12b92be92d70e0bd6e5752fc87f304ad6039c59db1303"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/50b556c8b9049a9fde49ab8b737551fa7df579773b79b4dc883ae4360f28a2a4.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Host",
+      "duration": 5.06,
+      "sha256": "78d4f15b163b280e6deee5c84900d99f010f830222b7375ad3575127ad885582"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bm_daniel",
+    "student": "am_onyx",
+    "host": "af_jessica"
+  }
+}

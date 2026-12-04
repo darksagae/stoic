@@ -1,0 +1,126 @@
+{
+  "title": "Multiplication Made Clear",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Multiplication Made Clear. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/f4eac708b4d81a04f13af90eb50c51dfde8076e103506793b0258aefa0d27327.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Teacher",
+      "duration": 5.12,
+      "sha256": "4394eed5e5544985aabd835854ee603c4ec756a40652456c64f77f4c2d834858"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Multiplication counts equal groups. The groups must contain the same number of objects. Repeated addition gives the same total.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/16ae442288ae87e312ce131bddfbbcac2c5b06762a8637c96da4e9d25d5b80a7.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Teacher",
+      "duration": 15.31,
+      "sha256": "28af2624c96ba37fd1e3f6cc70348ad9b91b045b3755e265ac27ec7f41bb6356"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Four groups of three are 3 + 3 + 3 + 3 = 12, so 4 \u00d7 3 = 12.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/cc11428dfc136390d8cf60124e995ebdfc7645013a9b460c25314e159a595e7a.mp3",
+      "voice": "bm_lewis",
+      "name": "Lewis \u00b7 Student",
+      "duration": 8.89,
+      "sha256": "915b7659e34036a2ccfe445922409fb350eb50b3278bc7a264e14b268835cd63"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Five baskets each contain four mangoes. How many mangoes are there? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/e36c18554ee74e04d5714b77fef8eff28fdb44a26c45b947bec0581f52ec6f6c.mp3",
+      "voice": "bf_alice",
+      "name": "Alice \u00b7 Host",
+      "duration": 6.65,
+      "sha256": "482ae74d6e4d9f97ac9ef300a5c49e1d71385bc2a4d9bc3f4ec677503e62d506"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Twenty mangoes: 5 \u00d7 4 = 20.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/bfe362a422e9d2f3c45085b07e515bd9c374a53f526f3e776b96f51d2ae1e27e.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Teacher",
+      "duration": 6.87,
+      "sha256": "fab8ded480cb212339e2e28df75eab21c87fd9b2ca1126d87ae007707ad1a114"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/34c75856feb760fc4f573dddb9be7a58840fafc8dca0da9de4d9531c869b8263.mp3",
+      "voice": "bf_alice",
+      "name": "Alice \u00b7 Host",
+      "duration": 5.67,
+      "sha256": "fd54d9aa56a45bbe6975a04aacb3024f2fb9f0d231e8544e185d4fb69f01471e"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_nicole",
+    "student": "bm_lewis",
+    "host": "bf_alice"
+  }
+}

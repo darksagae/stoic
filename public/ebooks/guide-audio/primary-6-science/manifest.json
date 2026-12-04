@@ -1,0 +1,126 @@
+{
+  "title": "Electric Circuits",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Electric Circuits. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/ed9dab9d88c2ed16f22204a036903f90d206d09748162571f1bc05083f3d1d08.mp3",
+      "voice": "am_adam",
+      "name": "Adam \u00b7 Teacher",
+      "duration": 2.95,
+      "sha256": "9330bc65fd0cebdd5fcd09d5e5d4ff9c2654e07becd145aa12894703a1519b9c"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A simple circuit needs a complete conducting path for current to flow. An open switch breaks this path. Use only small classroom batteries for experiments.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/c549fd8a0ecacbe29e953e972a8163ea3e02ad3296325f2f8382ee87bba4097c.mp3",
+      "voice": "am_adam",
+      "name": "Adam \u00b7 Teacher",
+      "duration": 11.01,
+      "sha256": "21354a4f419ae09e41fd71762848e9395569a014a19b6a83fae9f8f6bcb92fb5"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. A battery, wires and a bulb form a circuit when they are connected in a continuous loop.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/b03e55028997b9b2263ce8fff2c5524787a89856d9f0ad45ce52ea4354791451.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Student",
+      "duration": 6.69,
+      "sha256": "a5ee61b0e7520da9d5b9bccb4e9a435b26386f589f1618a216b33b7bf1004b29"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Why does a bulb go out when a switch is opened? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/0adfd1366a6d1fc2be8d4114665c34b3b913dc57e1b0acc0929368ad93a3bfd1.mp3",
+      "voice": "af_heart",
+      "name": "Heart \u00b7 Host",
+      "duration": 4.69,
+      "sha256": "ebdac534951a3acc68acd5f97fd5f76762e08b718b33441fbe2b9d784216300e"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. The conducting path is broken, so current stops flowing.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/30acc41042d14020e4ea1c6cf0337b17d30b4ea800f4b799ff9c035cc7b0ac85.mp3",
+      "voice": "am_adam",
+      "name": "Adam \u00b7 Teacher",
+      "duration": 4.54,
+      "sha256": "1fcb88ef867c23e615e616cb8fc9c8ae6c654c62c7444a6e7c1c78816942ba13"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/1c83b7388d7229e1d7cc856a0ed89ad785a3ea44b93881a730c2e1a6f591e17c.mp3",
+      "voice": "af_heart",
+      "name": "Heart \u00b7 Host",
+      "duration": 5.76,
+      "sha256": "e80280b023d000873ec33d55dd322d4e5e99d03a6362858912a6daa639737362"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_adam",
+    "student": "af_sarah",
+    "host": "af_heart"
+  }
+}

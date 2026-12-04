@@ -1,9 +1,10 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-export default function ReadAlong({ onCue, onClose, pauseSignal }) {
+import { recordCue } from "@/lib/reading-progress";
+export default function ReadAlong({ onCue, onClose, pauseSignal, progressId, startCueId, startPage = 1, startSeconds = 0, autoPlay = false, ready = true, base = "/ebooks/biology-read-along/" }) {
   const [guide, setGuide] = useState(null),
     [index, setIndex] = useState(0),
-    [playing, setPlaying] = useState(false),
+    [playing, setPlaying] = useState(autoPlay),
     [rate, setRate] = useState(1),
     [focus, setFocus] = useState(true),
     [error, setError] = useState(""),
@@ -11,8 +12,11 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
     [options, setOptions] = useState(false);
   const audio = useRef(null),
     timer = useRef(null);
-  const base = "/ebooks/biology-read-along/",
-    cue = guide?.cues[index];
+  const cue = guide?.cues[index];
+  const previousPause = useRef(pauseSignal), resumePending = useRef(true), lastSaved = useRef(0), latest = useRef(null);
+  function persist(seconds, complete = false) { if(progressId && cue) recordCue(progressId,cue,seconds,complete); }
+  latest.current = { cue, progressId };
+  useEffect(() => () => { const current=latest.current; if(current?.cue && current.progressId && audio.current) recordCue(current.progressId,current.cue,audio.current.currentTime); }, []);
   useEffect(() => {
     const c = new AbortController();
     fetch(base + "manifest.json", { signal: c.signal })
@@ -20,22 +24,32 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
         if (!r.ok) throw Error("Narrated edition is unavailable.");
         return r.json();
       })
-      .then(setGuide)
+      .then((data) => {
+        const requested = data.cues.findIndex(c => startCueId ? c.id === startCueId : c.page === startPage);
+        setIndex(Math.max(0,requested)); setGuide(data);
+      })
       .catch((e) => {
         if (e.name !== "AbortError") setError(e.message);
       });
     return () => c.abort();
-  }, []);
+  }, [base]);
   useEffect(() => {
     const element = audio.current;
+    const savePosition = () => {
+      const current = latest.current;
+      if(current?.progressId && current.cue && element) recordCue(current.progressId,current.cue,element.currentTime);
+    };
     const hide = () => {
-      if (document.hidden) setPlaying(false);
+      if (document.hidden) { savePosition(); setPlaying(false); }
     };
     document.addEventListener("visibilitychange", hide);
+    window.addEventListener("pagehide", savePosition);
     return () => {
       clearTimeout(timer.current);
+      savePosition();
       element?.pause();
       document.removeEventListener("visibilitychange", hide);
+      window.removeEventListener("pagehide", savePosition);
     };
   }, [!!guide]);
   useEffect(() => {
@@ -45,6 +59,8 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
     if (playing && cue) onCue(cue);
   }, [playing, onCue]);
   useEffect(() => {
+    if (previousPause.current === pauseSignal) return;
+    previousPause.current = pauseSignal;
     setPlaying(false);
     clearTimeout(timer.current);
     audio.current?.pause();
@@ -53,7 +69,7 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
     clearTimeout(timer.current);
     const element = audio.current;
     if (!element) return;
-    if (!playing) {
+    if (!playing || !ready) {
       element.pause();
       return;
     }
@@ -72,7 +88,7 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
       clearTimeout(timer.current);
       element.pause();
     };
-  }, [cue?.id, playing]);
+  }, [cue?.id, playing, ready]);
   useEffect(() => {
     if (audio.current) audio.current.playbackRate = rate;
   }, [rate]);
@@ -85,7 +101,7 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
     <section className="ebook-read-along" aria-label="Guided reading">
       <div className="ebook-read-along-head">
         <strong>Listen & follow</strong>
-        <span>Teaching explanations · passage highlights · 3 AI voices</span>
+        <span>Teaching explanations · passage highlights · Kokoro AI voices</span>
         <button onClick={onClose}>Close narration</button>
       </div>
       {error && <p role="alert">{error}</p>}
@@ -156,14 +172,14 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
                   ))}
               </select>
             </label>
-            <label>
+            {guide.cues.some(c => c.focus) && <label>
               <input
                 type="checkbox"
                 checked={focus}
                 onChange={(e) => setFocus(e.target.checked)}
               />{" "}
               Diagram close-ups
-            </label>
+            </label>}
           </div>
           <div className="ebook-read-caption">
             <div>
@@ -191,6 +207,12 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
             ref={audio}
             src={base + cue.file}
             preload="auto"
+            onLoadedMetadata={() => {
+              if (resumePending.current) { audio.current.currentTime = Math.min(startSeconds, Math.max(0,audio.current.duration - .25)); resumePending.current = false; }
+            }}
+            onTimeUpdate={() => { const now=Date.now(); if(now-lastSaved.current>1500 && playing) { persist(audio.current.currentTime); lastSaved.current=now; } }}
+            onPlay={() => persist(audio.current.currentTime)}
+            onPause={() => { if(audio.current) persist(audio.current.currentTime); }}
             onError={() => {
               setPlaying(false);
               setError(
@@ -199,6 +221,7 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
             }}
             onEnded={() => {
               if (!playing) return;
+              persist(audio.current?.duration || cue.duration || 0, true);
               if (index === guide.cues.length - 1) {
                 setPlaying(false);
                 setFinished(true);
@@ -210,10 +233,7 @@ export default function ReadAlong({ onCue, onClose, pauseSignal }) {
           <details>
             <summary>About this guided edition</summary>
             <p>
-              {guide.description} Highlights follow the related passage, not
-              individual words. The PDF and its author credit are unchanged. The
-              guide skips copying instructions and contact footers. It includes
-              an updated explanation of the older health notes on page 25.
+              {guide.description} Highlights follow the related passage, not individual words. {base === "/ebooks/biology-read-along/" && "The original PDF and author credit are preserved. The guide includes an updated explanation of the older health notes on page 25."}
             </p>
           </details>
         </>

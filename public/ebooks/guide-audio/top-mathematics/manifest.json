@@ -1,0 +1,126 @@
+{
+  "title": "Adding Little Numbers",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Adding Little Numbers. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/b865d32e259a9b7f1e118662be4da12ef9368698da6241b98db207092742a53a.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 3.36,
+      "sha256": "0d264f732cadcd43ba6dd0e905acc822b5ceb859605f014e252a06a41a8add76"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Adding means putting groups together. Count the first group, then continue counting as you add the second group.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/1cedfca17f8614eeaf660f09bea046e3feb8b22067905f04c7a44421248a6d6a.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 7.51,
+      "sha256": "5e4093df6c78e0e1e2b8e4c057351ab3b9a8d27ef262a6b10033a8c0a9ddada0"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Two pencils and three pencils make five pencils: 2 + 3 = 5.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/6a72cf1462c7dc196c243683c25e74789535a42b086563b938a30bf9f41afd5d.mp3",
+      "voice": "af_river",
+      "name": "River \u00b7 Student",
+      "duration": 5.97,
+      "sha256": "8e1becd125ee1aa56b844c66ff92dd2255087296e8d354abb644a9e73d123f80"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "You have four seeds and receive two more. How many seeds do you have? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/bb463e6a27b094dd2279f48ae9e3de08ca379f248b1f8e13fb57566ab1a1a090.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Host",
+      "duration": 7.09,
+      "sha256": "70d116a39cde1baec1b892b037ccb461145d5e1ccf28918055771b678cace8f5"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Six seeds: 4 + 2 = 6.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/674e4f4adcc23970f0978ae77fe7842e7dd5433101bcd8a2d16fd82a7d5874b3.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 3.9,
+      "sha256": "7003b4038430d4f957e778d62fd91ad20688d89f8ef2f25feab4fce76bcf3b11"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/602bf18e013b4086484abf2f641f1f53472792e7541a9f70562aff53f7f19083.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Host",
+      "duration": 6.21,
+      "sha256": "11f9b330b595d8d4e327f5a617068a9a8b176a8663c53cdc0c9b4c65cfb5b744"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bf_emma",
+    "student": "af_river",
+    "host": "am_michael"
+  }
+}

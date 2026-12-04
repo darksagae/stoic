@@ -1,12 +1,12 @@
 import { notFound } from 'next/navigation';
-import SchoolBrowser from '../../components/school/SchoolBrowser';
+import ClassLibrary from '../../components/library/ClassLibrary';
 import { CATEGORIES, categorySlug } from '@/lib/categories';
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return CATEGORIES.map((category) => ({ slug: categorySlug(category) }));
+  return [...CATEGORIES.map((category) => ({ slug: categorySlug(category) })), { slug: "university" }];
 }
-function findCategory(slug) { return CATEGORIES.find((category) => categorySlug(category) === slug); }
+function findCategory(slug) { return slug === "university" ? { label: "University" } : CATEGORIES.find((category) => categorySlug(category) === slug); }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -22,5 +22,5 @@ export async function generateMetadata({ params }) {
 export default async function CategoryPage({ params }) {
   const { slug } = await params;
   if (!findCategory(slug)) notFound();
-  return <SchoolBrowser key={slug} classSlug={slug} />;
+  return <ClassLibrary key={slug} classSlug={slug} classLabel={findCategory(slug).label} />;
 }

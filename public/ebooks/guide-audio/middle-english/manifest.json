@@ -1,0 +1,126 @@
+{
+  "title": "Words Around Me",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Words Around Me. An original Middle english study guide. Explore the idea, follow a worked example, then try a challenge. Select Listen and follow to hear your learning companions explain each page.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p1.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 12.01,
+      "sha256": "170f517d1afe12bb34b515c2e32c0b062b4b79a983970eb0de83f51e26e65072"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let\u2019s understand this together. Naming words help us describe people, places and things. Use familiar objects and short sentences to build vocabulary. Think about what this means in your own words.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p2.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 11.78,
+      "sha256": "a5f56d32d448b85445bd09795e0000e4b173378e8a6dcac293a54db66b95e920"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is an example. A cup is an object. In \u201cThe cup is red\u201d, the word red describes it. Notice how the example connects to the idea we just explored.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "p3.mp3",
+      "voice": "af_river",
+      "name": "River \u00b7 Student",
+      "duration": 9.05,
+      "sha256": "dd78ff0bb53ef13bde14515ee296784b3110a48eeb6d64bb9cbf8ebc9d6195ea"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Now it is your turn. Name three objects in your room. Pause the narration if you would like more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "p4.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Host",
+      "duration": 7.69,
+      "sha256": "51755ac476a3ac7cb02d70a518b65a92380f0821bba989b589fd2722371082b5"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let\u2019s check the answer together. Answers can include a chair, a book and a cup. If your answer was different, return to the explanation and try another example.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p5.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 9.41,
+      "sha256": "9972be907f1d7bf9f854d02aa3860c55d2a8d2fc106326e56fcfb3d3956c1bc7"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the main idea in your own words. Make a second example and share it with a teacher or study partner. Tomorrow, try the question again without looking at the answer. Learning grows with small steps and regular practice.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "p6.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Host",
+      "duration": 15.79,
+      "sha256": "8ad059c3411670583aac230d07000bc9de946119c01cec684c44d19d566fa4eb"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bf_emma",
+    "student": "af_river",
+    "host": "am_michael"
+  }
+}

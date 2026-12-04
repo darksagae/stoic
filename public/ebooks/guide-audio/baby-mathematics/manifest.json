@@ -1,0 +1,126 @@
+{
+  "title": "My First Numbers",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "My First Numbers. An original Baby mathematics study guide. Explore the idea, follow a worked example, then try a challenge. Select Listen and follow to hear your learning companions explain each page.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p1.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 12.6,
+      "sha256": "cde69a1331d9726d82bb4559a9f2aa254907b39449eb30a298d3e73f45816d5d"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let\u2019s understand this together. Count objects by touching each one once and saying one number. The final number tells you how many objects there are. Think about what this means in your own words.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p2.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 11.13,
+      "sha256": "629d15bab687391e8d8afa0aa0d513b966056a8d3944143d6f7cbddfbc253fbe"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is an example. Place three bottle tops on a table. Touch them while saying one, two, three. There are three bottle tops. Notice how the example connects to the idea we just explored.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "p3.mp3",
+      "voice": "bf_lily",
+      "name": "Lily \u00b7 Student",
+      "duration": 11.39,
+      "sha256": "b801bc0c23a011f1d54c4ab339763061f7d5d537ae718432d5b6b42fe279efde"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Now it is your turn. Draw two circles. Add one more. How many circles do you have? Pause the narration if you would like more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "p4.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Host",
+      "duration": 8.37,
+      "sha256": "43fa7f61b82b8ddddf5c36ec2658523190a99015cc28a4c6c72eb8b4157d9871"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let\u2019s check the answer together. Three circles. If your answer was different, return to the explanation and try another example.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p5.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 7.54,
+      "sha256": "947459686d3981b353c091d177546f3669f62b212e9909c083c3f3e5bb597272"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the main idea in your own words. Make a second example and share it with a teacher or study partner. Tomorrow, try the question again without looking at the answer. Learning grows with small steps and regular practice.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "p6.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Host",
+      "duration": 13.1,
+      "sha256": "5fb2f5e431fb6646013c1cccf4a0c7cbd6fac45eb2bb41ae79a2a328ba434422"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bf_isabella",
+    "student": "bf_lily",
+    "host": "af_alloy"
+  }
+}

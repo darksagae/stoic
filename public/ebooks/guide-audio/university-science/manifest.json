@@ -1,0 +1,126 @@
+{
+  "title": "Research and Evidence",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Research and Evidence. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/6943b746f1534e115b25bb039f266b9cae16414e01ac110b8af21cdef5d9c2cd.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Teacher",
+      "duration": 4.79,
+      "sha256": "8bc3f7c0a8bb1327f0980a876cb939415922479c6497cc16b272c2a88839cf02"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A research question should be clear enough to investigate. Separate evidence from interpretation and identify the limits of your sample and method.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/2fa70f1ebc02d86dd369bfd1ece8126a47ce8ac00e872a110e63c20e7a2639d3.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Teacher",
+      "duration": 16.75,
+      "sha256": "9c79a3f005f29ac5daf16d41f504f88f85719c0b2a0680f387deb9e4f1abd953"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. A survey of one class can describe that class but may not represent every student at a university.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/2f2dd9e6062d20c51e3abaa3d9a7d09802db61eead6b9ea4db92ef49a0d28ebe.mp3",
+      "voice": "bm_lewis",
+      "name": "Lewis \u00b7 Student",
+      "duration": 8.56,
+      "sha256": "f616d03ee995a622fe01262e5be184335ed67958f4178adfbe6e3f8a5e0f00e8"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Why does a larger sample not automatically remove bias? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/1b09c2febc39c50449214425bba324377ae7d26648179378e44a563aa1b14d2f.mp3",
+      "voice": "bf_alice",
+      "name": "Alice \u00b7 Host",
+      "duration": 6.13,
+      "sha256": "775786c458e73632c451b0455f78d168628ab6610cf3f571f8dc8af512204b3b"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. A large sample can still be selected in a systematically unrepresentative way.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/448545bd49a04583b93599cecf0997336fdb443f8b49bd32d93129b40a527fa8.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Teacher",
+      "duration": 9.21,
+      "sha256": "1e153463f137fc4526f0a88090fab1d964cfb7294a25358bc13e612cee78efc7"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/34c75856feb760fc4f573dddb9be7a58840fafc8dca0da9de4d9531c869b8263.mp3",
+      "voice": "bf_alice",
+      "name": "Alice \u00b7 Host",
+      "duration": 5.67,
+      "sha256": "fd54d9aa56a45bbe6975a04aacb3024f2fb9f0d231e8544e185d4fb69f01471e"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_nicole",
+    "student": "bm_lewis",
+    "host": "bf_alice"
+  }
+}

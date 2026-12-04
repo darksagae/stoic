@@ -1,0 +1,126 @@
+{
+  "title": "My Five Senses",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "My Five Senses. An original Baby science study guide. Explore the idea, follow a worked example, then try a challenge. Select Listen and follow to hear your learning companions explain each page.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p1.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 13.16,
+      "sha256": "f03c9108a33be02b42674980e56a8a908f0d4f746747712cfbe545bfae36361e"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let\u2019s understand this together. We learn about our surroundings through seeing, hearing, smelling, tasting and touching. Ask an adult before touching or tasting unfamiliar things. Think about what this means in your own words.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p2.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 13.23,
+      "sha256": "b4912c049d6c895c8bb9b377c424e4b775bfb09c5ae7413c2f4ed00fb5792c16"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is an example. We use our ears to hear a bird and our eyes to see its feathers. Notice how the example connects to the idea we just explored.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "p3.mp3",
+      "voice": "bm_george",
+      "name": "George \u00b7 Student",
+      "duration": 10.5,
+      "sha256": "d19cd0447bd73fdaf05a1a5e79399475b6f0a829d1018194b06cf38040a4a9a0"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Now it is your turn. Which sense helps you notice the sound of rain? Pause the narration if you would like more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "p4.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Host",
+      "duration": 7.12,
+      "sha256": "8a6e1bfa05cec4297fad107690fbcfa2431389865578fac2f19d42488f08c7f6"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let\u2019s check the answer together. Hearing. If your answer was different, return to the explanation and try another example.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p5.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 7.59,
+      "sha256": "cc4b48be9ec48da8e0a064144b0461792db39fa30b7c924b937a0c89a0faf997"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the main idea in your own words. Make a second example and share it with a teacher or study partner. Tomorrow, try the question again without looking at the answer. Learning grows with small steps and regular practice.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "p6.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Host",
+      "duration": 12.73,
+      "sha256": "8c70bc5ca3fa87eea333c582631d2f3a21392584fd57ffaef74f2c5b64789328"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bm_fable",
+    "student": "bm_george",
+    "host": "am_echo"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "title": "Percentages Without Fear",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Percentages Without Fear. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/aeff126db396af478c535d7d77090c76e3b7f4e17a6bc80fd405d0e00805b4a9.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Teacher",
+      "duration": 3.98,
+      "sha256": "9e4a98e2361a9a2f1f2e966697aa68f065279cffc1162bdf0dd2ee0383cd3e3e"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Percent means out of one hundred. Convert a fraction to a percentage by multiplying it by 100. Always identify the whole first.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/42a7c7220295e9097997ac1ef68dbb81ec00c1700397522c6e5635c51d22f722.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Teacher",
+      "duration": 11.9,
+      "sha256": "9e3c555b4e92a71fd0fc04819ff6345768596ba280bdf23f08ea45dc7f54b53e"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. 25 out of 50 is one half. One half \u00d7 100 = 50%.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/a3be039810d87ae754c3da5fab078410ad950f084619f9aaf1207905ab0b1a33.mp3",
+      "voice": "af_aoede",
+      "name": "Aoede \u00b7 Student",
+      "duration": 7.08,
+      "sha256": "aed9a25e2db071752767c603f6e45e78c4ed6fcf1d512187b84d4cc7fd6ce170"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "A pupil answers 18 out of 20 questions correctly. What percentage is correct? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/fd48d7ed0f9e0cad6a452e6c0fb81c2188b7857d218e5d99ba4e9736eefee531.mp3",
+      "voice": "am_fenrir",
+      "name": "Fenrir \u00b7 Host",
+      "duration": 7.75,
+      "sha256": "70fc01bed3abf0db5f30d21c4812ad308e5f9a6f59609ae4cf9d020fa3ca06c2"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. 90%, because 18 \u00f7 20 \u00d7 100 = 90.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/53974db91235693466352e325e5fe67c80571aac0b7ba966061059a361e652f5.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Teacher",
+      "duration": 7.59,
+      "sha256": "0d9c24c3063ba753e8fd35f593ca4d24a1e2cf97d1b4ab9bc0095f9af841d846"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/70b290a1eca340463fdc689318bc9d97861f9cadb883d7890ccc909c15e82d56.mp3",
+      "voice": "am_fenrir",
+      "name": "Fenrir \u00b7 Host",
+      "duration": 5.76,
+      "sha256": "d5e7c39894ab7b72e7b834ed831c433236d10a60625affa9e04d5ec9931f51b0"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_michael",
+    "student": "af_aoede",
+    "host": "am_fenrir"
+  }
+}

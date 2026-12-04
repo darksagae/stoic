@@ -1,0 +1,126 @@
+{
+  "title": "The First Steps of Calculus",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. The First Steps of Calculus. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/f5a571ffff2b75331712e87e96e3d80d52d8113f961f1c417f1739cb421c92a5.mp3",
+      "voice": "am_liam",
+      "name": "Liam \u00b7 Teacher",
+      "duration": 3.62,
+      "sha256": "af7f71b3d80aecfa0a25054e511ee7e8066e04f51e3e0c64cc2d38f5e4bfcb2d"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A derivative describes instantaneous rate of change. For x raised to a positive integer power n, its derivative is n times x raised to n \u2212 1.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/4c33dba24f904b64bebbd4e9e2d7237bccdf061156b0bc7966e5bb479f1291ba.mp3",
+      "voice": "am_liam",
+      "name": "Liam \u00b7 Teacher",
+      "duration": 11.26,
+      "sha256": "18df8d4766178415478d1393f6f5da3449722e2c94d29a74e5477930c98b2a3c"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. If y = x\u00b3, then dy/dx = 3x\u00b2. At x = 2 the gradient is 12.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/d921be0ff6d3358584c0ec0014d02843d6e1ad36b7a99f0e71297c9f69673eed.mp3",
+      "voice": "af_bella",
+      "name": "Bella \u00b7 Student",
+      "duration": 9.82,
+      "sha256": "cc9940a1dde55fe3370d627b786f7e880e097e3d05bfabfb050e41b6efaadfb4"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Differentiate y = 4x\u00b2 + 3x. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/61f45f23f7e992173f156eb93979f848e2816d2b2417e69c534b872b1d3e0418.mp3",
+      "voice": "af_sky",
+      "name": "Sky \u00b7 Host",
+      "duration": 5.93,
+      "sha256": "7f12213f97626aea5849120bc849414023486afd13edce967da6ef637f3829f7"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. dy/dx = 8x + 3.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/972faf2e3aa4714b979f69afbedfa57d91a98db70e7c6085424cdae7d88679e2.mp3",
+      "voice": "am_liam",
+      "name": "Liam \u00b7 Teacher",
+      "duration": 4.27,
+      "sha256": "980edf67d62240cb7b75126ccf739e2987d84109230614cb938cc8b1a7532cbc"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/26dce33a0bae699513207da649d170c1a3b0859902207d97e518421860c8a2b0.mp3",
+      "voice": "af_sky",
+      "name": "Sky \u00b7 Host",
+      "duration": 5.72,
+      "sha256": "7d4cce2b6bafaa259faf12681e15231d3105eb4c6ec0f2a64648ff89b9a5bc34"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_liam",
+    "student": "af_bella",
+    "host": "af_sky"
+  }
+}

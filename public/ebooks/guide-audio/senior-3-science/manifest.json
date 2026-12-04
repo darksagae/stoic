@@ -1,0 +1,126 @@
+{
+  "title": "Forces and Motion",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Forces and Motion. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/f03cd13149c081b5ca3a1c7defa55191788445c69e04afec94b7ad674c0ca92e.mp3",
+      "voice": "af_river",
+      "name": "River \u00b7 Teacher",
+      "duration": 3.28,
+      "sha256": "537e5bed77c7af64ea8e0de148f0c52bcaa2462542d5aa902163e36e030e5285"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A resultant force can change an object\u2019s velocity. Newton\u2019s second law relates resultant force, mass and acceleration: F = ma.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/2d810e3b7116207d80a486d286252335f241a8e9707783e83cdc4f8a40d5ac00.mp3",
+      "voice": "af_river",
+      "name": "River \u00b7 Teacher",
+      "duration": 9.52,
+      "sha256": "9dc038ac2e41d61cec190999f28ebc5f67ebea10803374128431e109c8fe806a"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. A 2 kg object accelerating at 3 m/s\u00b2 needs a resultant force of 6 N.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/a43eec416ec511d8e4b341f6ed9b76c29a25dcd7f0e16c3cd4c6aa5720753687.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Student",
+      "duration": 9.51,
+      "sha256": "e5d4315a43123a77d4b71511fa9db51c95a118410ff7024333ce572eff69312b"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "What force produces 2 m/s\u00b2 acceleration in a 5 kg mass? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/7e6914fd4ce2e575ec6a9588c80596286e4007d5961273f5f346af5aa1e727a1.mp3",
+      "voice": "af_aoede",
+      "name": "Aoede \u00b7 Host",
+      "duration": 7.47,
+      "sha256": "74ec9696387adef03d255dd856894c940b76d9a3791848f02824c0f2746176cc"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. 10 N.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/72fab8c9aa46d108b36b554ef3583d71c77f388de3867d8a6c900861265f7de7.mp3",
+      "voice": "af_river",
+      "name": "River \u00b7 Teacher",
+      "duration": 2.44,
+      "sha256": "eeab2c95f61c99fa77f7fcaece674f53069ec06ae73489102866646f7a6abf01"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/037cca727e65314638c4cc73c377c96239d6c7f0730058da6a06f52a1ad8df03.mp3",
+      "voice": "af_aoede",
+      "name": "Aoede \u00b7 Host",
+      "duration": 5.6,
+      "sha256": "9822763bbf8e22e9978534fb7aef13d8ba073b6d29263e6c5c5340f099fb02b3"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_river",
+    "student": "am_michael",
+    "host": "af_aoede"
+  }
+}

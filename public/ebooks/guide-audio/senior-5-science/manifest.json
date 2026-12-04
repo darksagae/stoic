@@ -1,0 +1,126 @@
+{
+  "title": "DNA and Inheritance",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. DNA and Inheritance. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/614d6ffac66e72e30806407ca1e7ffc0c009f4f8b6b4d316be7569f9247698ca.mp3",
+      "voice": "am_eric",
+      "name": "Eric \u00b7 Teacher",
+      "duration": 3.28,
+      "sha256": "49a1d676a59b929850b25585a4eb47f813ef84f5a2c637a131cd655a91ada4a9"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. DNA stores genetic information. A gene is a DNA sequence with a biological function. Different forms of a gene are called alleles.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/9a5ab9c972871a596cf10fdbf7528dec221d0a396f51b79ba15e6156a45f23b8.mp3",
+      "voice": "am_eric",
+      "name": "Eric \u00b7 Teacher",
+      "duration": 9.95,
+      "sha256": "b25a1bd1b050718953a50e18796a13783d46e4320ebb94d5f940f8fac4ad1429"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. In a simple single-gene model, offspring receive one allele from each parent. Real traits can involve many genes and the environment.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/b6b3bfcd0a0bb2251b173ab35f75fb6c3de2c6f66c659b84b9e541e47c12c092.mp3",
+      "voice": "af_kore",
+      "name": "Kore \u00b7 Student",
+      "duration": 11.17,
+      "sha256": "5952156c55faf27726adacb67a9c4f37c43527bcde5b6e00dfa22b4b8b6607a8"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "What is an allele? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/19fa89a5fa8bcecd91c3e486a15c5e98575dae6ba3e15afbac0662859ebfd1af.mp3",
+      "voice": "af_nova",
+      "name": "Nova \u00b7 Host",
+      "duration": 3.6,
+      "sha256": "2c06a8b0db62c56acaa85016c201807365a65fe30c85948dfde44c7aaaf94244"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. An alternative form of a gene.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/da04be60cc31ea98cbe574b822240089a5851c572bd06a255bef6601ff4dddb0.mp3",
+      "voice": "am_eric",
+      "name": "Eric \u00b7 Teacher",
+      "duration": 3.03,
+      "sha256": "801e8fdd72b37c9b005c400159aab06d3b0ff96c008ee93389e83c68e82984d2"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/c884dc889c8351ef5c0a6e75bb6dde8294d0374e0c90a0c50123a023b6dfb05c.mp3",
+      "voice": "af_nova",
+      "name": "Nova \u00b7 Host",
+      "duration": 5.56,
+      "sha256": "df2dd35b7ec15692d06e1d60683a8499c9174b06ecf7098a32e60f189cc5a336"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_eric",
+    "student": "af_kore",
+    "host": "af_nova"
+  }
+}

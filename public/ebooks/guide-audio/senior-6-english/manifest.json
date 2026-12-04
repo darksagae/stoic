@@ -1,0 +1,126 @@
+{
+  "title": "Arguments That Make Sense",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Arguments That Make Sense. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/1c5c2de5e8fa824fb295b5456a7ac6a0087525bc94ab2e56d303d51cbb850af2.mp3",
+      "voice": "bm_lewis",
+      "name": "Lewis \u00b7 Teacher",
+      "duration": 3.81,
+      "sha256": "fd5190eedac4a38ddcb8e0f3a28e38b6f10121818381f4dd22194f29cce7dd2f"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A strong argument connects a claim to reasons and evidence. Address a reasonable counterargument rather than ignoring competing explanations.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/ae23e8b154df6964c64b15d996e3dde4855dd1aaf296ee4ac5f782932d39de91.mp3",
+      "voice": "bm_lewis",
+      "name": "Lewis \u00b7 Teacher",
+      "duration": 11.72,
+      "sha256": "cf3a0f1fe2fb83074900c796b30c771c11241341685a43802697f89c5d3fdc24"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. A claim about study habits needs evidence about learning outcomes, not simply a statement that everyone agrees.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/fcdecf26e2d9b174c68fa820bf04c8db13f22bf67e8254ddeebf87bd2e55d119.mp3",
+      "voice": "bf_alice",
+      "name": "Alice \u00b7 Student",
+      "duration": 8.57,
+      "sha256": "199d1c1f4178245e496654d1b63029905b1a4dfa5e185b63b610df4d89ff43db"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "What is the difference between a claim and evidence? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/48c9b5ae140f395991e78a0037d65be6bad796524e5fcec232ad8841ceb19b50.mp3",
+      "voice": "am_puck",
+      "name": "Puck \u00b7 Host",
+      "duration": 5.23,
+      "sha256": "a81a101b1694c522d5aa773cb94d562f0cc7c9cea653593ef5d265668205a812"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. A claim is a position being argued; evidence is information used to support or challenge it.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/1529b991146fb65c3c6baef9723e6d108c7eec9dd77c6811c85a2f6949e91d3c.mp3",
+      "voice": "bm_lewis",
+      "name": "Lewis \u00b7 Teacher",
+      "duration": 7.62,
+      "sha256": "be353a60886d138b52c58cc2d755df4aa041909d39e18fc9fcb690223353e7d7"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/352383277d928b6a06106107ab0a755358d7360ac974db347cff1a8a173f714d.mp3",
+      "voice": "am_puck",
+      "name": "Puck \u00b7 Host",
+      "duration": 5.92,
+      "sha256": "6f256a16de7ac4f203810e574fe58d20bcf464766b6ac0cebc1b0bb4044a6c1b"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bm_lewis",
+    "student": "bf_alice",
+    "host": "am_puck"
+  }
+}

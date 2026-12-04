@@ -1,0 +1,126 @@
+{
+  "title": "Statistics for University",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Statistics for University. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/a476add62c3798cee5a707dae3fdcd0b0a5cf17aab57302f94bf680d4372b0b1.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Teacher",
+      "duration": 3.96,
+      "sha256": "7aa8e00a6865c0395d2589ef8612472bde1dd8c27eaa8f8d8e064ac702156f46"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A sample is a subset of a population. The mean describes an arithmetic average, while the median is the middle sorted value. Outliers can affect the mean strongly.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/66eb3e9b71a0dd6ee0052d8b8a7024b835caea80f6fe957d02d96550e09b63b3.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Teacher",
+      "duration": 12.05,
+      "sha256": "8795532346e6dad7ba0ef9593ca820c98734528c34a0b93130bb5bbf9575eb92"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. For 2, 3, 4, 5, 26, the mean is 8 but the median is 4. The large outlier pulls the mean upward.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/5a61a25d7c95fbb5c9e3c1eaf040f69f4ad1c426e16b4940267aad6b14bf2eb8.mp3",
+      "voice": "af_heart",
+      "name": "Heart \u00b7 Student",
+      "duration": 9.69,
+      "sha256": "db3507a5cb538af0bd5a34320356e6d4758e9e694d7b887ea1c13f5abe9a16b0"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Find the median of 8, 2, 7, 3, 5. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/3e695027d2fd094f251cf3476fed263148a6adf095a9518defd4853d5eb05a68.mp3",
+      "voice": "am_santa",
+      "name": "Santa \u00b7 Host",
+      "duration": 5.96,
+      "sha256": "9bddf8f7c722d603fcf0e097abcb473315a98dbcab9a194a00388b2c9f0a657e"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. 5, after sorting the values as 2, 3, 5, 7, 8.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/6cb5c88158da9316d9926922120f36ca2cb1d1410061fd95084d804e6fc8e2bc.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Teacher",
+      "duration": 5.35,
+      "sha256": "11d3996f04af1f5d71d1158c261df2d60d5ea0675fee85e35743c25cfa2f7566"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/e77f884fed8fa936f979140b7dbc055fb70c9f6f989903ee8d6af0848940a89d.mp3",
+      "voice": "am_santa",
+      "name": "Santa \u00b7 Host",
+      "duration": 6.03,
+      "sha256": "ab9348e60eb760c62c18f795b85dd69e8455adfc3001b0157503dffe083ffa9e"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_sarah",
+    "student": "af_heart",
+    "host": "am_santa"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "title": "The Chemistry of Reactions",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. The Chemistry of Reactions. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/cabca4d72a187379754faff061b6cc9e17e1a33023fbd0997ca8fb30bc924383.mp3",
+      "voice": "af_heart",
+      "name": "Heart \u00b7 Teacher",
+      "duration": 3.38,
+      "sha256": "faa49918133200878d2b981665e57581d8f755b6709e80beed572534993c9480"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Chemical reactions rearrange atoms. Balanced equations show the same number of each type of atom on both sides. Matter is conserved in a closed system.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/05b9103b6c408ea8ef69ad0331ef671bd5aa8910e1e5b144058da4d3c6e19dbd.mp3",
+      "voice": "af_heart",
+      "name": "Heart \u00b7 Teacher",
+      "duration": 12.14,
+      "sha256": "082c5e37b89ece655de1a24108049bc9c1f9d92189cc5709ad507bca2b922df2"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. 2H\u2082 + O\u2082 \u2192 2H\u2082O has four hydrogen atoms and two oxygen atoms on each side.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/e8e085a42ab7414eb1e5b1ae192e4a8be2e7f908e3d31426dd3649e57385c550.mp3",
+      "voice": "am_santa",
+      "name": "Santa \u00b7 Student",
+      "duration": 9.91,
+      "sha256": "ca5a3a49aa7736ca1889a4d2c80d538ed9a8f36932d13369420f7e853b2d04ea"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Why must a chemical equation be balanced? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/ed6107b1acc9dc2ebe8410c8db4eae52fd049761379cf2c2b934b1ad7250c056.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Host",
+      "duration": 7.32,
+      "sha256": "27e59492ce7e217cf0d1545481369947972e32c4c66c6c8dc6cc8e75d5e1d11e"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Because atoms are conserved in a chemical reaction.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/e67feb5c0eb3f7f973e8113c493b132d09c2d727f09174d154470248f0f1b395.mp3",
+      "voice": "af_heart",
+      "name": "Heart \u00b7 Teacher",
+      "duration": 4.36,
+      "sha256": "4e0f426316163e476936024150c51f9a2f8fa8146a3820020cab7f5a27972301"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/ebc6cf5485728485755afba4a0fa944809e58f69c52f88b91ed8726e02e77e19.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Host",
+      "duration": 8.74,
+      "sha256": "c50cd5413487f8b499848a8b044dc94447996e220dfb86f3581ae1f4590fed13"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_heart",
+    "student": "am_santa",
+    "host": "af_nicole"
+  }
+}

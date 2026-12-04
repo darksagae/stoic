@@ -1,0 +1,126 @@
+{
+  "title": "Coordinate Geometry",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Coordinate Geometry. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/0878bebe34191524680521ce221713978532b378e7f59cfbef03d3e14dbb3389.mp3",
+      "voice": "am_fenrir",
+      "name": "Fenrir \u00b7 Teacher",
+      "duration": 3.55,
+      "sha256": "e5c5fc3c6701a67196f6f29e7574163d450888f3e2dfd311c8e3ea789129fa8f"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. The gradient of a line measures vertical change divided by horizontal change. Keep the order of the two points consistent.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/697572ba6c29fc5fbeaab4127576588397349033ad21af372268fe08ffb8c081.mp3",
+      "voice": "am_fenrir",
+      "name": "Fenrir \u00b7 Teacher",
+      "duration": 10.05,
+      "sha256": "26eb163edb7e3885a2cc6e69ef7416c5cdeb060eb6228f9a5d9cb87db295104c"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. For points (1,2) and (3,6), the gradient is (6 \u2212 2) \u00f7 (3 \u2212 1) = 2.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/e62cdd9b69a49076036d796d7d22497a682e6c82464e023b6fa93d915edbbaee.mp3",
+      "voice": "am_adam",
+      "name": "Adam \u00b7 Student",
+      "duration": 8.09,
+      "sha256": "163602a0bcb3f3298ba9b252a42c51e02151b294ac102fdc881ca43ac5ce8e55"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Find the gradient through (0,1) and (4,9). Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/6f1d5dad48395e477596b8ec87b0d999e86bbe13a3fd616723589e86e272f616.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Host",
+      "duration": 5.39,
+      "sha256": "a6a5b3d6cf04248daf51183c474dd8514ae167de175f3cee061ca942356e4d3b"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. 2, because (9 \u2212 1) \u00f7 (4 \u2212 0) = 2.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/a3943b8e1ed3c8a0e379ac26d00112426560cf665a4d70aaac63a18e1c3ee0dc.mp3",
+      "voice": "am_fenrir",
+      "name": "Fenrir \u00b7 Teacher",
+      "duration": 6.37,
+      "sha256": "a35910e99a2ca91bb79c6dde0b1e18bf0ccbcd1cfbbc6d5d2976a810b1b93d01"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/d7e66766374f4446737669a5699675aced97cb9bed917b3de177df1047bd6d28.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Host",
+      "duration": 5.68,
+      "sha256": "1a00e4ece8db972bd75c17b85b513bafe93f480549e85515a74c9ac08ada3d8f"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_fenrir",
+    "student": "am_adam",
+    "host": "af_sarah"
+  }
+}

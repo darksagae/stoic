@@ -29,16 +29,14 @@
  .shop-style-home .feed { padding-bottom: 30px; }
 }
 
-/* Illustrated, mixed-order category ribbon. Two equal groups keep the loop seamless. */
-.shop-style-home .category-marquee-viewport { --cat-w: clamp(82px, 9vw, 116px); display: block; overflow-x: auto; padding: 8px 2px 10px; mask-image: linear-gradient(to right, transparent, #000 2%, #000 98%, transparent); }
-.category-marquee-track { display: flex; width: max-content; animation: category-ribbon 85s linear infinite; will-change: transform; }
-.category-marquee-group { display: flex; gap: 22px; padding-right: 22px; flex-shrink: 0; }
+/* Student portraits, mixed-order category ribbon. Two equal groups keep the loop seamless. */
+.shop-style-home .category-marquee-viewport { --cat-w: clamp(82px, 9vw, 116px); display: block; overflow: hidden; padding: 8px 2px 10px; mask-image: linear-gradient(to right, transparent, #000 2%, #000 98%, transparent); }
+.category-marquee-track { display: flex; gap: 0; width: max-content; animation: category-ribbon 65s linear infinite; will-change: transform; }
+.category-marquee-group { display: flex; gap: 22px; padding-right: 22px; flex-shrink: 0; width: max-content; }
 .category-marquee-track.is-paused,
-.category-marquee-viewport:hover .category-marquee-track,
-.category-marquee-viewport:focus-within .category-marquee-track,
-.category-marquee-viewport:active .category-marquee-track { animation-play-state: paused; }
-.shop-style-home .cat-tile-img.category-art { padding: 0; background-image: url('/images/categories/learning-atlas.webp'); background-size: 400% 400%; background-repeat: no-repeat; box-shadow: inset 0 0 0 1px #00000005; transition: transform .2s; }
-.shop-style-home .cat-tile-img.category-art-university { background-image: url('/images/categories/university.webp'); background-size: cover; background-position: center; }
+.category-marquee-viewport:focus-within .category-marquee-track { animation-play-state: paused; }
+.shop-style-home .cat-tile-img.category-art { padding: 0; background-image: url('/images/categories/student-portraits.png'); background-size: 400% 400%; background-repeat: no-repeat; box-shadow: inset 0 0 0 1px #00000005; transition: transform .2s; }
+.shop-style-home .cat-tile-img.category-art-university { background-image: url('/images/categories/university-graduate.png'); background-size: cover; background-position: center; }
 .shop-style-home .cat-tile:hover .category-art { transform: translateY(-3px); }
 .category-marquee-controls { display: flex; justify-content: flex-end; min-height: 30px; }
 .category-motion-toggle { background: transparent; border: 1px solid #e1e5eb; border-radius: 20px; color: #637365; font: inherit; font-size: 11px; padding: 6px 12px; cursor: pointer; }

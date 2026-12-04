@@ -1,0 +1,2399 @@
+{
+  "baby-mathematics": {
+    "id": "baby-mathematics",
+    "title": "My First Numbers",
+    "classSlug": "baby",
+    "classLabel": "Baby",
+    "fileId": "baby-mathematics",
+    "sourceFileUrl": "/ebooks/guides/baby-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/baby-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "baby-english": {
+    "id": "baby-english",
+    "title": "Sounds and Stories",
+    "classSlug": "baby",
+    "classLabel": "Baby",
+    "fileId": "baby-english",
+    "sourceFileUrl": "/ebooks/guides/baby-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/baby-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "baby-science": {
+    "id": "baby-science",
+    "title": "My Five Senses",
+    "classSlug": "baby",
+    "classLabel": "Baby",
+    "fileId": "baby-science",
+    "sourceFileUrl": "/ebooks/guides/baby-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/baby-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "middle-mathematics": {
+    "id": "middle-mathematics",
+    "title": "Shapes All Around",
+    "classSlug": "middle",
+    "classLabel": "Middle",
+    "fileId": "middle-mathematics",
+    "sourceFileUrl": "/ebooks/guides/middle-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/middle-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "middle-english": {
+    "id": "middle-english",
+    "title": "Words Around Me",
+    "classSlug": "middle",
+    "classLabel": "Middle",
+    "fileId": "middle-english",
+    "sourceFileUrl": "/ebooks/guides/middle-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/middle-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "middle-science": {
+    "id": "middle-science",
+    "title": "Living Things Around Me",
+    "classSlug": "middle",
+    "classLabel": "Middle",
+    "fileId": "middle-science",
+    "sourceFileUrl": "/ebooks/guides/middle-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/middle-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "top-mathematics": {
+    "id": "top-mathematics",
+    "title": "Adding Little Numbers",
+    "classSlug": "top",
+    "classLabel": "Top",
+    "fileId": "top-mathematics",
+    "sourceFileUrl": "/ebooks/guides/top-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/top-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "top-english": {
+    "id": "top-english",
+    "title": "My First Sentences",
+    "classSlug": "top",
+    "classLabel": "Top",
+    "fileId": "top-english",
+    "sourceFileUrl": "/ebooks/guides/top-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/top-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "top-science": {
+    "id": "top-science",
+    "title": "Growing a Little Garden",
+    "classSlug": "top",
+    "classLabel": "Top",
+    "fileId": "top-science",
+    "sourceFileUrl": "/ebooks/guides/top-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/top-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-1-mathematics": {
+    "id": "primary-1-mathematics",
+    "title": "Numbers to Twenty",
+    "classSlug": "primary-1",
+    "classLabel": "Primary 1",
+    "fileId": "primary-1-mathematics",
+    "sourceFileUrl": "/ebooks/guides/primary-1-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-1-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-1-english": {
+    "id": "primary-1-english",
+    "title": "Reading for Meaning",
+    "classSlug": "primary-1",
+    "classLabel": "Primary 1",
+    "fileId": "primary-1-english",
+    "sourceFileUrl": "/ebooks/guides/primary-1-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-1-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-1-science": {
+    "id": "primary-1-science",
+    "title": "Healthy Everyday Habits",
+    "classSlug": "primary-1",
+    "classLabel": "Primary 1",
+    "fileId": "primary-1-science",
+    "sourceFileUrl": "/ebooks/guides/primary-1-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-1-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-2-mathematics": {
+    "id": "primary-2-mathematics",
+    "title": "Tens and Ones",
+    "classSlug": "primary-2",
+    "classLabel": "Primary 2",
+    "fileId": "primary-2-mathematics",
+    "sourceFileUrl": "/ebooks/guides/primary-2-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-2-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-2-english": {
+    "id": "primary-2-english",
+    "title": "Reading for Meaning",
+    "classSlug": "primary-2",
+    "classLabel": "Primary 2",
+    "fileId": "primary-2-english",
+    "sourceFileUrl": "/ebooks/guides/primary-2-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-2-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-2-science": {
+    "id": "primary-2-science",
+    "title": "Water in Our World",
+    "classSlug": "primary-2",
+    "classLabel": "Primary 2",
+    "fileId": "primary-2-science",
+    "sourceFileUrl": "/ebooks/guides/primary-2-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-2-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-3-mathematics": {
+    "id": "primary-3-mathematics",
+    "title": "Multiplication Made Clear",
+    "classSlug": "primary-3",
+    "classLabel": "Primary 3",
+    "fileId": "primary-3-mathematics",
+    "sourceFileUrl": "/ebooks/guides/primary-3-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-3-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-3-english": {
+    "id": "primary-3-english",
+    "title": "Reading for Meaning",
+    "classSlug": "primary-3",
+    "classLabel": "Primary 3",
+    "fileId": "primary-3-english",
+    "sourceFileUrl": "/ebooks/guides/primary-3-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-3-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-3-science": {
+    "id": "primary-3-science",
+    "title": "How Plants Make Food",
+    "classSlug": "primary-3",
+    "classLabel": "Primary 3",
+    "fileId": "primary-3-science",
+    "sourceFileUrl": "/ebooks/guides/primary-3-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-3-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-4-mathematics": {
+    "id": "primary-4-mathematics",
+    "title": "Fractions in Everyday Life",
+    "classSlug": "primary-4",
+    "classLabel": "Primary 4",
+    "fileId": "primary-4-mathematics",
+    "sourceFileUrl": "/ebooks/guides/primary-4-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-4-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-4-english": {
+    "id": "primary-4-english",
+    "title": "Reading for Meaning",
+    "classSlug": "primary-4",
+    "classLabel": "Primary 4",
+    "fileId": "primary-4-english",
+    "sourceFileUrl": "/ebooks/guides/primary-4-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-4-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-4-science": {
+    "id": "primary-4-science",
+    "title": "Food Chains and Habitats",
+    "classSlug": "primary-4",
+    "classLabel": "Primary 4",
+    "fileId": "primary-4-science",
+    "sourceFileUrl": "/ebooks/guides/primary-4-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-4-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-5-mathematics": {
+    "id": "primary-5-mathematics",
+    "title": "Decimals and Money",
+    "classSlug": "primary-5",
+    "classLabel": "Primary 5",
+    "fileId": "primary-5-mathematics",
+    "sourceFileUrl": "/ebooks/guides/primary-5-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-5-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-5-english": {
+    "id": "primary-5-english",
+    "title": "Writing With Confidence",
+    "classSlug": "primary-5",
+    "classLabel": "Primary 5",
+    "fileId": "primary-5-english",
+    "sourceFileUrl": "/ebooks/guides/primary-5-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-5-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-5-science": {
+    "id": "primary-5-science",
+    "title": "Matter Can Change",
+    "classSlug": "primary-5",
+    "classLabel": "Primary 5",
+    "fileId": "primary-5-science",
+    "sourceFileUrl": "/ebooks/guides/primary-5-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-5-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-6-mathematics": {
+    "id": "primary-6-mathematics",
+    "title": "Percentages Without Fear",
+    "classSlug": "primary-6",
+    "classLabel": "Primary 6",
+    "fileId": "primary-6-mathematics",
+    "sourceFileUrl": "/ebooks/guides/primary-6-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-6-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-6-english": {
+    "id": "primary-6-english",
+    "title": "Writing With Confidence",
+    "classSlug": "primary-6",
+    "classLabel": "Primary 6",
+    "fileId": "primary-6-english",
+    "sourceFileUrl": "/ebooks/guides/primary-6-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-6-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-6-science": {
+    "id": "primary-6-science",
+    "title": "Electric Circuits",
+    "classSlug": "primary-6",
+    "classLabel": "Primary 6",
+    "fileId": "primary-6-science",
+    "sourceFileUrl": "/ebooks/guides/primary-6-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-6-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-7-mathematics": {
+    "id": "primary-7-mathematics",
+    "title": "Your PLE Maths Toolkit",
+    "classSlug": "primary-7",
+    "classLabel": "Primary 7",
+    "fileId": "primary-7-mathematics",
+    "sourceFileUrl": "/ebooks/guides/primary-7-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-7-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-7-english": {
+    "id": "primary-7-english",
+    "title": "Writing With Confidence",
+    "classSlug": "primary-7",
+    "classLabel": "Primary 7",
+    "fileId": "primary-7-english",
+    "sourceFileUrl": "/ebooks/guides/primary-7-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-7-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "primary-7-science": {
+    "id": "primary-7-science",
+    "title": "Science Revision Essentials",
+    "classSlug": "primary-7",
+    "classLabel": "Primary 7",
+    "fileId": "primary-7-science",
+    "sourceFileUrl": "/ebooks/guides/primary-7-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/primary-7-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-1-mathematics": {
+    "id": "senior-1-mathematics",
+    "title": "The Language of Algebra",
+    "classSlug": "senior-1",
+    "classLabel": "Senior 1",
+    "fileId": "senior-1-mathematics",
+    "sourceFileUrl": "/ebooks/guides/senior-1-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-1-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-1-english": {
+    "id": "senior-1-english",
+    "title": "The Art of Close Reading",
+    "classSlug": "senior-1",
+    "classLabel": "Senior 1",
+    "fileId": "senior-1-english",
+    "sourceFileUrl": "/ebooks/guides/senior-1-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-1-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-1-science": {
+    "id": "senior-1-science",
+    "title": "Inside the Living Cell",
+    "classSlug": "senior-1",
+    "classLabel": "Senior 1",
+    "fileId": "senior-1-science",
+    "sourceFileUrl": "/ebooks/guides/senior-1-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-1-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-2-mathematics": {
+    "id": "senior-2-mathematics",
+    "title": "Lines, Angles and Proof",
+    "classSlug": "senior-2",
+    "classLabel": "Senior 2",
+    "fileId": "senior-2-mathematics",
+    "sourceFileUrl": "/ebooks/guides/senior-2-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-2-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-2-english": {
+    "id": "senior-2-english",
+    "title": "The Art of Close Reading",
+    "classSlug": "senior-2",
+    "classLabel": "Senior 2",
+    "fileId": "senior-2-english",
+    "sourceFileUrl": "/ebooks/guides/senior-2-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-2-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-2-science": {
+    "id": "senior-2-science",
+    "title": "Atoms, Elements and Compounds",
+    "classSlug": "senior-2",
+    "classLabel": "Senior 2",
+    "fileId": "senior-2-science",
+    "sourceFileUrl": "/ebooks/guides/senior-2-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-2-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-3-mathematics": {
+    "id": "senior-3-mathematics",
+    "title": "Quadratic Thinking",
+    "classSlug": "senior-3",
+    "classLabel": "Senior 3",
+    "fileId": "senior-3-mathematics",
+    "sourceFileUrl": "/ebooks/guides/senior-3-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-3-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-3-english": {
+    "id": "senior-3-english",
+    "title": "The Art of Close Reading",
+    "classSlug": "senior-3",
+    "classLabel": "Senior 3",
+    "fileId": "senior-3-english",
+    "sourceFileUrl": "/ebooks/guides/senior-3-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-3-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-3-science": {
+    "id": "senior-3-science",
+    "title": "Forces and Motion",
+    "classSlug": "senior-3",
+    "classLabel": "Senior 3",
+    "fileId": "senior-3-science",
+    "sourceFileUrl": "/ebooks/guides/senior-3-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-3-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-4-mathematics": {
+    "id": "senior-4-mathematics",
+    "title": "Coordinate Geometry",
+    "classSlug": "senior-4",
+    "classLabel": "Senior 4",
+    "fileId": "senior-4-mathematics",
+    "sourceFileUrl": "/ebooks/guides/senior-4-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-4-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-4-english": {
+    "id": "senior-4-english",
+    "title": "The Art of Close Reading",
+    "classSlug": "senior-4",
+    "classLabel": "Senior 4",
+    "fileId": "senior-4-english",
+    "sourceFileUrl": "/ebooks/guides/senior-4-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-4-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-4-science": {
+    "id": "senior-4-science",
+    "title": "The Chemistry of Reactions",
+    "classSlug": "senior-4",
+    "classLabel": "Senior 4",
+    "fileId": "senior-4-science",
+    "sourceFileUrl": "/ebooks/guides/senior-4-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-4-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-5-mathematics": {
+    "id": "senior-5-mathematics",
+    "title": "The First Steps of Calculus",
+    "classSlug": "senior-5",
+    "classLabel": "Senior 5",
+    "fileId": "senior-5-mathematics",
+    "sourceFileUrl": "/ebooks/guides/senior-5-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-5-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-5-english": {
+    "id": "senior-5-english",
+    "title": "Arguments That Make Sense",
+    "classSlug": "senior-5",
+    "classLabel": "Senior 5",
+    "fileId": "senior-5-english",
+    "sourceFileUrl": "/ebooks/guides/senior-5-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-5-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-5-science": {
+    "id": "senior-5-science",
+    "title": "DNA and Inheritance",
+    "classSlug": "senior-5",
+    "classLabel": "Senior 5",
+    "fileId": "senior-5-science",
+    "sourceFileUrl": "/ebooks/guides/senior-5-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-5-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-6-mathematics": {
+    "id": "senior-6-mathematics",
+    "title": "Integration and Change",
+    "classSlug": "senior-6",
+    "classLabel": "Senior 6",
+    "fileId": "senior-6-mathematics",
+    "sourceFileUrl": "/ebooks/guides/senior-6-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-6-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-6-english": {
+    "id": "senior-6-english",
+    "title": "Arguments That Make Sense",
+    "classSlug": "senior-6",
+    "classLabel": "Senior 6",
+    "fileId": "senior-6-english",
+    "sourceFileUrl": "/ebooks/guides/senior-6-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-6-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "senior-6-science": {
+    "id": "senior-6-science",
+    "title": "Energy in Living Systems",
+    "classSlug": "senior-6",
+    "classLabel": "Senior 6",
+    "fileId": "senior-6-science",
+    "sourceFileUrl": "/ebooks/guides/senior-6-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/senior-6-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "university-mathematics": {
+    "id": "university-mathematics",
+    "title": "Statistics for University",
+    "classSlug": "university",
+    "classLabel": "University",
+    "fileId": "university-mathematics",
+    "sourceFileUrl": "/ebooks/guides/university-mathematics.pdf",
+    "readAlongBase": "/ebooks/guide-audio/university-mathematics/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "university-english": {
+    "id": "university-english",
+    "title": "Arguments That Make Sense",
+    "classSlug": "university",
+    "classLabel": "University",
+    "fileId": "university-english",
+    "sourceFileUrl": "/ebooks/guides/university-english.pdf",
+    "readAlongBase": "/ebooks/guide-audio/university-english/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  },
+  "university-science": {
+    "id": "university-science",
+    "title": "Research and Evidence",
+    "classSlug": "university",
+    "classLabel": "University",
+    "fileId": "university-science",
+    "sourceFileUrl": "/ebooks/guides/university-science.pdf",
+    "readAlongBase": "/ebooks/guide-audio/university-science/",
+    "pageCount": 6,
+    "settings": {
+      "background": "#111316",
+      "pageTurnMs": 750,
+      "hardCover": true,
+      "showDownload": true,
+      "showThumbnails": true,
+      "direction": "ltr",
+      "fitToScreen": true,
+      "trackViews": false
+    },
+    "overlays": [],
+    "contents": [
+      {
+        "title": "Your next discovery",
+        "page": 1
+      },
+      {
+        "title": "Understand the idea",
+        "page": 2
+      },
+      {
+        "title": "Let\u2019s work it out",
+        "page": 3
+      },
+      {
+        "title": "Your turn",
+        "page": 4
+      },
+      {
+        "title": "Check your thinking",
+        "page": 5
+      },
+      {
+        "title": "Make it stick",
+        "page": 6
+      }
+    ]
+  }
+}

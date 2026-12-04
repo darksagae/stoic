@@ -1,0 +1,126 @@
+{
+  "title": "Healthy Everyday Habits",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Healthy Everyday Habits. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/4f1f24f1a345aa27439698a42e9de661cb38f470c018c3f2e32e1d80dbcc879b.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 3.34,
+      "sha256": "853ddfde0bbee9f3383470b87849088f626b3c7467fdf8e6b671bc98d5a85624"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Simple habits help protect health. Wash your hands with soap and clean water, especially before eating and after using the toilet.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/1b76a6f12926c8aba116872b3e43f140a2f3d6f0fc2aa995db0f4ac4a0db2d7b.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 9.13,
+      "sha256": "7aec9da8f7a671d540e806b59d033a640798e9e5f2619d3f3593865916b677e7"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Rub all surfaces of your hands, including between fingers, then rinse and dry them.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/92812d92c3d5e7c27fb85c1355978bc1a0d0265d11acff7ce2aaaa980abd3802.mp3",
+      "voice": "af_river",
+      "name": "River \u00b7 Student",
+      "duration": 6.2,
+      "sha256": "121d7a6f8e7a60dff68d45a2913353c1e298ead45dded920228b341316091fcb"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Name two times when handwashing is important. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/3a004fe762fd9bb7ec75bae88d952c083707e048cb01b3997ae04ee3acefe2dd.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Host",
+      "duration": 5.68,
+      "sha256": "76c3e3d787c303b0e18f367f3371df09623f7b8075a74f64e874a21c7ffaf15c"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Before eating and after using the toilet.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/c87a26fefe3a1a23b090f1ac8cf6626c3188ab1185515de2f3d209928e859815.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Teacher",
+      "duration": 3.75,
+      "sha256": "cb2bdcdbe26c00e6bd81dbfa4bfd63610f097fabaf85ab959ddf5cf3185a3bd6"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/602bf18e013b4086484abf2f641f1f53472792e7541a9f70562aff53f7f19083.mp3",
+      "voice": "am_michael",
+      "name": "Michael \u00b7 Host",
+      "duration": 6.21,
+      "sha256": "11f9b330b595d8d4e327f5a617068a9a8b176a8663c53cdc0c9b4c65cfb5b744"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bf_emma",
+    "student": "af_river",
+    "host": "am_michael"
+  }
+}

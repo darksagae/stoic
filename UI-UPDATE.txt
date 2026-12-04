@@ -1,0 +1,47 @@
+STOIC LABS — READING LIBRARY UPDATE
+
+Run with Node.js 24:
+  npm ci
+  npm run dev
+Open http://localhost:3000
+
+The home screen follows the Pocket FM reference: black background, pink branding,
+orange-red highlights, cover grids, ranked shelves and discovery sections.
+The student portrait marquee is randomized on page load, repeats seamlessly,
+and links to the relevant class library. Reduced-motion preferences are respected.
+
+CONTENT
+51 original six-page supplementary study guides cover 17 classes (three per class),
+plus the existing 26-page Senior One Biology handout. These are short learning guides,
+not full textbooks or official curriculum endorsements. The guides have explanations,
+worked examples, questions and answers. External classic-book downloads were attempted
+but failed with network errors; no downloaded classics are claimed or listed.
+
+READING
+Every home/class book cover opens /read/<book-id> in the existing PDF page-flip reader.
+Listen & follow plays real prerecorded Kokoro MP3 audio with captions, passage highlights,
+voice changes, speed controls and automatic page turns. No browser speech synthesis or
+unrelated voice samples are substituted. Audio starts only after the reader presses Play.
+
+PRODUCTION
+Recordings and PDFs ship as static assets. Student playback needs no speech API key or
+inference server. Models, Python environments, databases and node_modules are not included.
+The source includes scripts/build-study-guide-pdfs.py and scripts/render-study-guide-audio.py.
+The audio renderer expects Kokoro weights and voices in .local/voice-models/kokoro or the
+STOIC_KOKORO_MODEL_DIR directory. It resumes ready manifests and caches repeated passages.
+Install voice/requirements/kokoro.txt for optional regeneration. PDF generation uses
+DejaVu fonts from the standard Linux font directory.
+
+ARTWORK
+Generated with the built-in image_gen tool. Assets are in public/images/categories/
+and public/images/books/learning-cover-atlas.png. The book artwork prompt requested a
+4x4 atlas of cinematic educational cover paintings: nursery learner, counting/planets,
+animals, storybook, cell biology, geometry, chemistry, astronaut, East African landscape,
+books/quill, computing, botany, fable, fantasy rabbit, sailing adventure and university
+learner. No text was generated in the artwork; titles are rendered by the UI.
+
+FINAL ASSET CHECK
+VALIDATED: 51 six-page books, 306 narration passages, 28 distinct English Kokoro voices. All audio files exist, match their SHA256 hashes and point to the correct PDF page.
+
+BOOK OVERVIEW AND LISTENING PROGRESS
+Book covers now open /book/<id>: cover, summary, narrated chapters, actual chapter durations, Add to library, and Continue listening. Choosing a chapter opens its corresponding flipping page and Kokoro passage. Partial playback time and finished passage IDs persist per book in this browser using localStorage; no account or cross-device sync is claimed. Audio-end events mark completion; merely opening a chapter does not. A Chapters link returns from the reader. Five progress tests cover resume time, chapter completion, separate books, corrupt/blocked storage and replay.

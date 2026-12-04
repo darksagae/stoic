@@ -9,25 +9,27 @@ import LessonPlayer from "./LessonPlayer";
 import PdfPage from "./PdfPage";
 import MediaElement from "./MediaElement";
 import "./ebooks.css";
-export default function EbookReader({ book, draft = false, embedded = false }) {
+import { readProgress, writeProgress } from "@/lib/reading-progress";
+export default function EbookReader({ book, draft = false, embedded = false, initialPage = 1, initialNarration = null }) {
   const { doc, error: pdfError } = usePdf(
-    `/api/library/ebooks/${book.id}/file?file=${encodeURIComponent(book.fileId)}${draft ? "&draft=1" : ""}`,
+    book.sourceFileUrl || `/api/library/ebooks/${book.id}/file?file=${encodeURIComponent(book.fileId)}${draft ? "&draft=1" : ""}`,
   );
   const host = useRef(null),
     flip = useRef(null),
     shell = useRef(null),
     stage = useRef(null),
     session = useRef(null);
-  const [readAlong, setReadAlong] = useState(false),
+  const [readAlong, setReadAlong] = useState(Boolean(initialNarration)),
     [guideCue, setGuideCue] = useState(null),
+    [narrationStart, setNarrationStart] = useState(initialNarration),
     [narrationPause, setNarrationPause] = useState(0),
     [nodes, setNodes] = useState([]),
-    [page, setPage] = useState(0),
+    [page, setPage] = useState(initialPage - 1),
     [portrait, setPortrait] = useState(false),
     [error, setError] = useState(""),
     [plain, setPlain] = useState(false),
     [thumbs, setThumbs] = useState(false),
-    [jump, setJump] = useState("1"),
+    [jump, setJump] = useState(String(initialPage)),
     [teachingOpen, setTeachingOpen] = useState(null),
     [activeLessonId, setActiveLessonId] = useState("inside-a-cell"),
     [lessonOpen, setLessonOpen] = useState(false),
@@ -55,6 +57,11 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
       setJump(String(n + 1));
     }
   }, [guideCue, doc, nodes]);
+  const lastStoredPage = useRef(initialPage - 1);
+  useEffect(() => {
+    if (doc && !readAlong && book.progressId && page !== lastStoredPage.current) writeProgress(book.progressId, { page: page + 1, cueId: null, seconds: 0 });
+    lastStoredPage.current = page;
+  }, [doc, page, readAlong, book.progressId]);
   const closeLesson = useCallback(() => setLessonOpen(false), []);
   const count = doc?.numPages || 0;
   const lesson = book.overlays.find(
@@ -364,6 +371,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
     >
       <div className="ebook-reader-bar">
         <strong>
+          {book.progressId && <a href={`/book/${book.progressId}`} style={{marginRight:12}}>Chapters</a>}
           {book.title}
           {draft ? " · Draft preview" : ""}
         </strong>
@@ -413,11 +421,15 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
               ▶ Play cell lesson
             </button>
           )}
-          {book.id === "55bb2e41-374b-45e5-8e1f-25bb768a522d" &&
-            book.fileId === "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4" && (
+          {(book.readAlongBase || (book.id === "55bb2e41-374b-45e5-8e1f-25bb768a522d" &&
+            book.fileId === "530a0da5-f5e8-4d7f-b6b9-50353ebbd9e4")) && (
               <button
                 aria-pressed={readAlong}
                 onClick={() => {
+                  if (!readAlong) {
+                    const saved = book.progressId ? readProgress(book.progressId) : null;
+                    setNarrationStart({ cueId: saved?.cueId, page: saved?.page || page + 1, seconds: saved?.seconds || 0 });
+                  }
                   setReadAlong((v) => !v);
                   setGuideCue(null);
                 }}
@@ -444,7 +456,7 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
           </button>
           {settings.showDownload && (
             <a
-              href={`/api/library/ebooks/${book.id}/file?file=${encodeURIComponent(book.fileId)}${draft ? "&draft=1" : ""}`}
+              href={book.sourceFileUrl || `/api/library/ebooks/${book.id}/file?file=${encodeURIComponent(book.fileId)}${draft ? "&draft=1" : ""}`}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -455,6 +467,13 @@ export default function EbookReader({ book, draft = false, embedded = false }) {
       </div>
       {readAlong && (
         <ReadAlong
+          progressId={book.progressId}
+          startCueId={narrationStart?.cueId}
+          startPage={narrationStart?.page || initialPage}
+          startSeconds={narrationStart?.seconds || 0}
+          autoPlay={Boolean(initialNarration)}
+          ready={Boolean(doc && nodes.length)}
+          base={book.readAlongBase}
           onCue={followCue}
           pauseSignal={narrationPause}
           onClose={() => {

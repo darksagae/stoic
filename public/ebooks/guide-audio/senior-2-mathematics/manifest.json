@@ -1,0 +1,126 @@
+{
+  "title": "Lines, Angles and Proof",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Lines, Angles and Proof. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/4e3ee753091d286e9d669ce72ce1b3014a2efd82bfec12a0b8095744c092192b.mp3",
+      "voice": "am_onyx",
+      "name": "Onyx \u00b7 Teacher",
+      "duration": 4.08,
+      "sha256": "8e099d979652e48a95918ade2385f2fee975f93bcca8aba73ebfece1e9e53ae8"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Angles on a straight line add to 180 degrees. Angles around a point add to 360 degrees. State the reason for every calculation.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/bd553f81c706d0c260def9aebd9080bd3873d7745f320f25c218779d23c777d3.mp3",
+      "voice": "am_onyx",
+      "name": "Onyx \u00b7 Teacher",
+      "duration": 11.3,
+      "sha256": "673b5ce7fa40e2f45f865ed098091797fbc6e267e0df47a4fd118c4a617d0774"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. If two angles on a straight line are 65 degrees and x, then x = 180 \u2212 65 = 115 degrees.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/7c9eaa5b9614e834235a4387e4c66988d963e9b3b662a83e659efe98a9bc847f.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Student",
+      "duration": 9.62,
+      "sha256": "33f480fa37d06f9d366512da77d087dabbe1889d229d3690d0c0c60165fabb04"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Two angles in a triangle are 50 and 60 degrees. Find the third. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/f26bf0b66cb9f292a6990d7d39edbdd1b607768fa92ded9c76263e8aec10571a.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Host",
+      "duration": 6.41,
+      "sha256": "e8db7afda4d74784553c919073cbdd375c87cb5d1cea9932ceb94136ca8fe645"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. 70 degrees, because triangle angles add to 180 degrees.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/615a88aad52fd0edb55b93fe908b935655456cd826f41a51d7fff705f8d3ec89.mp3",
+      "voice": "am_onyx",
+      "name": "Onyx \u00b7 Teacher",
+      "duration": 6.3,
+      "sha256": "cb0176de2215af3a2341d92f1d17c4d0c28878aa00ac2b5462b1f2ae5eb336f1"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/2b77946eb6774338f0b1d41430b79fc23f8e1f959c86484fb8e9b693a30492d9.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Host",
+      "duration": 5.25,
+      "sha256": "87026a91930e405f7e7e719ea9658ce28e97d8368b3c32c6e0e6fd594feb167b"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_onyx",
+    "student": "af_jessica",
+    "host": "bf_isabella"
+  }
+}

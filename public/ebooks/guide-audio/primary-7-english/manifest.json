@@ -1,0 +1,126 @@
+{
+  "title": "Writing With Confidence",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Writing With Confidence. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/30f7db5e32da42ddde1564ac931aa846e5212aeb5f0fbaf81edd67e51d31d63b.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Teacher",
+      "duration": 2.94,
+      "sha256": "107ba3fccb14b88525cd0bde15f79544b2248b61da73c9247acc319a0682210e"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A clear paragraph develops one main idea. Start with a topic sentence, add relevant details and finish with a sentence that completes the thought.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/6745981f6144fce84a660822cea2f5237a76ce907207fbf13509e1928c1d4999.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Teacher",
+      "duration": 9.56,
+      "sha256": "b291c1cf722c91fb2ad6c533f98a9563927dd3b52c653aeb489d66adfde077f9"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. A paragraph about a school garden can explain what grows there, who cares for it and why it is useful.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/82bf2451b20dedc26018c37d73cd8ec27650fd7ee0c5ebf6de285129faccd35b.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Student",
+      "duration": 7.35,
+      "sha256": "3e5630a8d2de2e3a62cce6d8e62b38e5d071a32bc8f07abd374460f755bd6a30"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Write a topic sentence for a paragraph about keeping your school clean. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/a1b7181937e208fda22a9f9df9b06ee5eb026f324f583674be4460ef5964ec58.mp3",
+      "voice": "bf_lily",
+      "name": "Lily \u00b7 Host",
+      "duration": 6.23,
+      "sha256": "18608a1e32847704bb2c5508d868fa9d068b91a9288a282fa019560a4c019b94"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. For example: Keeping our school clean makes it a healthier place to learn.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/966f7a515ed9392145f22e87ba08862281cf9cc790c254f2c7ba7a63e5cdaa1a.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Teacher",
+      "duration": 5.14,
+      "sha256": "3275149e331315f613f1580cb52e079a9266786715036d3d05ed9744f5f01959"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/b4f862081058ae8d0911755293dce4edd9a85b7603780c2c8495a389bedd9578.mp3",
+      "voice": "bf_lily",
+      "name": "Lily \u00b7 Host",
+      "duration": 5.57,
+      "sha256": "964a63b19804c85bc4b86da92feed700f9e239c14ca03240371f01c40f572771"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_jessica",
+    "student": "bf_isabella",
+    "host": "bf_lily"
+  }
+}

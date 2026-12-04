@@ -1,0 +1,126 @@
+{
+  "title": "Reading for Meaning",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Reading for Meaning. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/1f84151beb5979927b81d5d3d051dbf9ccc348d4356d8dcbe40e0adea27bf7fa.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 3.15,
+      "sha256": "2e6e1b8325fe92eaeb370a69f4844a0a198d19c146c325524afb88056a9b1612"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Read a short passage once for the main idea, then again for details. Use words from the passage to support an answer.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/a6d020852f4c6e055afe8e6a9f048ca3b15228605facf70fc030104b1f254808.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 8.31,
+      "sha256": "4145257f7ef21484c53b849d8fc1c2fd28927fa9230c1f5c51ab55de344c9957"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. In \u201cAmina packed her books because school began early\u201d, Amina packed books to prepare for school.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/1a687be1382bc801cb9abfeef2f5ab460f9a0c11bbd889ae26a8b90729bf2107.mp3",
+      "voice": "bf_lily",
+      "name": "Lily \u00b7 Student",
+      "duration": 7.07,
+      "sha256": "49ef3dfec27c7f5d28bac1ab944074e36293d3b6ce20bf7589bbcac72c7cdf49"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Why did Amina pack her books? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/f97fb38dda63bd57e589137b1a8f20bdd7cc2dfed8d812dab67f413b50851a8c.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Host",
+      "duration": 4.29,
+      "sha256": "20b0fd90a81645a75d4e947b214cc51db6c9bcc727f0d39b9773cd78398c02f2"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Because school began early and she needed to prepare.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/a7ad110298d4d59068463878e7d0cb28fe27d4aa3a277f2c86d108fe388e396c.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 4.23,
+      "sha256": "abfe98b560c00d273109454a69dea10dd78917a9fbfa210fcf78d8aa8f0395bd"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/6fad4fa2a169ade03fe0e52b454029aaadff3df18d6c832f6615ba336c63bcb7.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Host",
+      "duration": 5.72,
+      "sha256": "778a743a945856eda79b04073242874428b5999c7035abb2fd1c67a0af7b43db"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bf_isabella",
+    "student": "bf_lily",
+    "host": "af_alloy"
+  }
+}

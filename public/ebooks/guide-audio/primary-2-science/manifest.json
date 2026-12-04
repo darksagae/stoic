@@ -1,0 +1,126 @@
+{
+  "title": "Water in Our World",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Water in Our World. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/29f1154e7c008d7488c2e674f4d129724a9186ee7b0e1ae6b8473bb008e56517.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Teacher",
+      "duration": 3.19,
+      "sha256": "63125dfa5259c7811b87357448bc0913f636d00440d08f78ec262da287e21e55"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Water is used for drinking, washing, growing crops and many other activities. Water that looks clear is not always safe to drink.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/814bc4a74bff49e14662e2d1f7281ec2e12e83b1e103a8fdd46a73a6c6bfbb07.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Teacher",
+      "duration": 9.73,
+      "sha256": "48a920f68d5ea6aedaf966553ad91fc474341124c6cb6bd243b92170613e5b8c"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Use a safe, locally approved water-treatment method with adult help. Store treated water in a clean covered container.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/0ae495c392594203473a6ca7b0fdb14d52381180aa478e13f8d745333e355d73.mp3",
+      "voice": "af_heart",
+      "name": "Heart \u00b7 Student",
+      "duration": 8.94,
+      "sha256": "4a787802ef51dc3f72d1b7e262616377e0c95518b6e85682a709da8c7ecbf9f0"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Why cover stored drinking water? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/cd02b97118c26471b126c49645e1ba826df8a9c7cb4bcce40c158ad79a5a55c6.mp3",
+      "voice": "am_santa",
+      "name": "Santa \u00b7 Host",
+      "duration": 4.59,
+      "sha256": "99e05ce4246fdf2838d500fe5b02c8ff3e9c2f4f3a98f6f8ab0fcb951fc9bedd"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. To reduce contamination from dirt, insects and handling.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/44a545a938186281c0b2089fa46cf34593e3e5260689248bb601d583ec6ff146.mp3",
+      "voice": "af_sarah",
+      "name": "Sarah \u00b7 Teacher",
+      "duration": 5.14,
+      "sha256": "5badcf447d92311dabf96f9024ea2d6fb92070c2e33f66e3636245a0df32ae73"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/e77f884fed8fa936f979140b7dbc055fb70c9f6f989903ee8d6af0848940a89d.mp3",
+      "voice": "am_santa",
+      "name": "Santa \u00b7 Host",
+      "duration": 6.03,
+      "sha256": "ab9348e60eb760c62c18f795b85dd69e8455adfc3001b0157503dffe083ffa9e"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_sarah",
+    "student": "af_heart",
+    "host": "am_santa"
+  }
+}

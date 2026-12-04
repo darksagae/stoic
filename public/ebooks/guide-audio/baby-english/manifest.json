@@ -1,0 +1,126 @@
+{
+  "title": "Sounds and Stories",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Sounds and Stories. An original Baby english study guide. Explore the idea, follow a worked example, then try a challenge. Select Listen and follow to hear your learning companions explain each page.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p1.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 11.88,
+      "sha256": "502a859338c18b4b321db5a37ed76183467de6f3ff1e390631c5c068ac1361eb"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let\u2019s understand this together. Listen carefully to the first sound in familiar words. Spoken sounds and written letters are connected, but they are not the same thing. Think about what this means in your own words.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p2.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 11.7,
+      "sha256": "05d1823a3145ab5ce4308de962d041388b934abc20c0e1e760abbf5314241875"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is an example. The words ball and bag start with the /b/ sound. Notice how the example connects to the idea we just explored.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "p3.mp3",
+      "voice": "am_onyx",
+      "name": "Onyx \u00b7 Student",
+      "duration": 9.53,
+      "sha256": "6fd2e03300be345f0ff6cd226106c935804e29fe95c4a2aeb1763f27c5087d88"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Now it is your turn. Say two words that start with the same sound. Pause the narration if you would like more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "p4.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Host",
+      "duration": 7.11,
+      "sha256": "d98a489a4082872ff775a9094190e00f8862ac712fdd7767c1b00e32737aee3d"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let\u2019s check the answer together. For example, sun and sock start with /s/. If your answer was different, return to the explanation and try another example.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "p5.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 9.42,
+      "sha256": "ee7fecee01407a1dddeb1ab53c7d2d88db4fa0629e3f3300fb13ba38095ccaf5"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the main idea in your own words. Make a second example and share it with a teacher or study partner. Tomorrow, try the question again without looking at the answer. Learning grows with small steps and regular practice.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "p6.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Host",
+      "duration": 12.83,
+      "sha256": "edb112d7f3600367ddba2f76c6acae9f543810f9c5b39b4c9d460b4c41b57770"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bm_daniel",
+    "student": "am_onyx",
+    "host": "af_jessica"
+  }
+}

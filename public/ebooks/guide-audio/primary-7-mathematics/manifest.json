@@ -1,0 +1,126 @@
+{
+  "title": "Your PLE Maths Toolkit",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Your PLE Maths Toolkit. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/b64b8ac0f6873ce61abdc279e99743fb6a31da4d9a4c87c9d7b0b6410d8b7b77.mp3",
+      "voice": "am_santa",
+      "name": "Santa \u00b7 Teacher",
+      "duration": 4.1,
+      "sha256": "09a606a908a06a0d3588d874099fc1c920f2fd3417cd970861c05de6f1bc1daf"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Word problems become clearer when you identify the information, choose the operation and include the unit in your answer. Estimate before calculating.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/f8d94b470dcdd3c5c3f200bdf25052ee9d435f12c511953865a41665534cdc7d.mp3",
+      "voice": "am_santa",
+      "name": "Santa \u00b7 Teacher",
+      "duration": 11.73,
+      "sha256": "c89b7065cc5ad369a9157f611d16edda79150a73f7f148f630a95d5ef88a0771"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. A 12-metre rope is cut into 3 equal pieces. Each piece measures 12 \u00f7 3 = 4 metres.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/a4ad767fda84cfe786a79b9e5f8af9e37b3ce1daf54598e033abcb8c606f8a60.mp3",
+      "voice": "af_nicole",
+      "name": "Nicole \u00b7 Student",
+      "duration": 14.27,
+      "sha256": "d9dbd6c5ab7e35983c9865fda3d44ff116d2863e4668bfc2090f58f34092f659"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "A farmer packs 84 eggs equally into 7 trays. How many eggs are in each tray? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/685f34aa093d38e1ef126fc32642ed3dfaa2dfc12f3ecfed69e978d0fc00fa88.mp3",
+      "voice": "bm_lewis",
+      "name": "Lewis \u00b7 Host",
+      "duration": 8.22,
+      "sha256": "7fd5c8c46ff32f01cd3f8cc812b353dcb45f95d3d2cf247ffb0092c14092cc89"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. 12 eggs per tray.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/3ecd6dc2b8f92cd33da3c5301c6ccf909c61953343a80724504898fb205c835e.mp3",
+      "voice": "am_santa",
+      "name": "Santa \u00b7 Teacher",
+      "duration": 3.23,
+      "sha256": "2fd6afe8190c60a21cfc38692421034f5d3ae5ba9cbf5c1125f9db4e5259d31e"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/327cafdf2d1fb9cc8c7b905441689878225158fd52e3adde59f2e07b49625190.mp3",
+      "voice": "bm_lewis",
+      "name": "Lewis \u00b7 Host",
+      "duration": 6.01,
+      "sha256": "371da46c61fcaa00fdf4857cb48bc7d390e8385dc06da4baca6fdbfa224b5660"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_santa",
+    "student": "af_nicole",
+    "host": "bm_lewis"
+  }
+}

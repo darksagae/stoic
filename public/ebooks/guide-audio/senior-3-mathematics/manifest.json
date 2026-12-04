@@ -1,0 +1,126 @@
+{
+  "title": "Quadratic Thinking",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Quadratic Thinking. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/1e9a819b56325ee9f34acea0428f48b1790c5ca712c31b6bb042aa391e5f5a88.mp3",
+      "voice": "bm_george",
+      "name": "George \u00b7 Teacher",
+      "duration": 3.37,
+      "sha256": "0a88ddb18917bdc513553066c1ffad88aa4ddd7faa7e6cf1ab245539457c3eae"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A quadratic expression contains a squared variable. Factoring rewrites it as a product. A product equals zero when at least one factor equals zero.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/c6137f87984c801955d58dba600e3a862ffb2a2e8617ef306507b5a22b2d05c1.mp3",
+      "voice": "bm_george",
+      "name": "George \u00b7 Teacher",
+      "duration": 12.3,
+      "sha256": "184ed56ee4bae963875fbc00269c1095b45d3db63dfa830ace2bf9d665c5a771"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. x\u00b2 + 5x + 6 = (x + 2)(x + 3). The solutions of x\u00b2 + 5x + 6 = 0 are \u22122 and \u22123.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/91376041c5a4f9308502c6c12437661bd09de94b0419a0722d7d45fcbfc2ce6b.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Student",
+      "duration": 11.67,
+      "sha256": "47a9803d37237accec8ea7b1c4c5dd438e5c8b3e14f7e4f978c6194340504ad4"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Factor x\u00b2 + 7x + 12. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/2b01a50981c5cba446b6e5a9753fa673a20976e728bd2f12779dd7acff443686.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Host",
+      "duration": 5.07,
+      "sha256": "8d02c3c90abc3d6c4f11c1b0f86ac0fc805e284ecccc71e7dbf17490d76c4966"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. (x + 3)(x + 4).",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/3beb2f9727ead47a8c7dc9f8ce3519bf40939678a55bff9d5e6fc3aa6c3f1530.mp3",
+      "voice": "bm_george",
+      "name": "George \u00b7 Teacher",
+      "duration": 4.06,
+      "sha256": "3ef2b5712be45653c6e3b4ab5060330cfa7e5e9859a08c4f77cf142de171a421"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/6e9691f65956dedea59dfd0b3af474e8517337c3d6636a5476d1239dc65ec974.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Host",
+      "duration": 5.3,
+      "sha256": "e55085167cc08f678180093f3d4e90e0fc651421b81c414c3abf269a53156746"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bm_george",
+    "student": "am_echo",
+    "host": "bf_emma"
+  }
+}

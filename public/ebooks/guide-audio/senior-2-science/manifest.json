@@ -1,0 +1,126 @@
+{
+  "title": "Atoms, Elements and Compounds",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Atoms, Elements and Compounds. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/6d4e8ac9129b41d620f3e2fb1351e6e54fd6e4e3f7674997f17cfe80496ce7a5.mp3",
+      "voice": "bf_lily",
+      "name": "Lily \u00b7 Teacher",
+      "duration": 4.08,
+      "sha256": "8a1057374347fc81833946b36ce89438c7b9cc8e5083a9bff688b11b600e2b48"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. An element contains atoms with the same proton number. A compound contains atoms of different elements chemically joined in fixed proportions.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/15eb2de5447a79005858f52744e4708bbbd5895f02f3b40315c3fe8d91c7cade.mp3",
+      "voice": "bf_lily",
+      "name": "Lily \u00b7 Teacher",
+      "duration": 10.55,
+      "sha256": "245f6f8b4ff780ec12bccaef92cbb18c637b73e5916e08bb0f4b946c5738b36b"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Water, H\u2082O, is a compound. Each water molecule contains two hydrogen atoms and one oxygen atom.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/a5c4921c3e270d827712aaa820ef3e9a00dbb7975291552ac6d3d20e84b1343a.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Student",
+      "duration": 8.8,
+      "sha256": "8c01f1ef7e23887c1c9d8d16f15c83fa550f59673a2cbdf3aca30a75f6ac0f23"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Is oxygen gas an element or a compound? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/4c67ad8e5fefca6ce56ed926fc2e7646c1109b6a6f8d85e22a1674a97d93a05b.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Host",
+      "duration": 5.51,
+      "sha256": "e724224f9f28badcbca45ef0c1850ac26d41fd8f00fa08f05c92dfc436675f8d"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. An element: its molecules contain only oxygen atoms.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/ab7a6b8acb78677847f8722d39ac3ec32deccc3229c9b1596a99255c3a12ac98.mp3",
+      "voice": "bf_lily",
+      "name": "Lily \u00b7 Teacher",
+      "duration": 5.37,
+      "sha256": "07e234c0f132e6ff6435f7e6425c64a2c9af9f51ed087632cbdeff8d5bb9372c"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/d54999fc6b6ec2b7e72657a7ecc7ea9d04eda97db810312648faefe16a681b7b.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Host",
+      "duration": 6.05,
+      "sha256": "b5d83a027773c8478c4794db6c80775391cc8fa2431a0673cce39739d736b253"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bf_lily",
+    "student": "af_alloy",
+    "host": "bm_fable"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "title": "Numbers to Twenty",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Numbers to Twenty. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/c4641c5e75dcf069155cc93c39008fca3ebd13d2d99d6c7baec9fd8308497a49.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 3.98,
+      "sha256": "6eeafcbb765639dd3cf849f92749a1957ef1e63c30323a1b64e1adb357f9975f"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Teen numbers contain one group of ten and some extra ones. Grouping objects helps you count accurately.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/e1189dcbfe8a3f1c84c9876c757f896ea2a4e6362b9cf0c4675efafcd9da6f4d.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 8.37,
+      "sha256": "178c277488e870cbac39e84c661bf31de2fe8f960bb456b4a4ba2f7a001d5e08"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Fourteen is one ten and four ones. Write it as 14.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/92101284ff3e61362a7584dae42605e147f8a25fdfbc6208b0472c80a137326b.mp3",
+      "voice": "bm_george",
+      "name": "George \u00b7 Student",
+      "duration": 5.87,
+      "sha256": "67f82ded4f8c4b940ce42472b1c21278859b56166e434f68f2b960b64bd3a08f"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "How many tens and ones are in 17? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/48ab1cf2a839a528296931386bb541b9c0cf4a69044bcb682cccd02bd74501ba.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Host",
+      "duration": 4.74,
+      "sha256": "053edda56b17d336b18582f7c14472d06f9922c1df1a4ece04c5c8dc5baa756f"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. One ten and seven ones.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/7b10520641977c5655d725490a87c348e748a90e4a98580c29bf0f49cb0f53ac.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Teacher",
+      "duration": 3.65,
+      "sha256": "c167fed88bb6bf6625faf4ff3d249061fe4eae84967ddd84fc5b54d3ca9bcf9a"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/ade382eb09b54c8d53b35d80ce9075aa1dd28b674aca97a8ea0726e56b3535f8.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Host",
+      "duration": 5.55,
+      "sha256": "937ff9e12a3942afcffff0eb415c0d7c2669b164d70bc1e2dbac21df750315e6"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bm_fable",
+    "student": "bm_george",
+    "host": "am_echo"
+  }
+}

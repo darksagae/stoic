@@ -1,0 +1,126 @@
+{
+  "title": "Matter Can Change",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Matter Can Change. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/afb1bfbd138f1078c71cf475deb2e7635f63f68c74c65ecc20ed18ea18b1e672.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Teacher",
+      "duration": 3.37,
+      "sha256": "b684362de6a6784b20dd11bd2084e16ebc0929473a53f9f698c0d00f8f67b330"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Solids keep their own shape. Liquids flow and take the shape of their container. Gases spread out to fill available space. Heating and cooling can change state.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/0172b50ba6f221b4674e4840475b070b57095ca4e3d6c2e792534edc14516c20.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Teacher",
+      "duration": 10.77,
+      "sha256": "f2bdce9346c486447bcd1e3eb60c99acae6aef74f01828cf1c300681adf7ab17"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Ice melts into liquid water when it gains enough heat. Water freezes when it loses enough heat.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/e7d4fbea420d17c6e85b56c6959bd213f4b14748a8eb86d45ef085a17cb8a9cc.mp3",
+      "voice": "bf_emma",
+      "name": "Emma \u00b7 Student",
+      "duration": 7.12,
+      "sha256": "225f2ac716cfde30c64617ac3e39ac555a19f33b20256aece0f5f52f90f96daf"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "What is the change from liquid to gas called? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/31a12f904e16097e3c6e8922f97025442202cb7baa8de2daee31b532e2c3f6e9.mp3",
+      "voice": "af_river",
+      "name": "River \u00b7 Host",
+      "duration": 4.33,
+      "sha256": "9f223884f79a12ea8dfb9477e4e56334c4be11b0f7ce22ff2ccea7c01d8b705a"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Evaporation, or boiling when it happens throughout a liquid at its boiling point.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/fcd87ea853537320ea96dd0481664450a1ad93b21f4da4b2ac895ed7e836db2e.mp3",
+      "voice": "am_echo",
+      "name": "Echo \u00b7 Teacher",
+      "duration": 5.99,
+      "sha256": "5c035b8e41da775f7524920159e6f437d66623998c4a3fec8b6ff745034e29b6"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/ccf9ae87716ff60e45f41143acdce225226964b94ab38ebeb3f74110629e6c3a.mp3",
+      "voice": "af_river",
+      "name": "River \u00b7 Host",
+      "duration": 5.21,
+      "sha256": "73303b083b5152691ae521f365ce6ce616de0327cac0dbbf8aa8a1fbd3ec9008"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_echo",
+    "student": "bf_emma",
+    "host": "af_river"
+  }
+}

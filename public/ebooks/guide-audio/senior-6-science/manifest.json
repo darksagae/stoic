@@ -1,0 +1,126 @@
+{
+  "title": "Energy in Living Systems",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Energy in Living Systems. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/8a59444717fd9abf673936799c4f09ed351d1f8f7fb8209d7f7b7fe7c3aab04c.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 3.79,
+      "sha256": "2c54bfeee348fdc269e5a064e4da6f44e07bb1af03d243d57264d5edf53f9421"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Cells transfer useful energy through chemical reactions. Respiration releases energy from organic molecules. ATP transfers energy between many cellular processes.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/7cfe213bb7692090f61be74bc2c0ab1fb34fea0c2a9747f2c7390ddc8a3817bb.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 12.46,
+      "sha256": "899bdc8a22b50898232a688ebe18519023f017bf14329c3da554c2e9d2e72219"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Aerobic respiration uses oxygen and produces carbon dioxide and water as glucose is broken down.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/655977f99f13bea1601c7d08cf9735ea9ecd0d5d94bf49d5879ac580787acb1a.mp3",
+      "voice": "bf_lily",
+      "name": "Lily \u00b7 Student",
+      "duration": 8.64,
+      "sha256": "8d1a830688461945d79721a87ac480d7ae1bdda0673d32b63f689a4d723592a6"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "How does respiration differ from breathing? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/cdf05303d5c2ba7cc056fc431d0d8df2f4d4f2b164f3cd54d0b6e3d9c9328807.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Host",
+      "duration": 4.86,
+      "sha256": "cd52a7a08c676d85f788dd463511acda140cace3d1cd8dc293ebcadc8e9cb8e5"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Respiration is a cellular chemical process; breathing moves air into and out of the lungs.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/2e525b50d8f986d5afed2186150c2e20f4e6d92924f9bf35931f7a3a9ec8bd70.mp3",
+      "voice": "bf_isabella",
+      "name": "Isabella \u00b7 Teacher",
+      "duration": 6.91,
+      "sha256": "2ef9c9ff3fc886ff7f2e34de407c805e2225e07a00594627c047dc1121af66dd"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/6fad4fa2a169ade03fe0e52b454029aaadff3df18d6c832f6615ba336c63bcb7.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Host",
+      "duration": 5.72,
+      "sha256": "778a743a945856eda79b04073242874428b5999c7035abb2fd1c67a0af7b43db"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bf_isabella",
+    "student": "bf_lily",
+    "host": "af_alloy"
+  }
+}

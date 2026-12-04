@@ -1,0 +1,126 @@
+{
+  "title": "The Language of Algebra",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. The Language of Algebra. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/2336e7f123f39c6a0ba98af6c63af2e26b971dd7c2e386b32ac495b72c0065b1.mp3",
+      "voice": "af_kore",
+      "name": "Kore \u00b7 Teacher",
+      "duration": 3.34,
+      "sha256": "2c897b72be28495e0e4d1ccd3a61cb5f5565e6ddfc7d25f2ed1a46858aa964bb"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. An algebraic letter stands for a number. Solve an equation by keeping both sides balanced: apply the same operation to each side.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/04e49f5680d6aab1407b8e671e71ca5a21c043246ccefee5cfc77e81b5aa9f13.mp3",
+      "voice": "af_kore",
+      "name": "Kore \u00b7 Teacher",
+      "duration": 11.26,
+      "sha256": "fe154e854adc79bdf98ffd9a818ac328ba2e23a17ebceccd396fadf5af234275"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. For x + 7 = 12, subtract 7 from both sides. This gives x = 5.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/2d9fdd8c38d0d0264b3fb4828ae489abcddde03229723a33f167c55a50e43b46.mp3",
+      "voice": "af_nova",
+      "name": "Nova \u00b7 Student",
+      "duration": 7.65,
+      "sha256": "ef972c940325e511a20ef65df5326d7a25f3f2c782ccb586bdf4c63b842a45f4"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Solve 3x = 21. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/2b3e9c9e76c42837e5aac1e0e158cad18539ec14f341f3ee0e128fcf7cec712a.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Host",
+      "duration": 4.29,
+      "sha256": "885d3c207688ad509214824780fa70683b846210850fd6600e0d07f2658fc481"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. x = 7 after dividing both sides by 3.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/7172bfb7f771fabdcffd074bdc073c4fc0befb7870f65cb0d87274effa58e758.mp3",
+      "voice": "af_kore",
+      "name": "Kore \u00b7 Teacher",
+      "duration": 5.24,
+      "sha256": "68d739e2a4e902c817edaff7c86a8ea5f08ce3c2a5cac99fa02f122c5e2a59d1"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/e851d34c5598fa49ca83c8a6ab4d39f07f542e2063328848fe57c0190b2cbdb2.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Host",
+      "duration": 5.29,
+      "sha256": "ee666522d99c08e778545804ee0fe07694146aad9394a8627ad5abf4b0d23ac1"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_kore",
+    "student": "af_nova",
+    "host": "bm_daniel"
+  }
+}

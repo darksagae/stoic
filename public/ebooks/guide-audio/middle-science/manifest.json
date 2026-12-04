@@ -1,0 +1,126 @@
+{
+  "title": "Living Things Around Me",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Living Things Around Me. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/16290fd72911d78da6f4f2a440bad7e9309ef2f682addfd26070505089614438.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 3.34,
+      "sha256": "33ac83e586544528e87e588955e8923925b7a4117b401749a30aa6f872cdc77d"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Living things need conditions that allow them to grow. People, animals and plants are living things. Stones do not grow or need food.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/2828709690598e5caf171e5c110d74298a46de8753742093fd6cebc03d883b8e.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 9.22,
+      "sha256": "5318e16e542c352bc8f4801f6855cc38a5ec52462b534a2e00fffbfbceefe0bb"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. A bean plant needs water, air and suitable light to grow well.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/a6513630dff4f1e7605cce9858990a1e05291b28ced37481fcd9648b4affc20d.mp3",
+      "voice": "am_onyx",
+      "name": "Onyx \u00b7 Student",
+      "duration": 5.94,
+      "sha256": "13d15e67b78e7204abea94eb375fa00f5ab8b212ca4aaaa306dc8d15a4c9f4f6"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Name one living and one non-living thing near you. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/4a60ec548f9b2a84a403ff57425078a0dd226c5445651789f5beda09f0b52489.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Host",
+      "duration": 4.65,
+      "sha256": "94bca3fd7e1b38d11aefabe6bda6d228e8ab07952d14ab5f226884c8f51e1673"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. For example, a tree is living and a stone is non-living.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/2ee0c3d2f106b4190f4a0a7f09bc4629dcea62b89837942872ebab6c38432f48.mp3",
+      "voice": "bm_daniel",
+      "name": "Daniel \u00b7 Teacher",
+      "duration": 4.57,
+      "sha256": "f615f1a02be7c1ce78645bf41ae1ac65a49247d5db82f2a2407cbc2c9d758b6e"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/50b556c8b9049a9fde49ab8b737551fa7df579773b79b4dc883ae4360f28a2a4.mp3",
+      "voice": "af_jessica",
+      "name": "Jessica \u00b7 Host",
+      "duration": 5.06,
+      "sha256": "78d4f15b163b280e6deee5c84900d99f010f830222b7375ad3575127ad885582"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bm_daniel",
+    "student": "am_onyx",
+    "host": "af_jessica"
+  }
+}

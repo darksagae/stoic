@@ -1,0 +1,126 @@
+{
+  "title": "How Plants Make Food",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. How Plants Make Food. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/23f5762a23eed67d9e3d9d41729351087f7de6f5a509d73026951a2833de9656.mp3",
+      "voice": "am_puck",
+      "name": "Puck \u00b7 Teacher",
+      "duration": 2.79,
+      "sha256": "2ee17a2b0ce9fda4721a9a91d41559d2f03d0df203f1eb19b6ac5bb554829a18"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Green plants use light energy to make sugars from carbon dioxide and water. This process is called photosynthesis and releases oxygen.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/8493dc2535e40df9ec300f9e3cc00860e6f6511453e2c58d151b04cb1ab64507.mp3",
+      "voice": "am_puck",
+      "name": "Puck \u00b7 Teacher",
+      "duration": 11.61,
+      "sha256": "bc095066e8c6a2c9831b7b34dbf4bfdd7d42741a3fe3e7f182373270e2d2a7a5"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. Leaves capture light. Roots take in water and the air supplies carbon dioxide.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/c9b36ade3d2a7e0dba9cefc5740e73d23cade401e8ca54f2b052262655841830.mp3",
+      "voice": "am_liam",
+      "name": "Liam \u00b7 Student",
+      "duration": 6.24,
+      "sha256": "5992a79514cafe937c057ef24ab7e6b601ce543d8dae9bc1e0b1500554919d2d"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Name two materials used in photosynthesis. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/4272aed13690b5fdda4595a73ce31ed123860aa7d9ed4dc29337bf0091455f8e.mp3",
+      "voice": "af_bella",
+      "name": "Bella \u00b7 Host",
+      "duration": 5.18,
+      "sha256": "7360c9cd0dd615aed296651c418e3b5ce459d584603523e33c858e37f8072de4"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Water and carbon dioxide.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/c42b662ad3d9aaac7ba18dced0be95bc3794420cfc3757c11f14a21006950dbb.mp3",
+      "voice": "am_puck",
+      "name": "Puck \u00b7 Teacher",
+      "duration": 3.14,
+      "sha256": "3b3c3392b624b441ee68e7a8fbe4efa46b030c0215a14e9c4a0ec38c5cc53b06"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/299b64f5511fe0e7bc692b36c31dc4c18995e52c08bd467a4a288438992da90a.mp3",
+      "voice": "af_bella",
+      "name": "Bella \u00b7 Host",
+      "duration": 5.85,
+      "sha256": "99be95b7d92ebcf71a2859b31837bc8721e3751c215274bfd7a1dd2e249b8e6b"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "am_puck",
+    "student": "am_liam",
+    "host": "af_bella"
+  }
+}

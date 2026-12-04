@@ -1,0 +1,126 @@
+{
+  "title": "Decimals and Money",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Decimals and Money. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/f836b9904f4d583c290824a0505434f16decdd544b1e9b7e9fa2a19c577f5cdd.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Teacher",
+      "duration": 3.79,
+      "sha256": "7c13b6768c433f36a3d9b98826caf9f1dcd4cae39ac87a345f734de8b78cdf6e"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Decimals represent parts of one whole using place value. Tenths are ten equal parts and hundredths are one hundred equal parts.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/bf1be9ebcf8c48a486245684241ac803a97bbd2a139b790e29cec98a0f057b69.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Teacher",
+      "duration": 9.6,
+      "sha256": "2d65d923da699d49bb283856959366d3a72ce66e676d30beb1134bad36b74d7f"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. 0.5 is five tenths, the same as one half. 0.25 is twenty-five hundredths, the same as one quarter.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/23c2f2f6ff4b44796a7e28fbfe4fe0bb4bf6911c4e8d5b5c5b94c1a3cfc47480.mp3",
+      "voice": "bm_fable",
+      "name": "Fable \u00b7 Student",
+      "duration": 10.54,
+      "sha256": "bd96d46bfe7115634b40709233962601ec2567f7c4d2be6b810e2860477e6b25"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Write three quarters as a decimal. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/6a450bc33b86ad264381dd250629923cfeb4c3861e1b5459a617253a11aabf3d.mp3",
+      "voice": "bm_george",
+      "name": "George \u00b7 Host",
+      "duration": 4.82,
+      "sha256": "76662e2bc00961a83d9642999274e5243c5a37c4dc2bf1df3bd32c580d06c56f"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. 0.75.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/89a96ab5ba33804bad6814f244871949ac17651698da4bc6cc6bbb0cdfcaa1f9.mp3",
+      "voice": "af_alloy",
+      "name": "Alloy \u00b7 Teacher",
+      "duration": 3.61,
+      "sha256": "176785e6d8c9c610391ee86fc0a9c1606b772fed196a3a0bfc2d3f5b0dc74162"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/0f3f631624ea6d6b493b8a944a1646688666b43621fcf8902a4bac0937437c76.mp3",
+      "voice": "bm_george",
+      "name": "George \u00b7 Host",
+      "duration": 6.19,
+      "sha256": "49217bc07477af57fda24c8b8f47038804424bcb639bf6046addca6501926b7d"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_alloy",
+    "student": "bm_fable",
+    "host": "bm_george"
+  }
+}

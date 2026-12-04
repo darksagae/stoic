@@ -1,0 +1,126 @@
+{
+  "title": "Fractions in Everyday Life",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Fractions in Everyday Life. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/5be9c76836e1000395dbfff64528aef2cf1ef26cff7dd56e4c1e5a41f166bcbf.mp3",
+      "voice": "af_sky",
+      "name": "Sky \u00b7 Teacher",
+      "duration": 4.09,
+      "sha256": "43660b7802f45ffff778519567af63d328221c8d8a6fbf7e98473b6eaad4602d"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. A fraction describes equal parts of a whole. The denominator tells how many equal parts form the whole. The numerator tells how many parts are selected.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/8d6dd9765b58777d63545c12495f0469160209081a04437382fccfad550d95d2.mp3",
+      "voice": "af_sky",
+      "name": "Sky \u00b7 Teacher",
+      "duration": 10.9,
+      "sha256": "bd0b6b2c5064947e81d03d9d0e0f1c34cda839670e443bdd0621bddb2959f0bd"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. If a chapati is cut into four equal parts and you take one, you take one quarter.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/85821dfbeb5c7243914d52fc54b4e390a389837d859fc319a000388695e2af07.mp3",
+      "voice": "am_eric",
+      "name": "Eric \u00b7 Student",
+      "duration": 5.98,
+      "sha256": "36256e58e049bdaf0ab4c6dee92194ae0bf2ae0d66c5f26d918dab9a60a3661a"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Which is greater, one half or one quarter of the same chapati? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/4bf875ba8c56c21f6c9ddce7e8bdd7345914afa0831535988f678050dd187af9.mp3",
+      "voice": "af_kore",
+      "name": "Kore \u00b7 Host",
+      "duration": 6.22,
+      "sha256": "5459d5e4a92472b9973b653b777c846e39d6e6254f6a9c7bb3aac24d63348b88"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. One half is greater because it contains two quarters.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/94bd0bb7fb14733873ede38fdde950c174fcfcf1427ec4e78f2b9359cb7b34d5.mp3",
+      "voice": "af_sky",
+      "name": "Sky \u00b7 Teacher",
+      "duration": 4.67,
+      "sha256": "d2864d4c94a77f2e4900e77bb3b811a77735deffde44d7a2aab53cb16a88a8f2"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/adafefc6ef670d43495726852cbbb39be93bc8aeaca2cd499ae6180c7fe143bc.mp3",
+      "voice": "af_kore",
+      "name": "Kore \u00b7 Host",
+      "duration": 5.94,
+      "sha256": "b13a7ff81829efc86383c47c86e6a841be0675325857e2e1eca8f9e69b5c35ef"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_sky",
+    "student": "am_eric",
+    "host": "af_kore"
+  }
+}

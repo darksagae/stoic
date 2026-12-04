@@ -1,0 +1,126 @@
+{
+  "title": "Tens and Ones",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Tens and Ones. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/b5071ed757a23162130ddb72809d101bf2c448b2db23f013440c5276444b6666.mp3",
+      "voice": "af_aoede",
+      "name": "Aoede \u00b7 Teacher",
+      "duration": 2.7,
+      "sha256": "f693333ac7f8a36cb11ee6d99b025918514bc9fed781e887c13b7e9a5f1f116d"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. The value of a digit depends on its position. In a two-digit number, the left digit counts tens and the right digit counts ones.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/feabc61cc2412664e8b617c2a9b5fedb0bec40092fff019082f36a24e0e3be2a.mp3",
+      "voice": "af_aoede",
+      "name": "Aoede \u00b7 Teacher",
+      "duration": 9.92,
+      "sha256": "7b2be9738532463ebf53fc705a9fca2c0c23e6cc30efc4ca21da5d4be7684da4"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. In 46, the 4 means forty and the 6 means six: 40 + 6.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/ae4612cf106e0f20e0d87c91d4146126da51a8c3dbdaeac0077786611a14f638.mp3",
+      "voice": "am_fenrir",
+      "name": "Fenrir \u00b7 Student",
+      "duration": 6.62,
+      "sha256": "149cefe868fa823dcf738662f95538ebb5d856e89427df108dab5f91b3e18c11"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Write 73 as tens and ones. Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/786b9960f99f9a1e808d147bc7d8c9aad9a527ad9698223f7fed8179d970160a.mp3",
+      "voice": "am_adam",
+      "name": "Adam \u00b7 Host",
+      "duration": 4.26,
+      "sha256": "b29aef2818a4ec601d39fee474bc9c94c1b8dcfd60492f2e3d9012a8df353f2d"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. Seven tens and three ones.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/75066086bee221244268b694d267ceb5a60de2f98928d124bd9e0c759e977efa.mp3",
+      "voice": "af_aoede",
+      "name": "Aoede \u00b7 Teacher",
+      "duration": 3.11,
+      "sha256": "fba205d0283989ba82ae76d9a00bc547a5fa3dd0c10e7239b60b8a2d5de87107"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/61f05e370769c0a8b61af396cd8fdd225dcadfee6f19ed9751c438bfa908a725.mp3",
+      "voice": "am_adam",
+      "name": "Adam \u00b7 Host",
+      "duration": 5.52,
+      "sha256": "f5fbb8a877263f15c227547a85f3f37ad717efdf41b2953d9e34ab14d772ec39"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "af_aoede",
+    "student": "am_fenrir",
+    "host": "am_adam"
+  }
+}

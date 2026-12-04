@@ -1,0 +1,126 @@
+{
+  "title": "Science Revision Essentials",
+  "description": "Original supplementary learning guide with Kokoro neural narration. Voices are AI generated. Page highlights follow the explanation, not individual words.",
+  "cues": [
+    {
+      "id": "p1",
+      "page": 1,
+      "title": "Your next discovery",
+      "text": "Welcome. Science Revision Essentials. Let's learn together.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/fc1544514d1ab8d92f7f924e82318000214807a4aae12c82425224918adc335f.mp3",
+      "voice": "bf_alice",
+      "name": "Alice \u00b7 Teacher",
+      "duration": 4.0,
+      "sha256": "b29a9c854869fe4ed6ee5e040c51a3e55c29c4c12a8335cc88e4260d7687bfe5"
+    },
+    {
+      "id": "p2",
+      "page": 2,
+      "title": "Understand the idea",
+      "text": "Let's understand the idea. Good scientific explanations connect observations with reasons. Change one variable at a time in a fair test and measure the outcome consistently.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/144516edd9b1d1f897d4c606763a9ef6f10613b8d080828e3e79316edc2229d9.mp3",
+      "voice": "bf_alice",
+      "name": "Alice \u00b7 Teacher",
+      "duration": 11.3,
+      "sha256": "ac8fc081a8f7f78d711fbfb9aae0a722e56b58d3e66eac4ed8f71bfa918ea043"
+    },
+    {
+      "id": "p3",
+      "page": 3,
+      "title": "Let\u2019s work it out",
+      "text": "Here is a worked example. To compare seed growth with different water amounts, keep seed type, soil and light the same.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "student",
+      "file": "../_shared/9d4e34579dd57614b1ed09c1aa8830b5200da44936db79aa6834d4c2d458a058.mp3",
+      "voice": "am_puck",
+      "name": "Puck \u00b7 Student",
+      "duration": 7.43,
+      "sha256": "c93d2bf069cf264dc60ef158a6729fbd3f13860c0856cb23dd88753e04d32c18"
+    },
+    {
+      "id": "p4",
+      "page": 4,
+      "title": "Your turn",
+      "text": "Why should the seed type remain the same? Pause if you need more time to think.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 1600,
+      "role": "host",
+      "file": "../_shared/24eca0a4cefc14e0bacd8ec7e739d4186002638c0cfb6613edc5514d8302f796.mp3",
+      "voice": "am_liam",
+      "name": "Liam \u00b7 Host",
+      "duration": 4.18,
+      "sha256": "53807b5d5bff30912a3d43c1b514a436ba997b79286f4998ea381657eb602600"
+    },
+    {
+      "id": "p5",
+      "page": 5,
+      "title": "Check your thinking",
+      "text": "Let's check your answer. So differences are more likely to be caused by the amount of water.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "teacher",
+      "file": "../_shared/2c9d3e73b4995453f9dda987208bf997aca4d9354163475bd6dbe4ec066054e3.mp3",
+      "voice": "bf_alice",
+      "name": "Alice \u00b7 Teacher",
+      "duration": 5.54,
+      "sha256": "fc6eb7e03eff384d74e4485f273ad4fb5bf9af77bc965294a9f0145d87d748d0"
+    },
+    {
+      "id": "p6",
+      "page": 6,
+      "title": "Make it stick",
+      "text": "Explain the idea in your own words. Try a new example, and come back tomorrow to practise.",
+      "highlight": [
+        8,
+        12,
+        84,
+        75
+      ],
+      "pauseMs": 650,
+      "role": "host",
+      "file": "../_shared/1f6dba76173d9dc0bf3144fde70ee5b16f02379e81d79a51d7c9892a114cb464.mp3",
+      "voice": "am_liam",
+      "name": "Liam \u00b7 Host",
+      "duration": 5.27,
+      "sha256": "d5e762d1b3a20b6dca00151cd79f7d2d91404f9ec880042a6bdf4d706f41074f"
+    }
+  ],
+  "engine": "kokoro",
+  "cast": {
+    "teacher": "bf_alice",
+    "student": "am_puck",
+    "host": "am_liam"
+  }
+}
