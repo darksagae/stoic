@@ -2,7 +2,7 @@ name: Medical rendering benchmark
 on:
   push:
     branches: [studio/cloud-production]
-    paths: ['.github/workflows/medical-render.yml']
+    paths: ['.github/workflows/medical-render.yml', 'studio/Dockerfile', 'studio/compose.yaml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,7 +18,7 @@ jobs:
         run: |
           mkdir -p output
           docker run --rm -v "$PWD/output:/out" python:3.12-bookworm sh -ec 'pip install neurokit2 && python -c "import neurokit2 as nk, numpy as np; x=nk.ecg_simulate(duration=4,sampling_rate=250,heart_rate=75,random_state=42); assert len(x)==1000 and np.isfinite(x).all() and np.ptp(x)>0; np.savetxt(\"/out/ecg.csv\",x,delimiter=\",\")"'
-      - name: Render ECG and Blender test
+      - name: Render ECG
         run: |
           cat > output/scene.py <<'PY'
           from manim import *
@@ -32,17 +32,37 @@ jobs:
                   self.play(Create(line),run_time=4,rate_func=linear)
           PY
           docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core manim -ql --media_dir /out/media /out/scene.py ECG
-          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core blender -b -noaudio --python-expr "import bpy; s=bpy.context.scene; s.render.resolution_x=320; s.render.resolution_y=240; s.render.resolution_percentage=100; s.render.filepath='/out/blender.png'; bpy.ops.render.render(write_still=True)"
           cp "$(find output/media -name ECG.mp4 -not -path '*/partial_movie_files/*' | head -1)" output/ecg.mp4
           docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core ffmpeg -v error -i /out/ecg.mp4 -f null -
-          test -s output/blender.png
           test -s output/ecg.mp4
-      - uses: actions/upload-artifact@v4
+      - name: Upload ECG artifacts
+        if: ${{ always() && hashFiles('output/ecg.mp4') != '' }}
+        uses: actions/upload-artifact@v4
         with:
-          name: medical-render-benchmark
+          name: medical-ecg
           path: |
             output/ecg.csv
             output/ecg.mp4
+          if-no-files-found: error
+          retention-days: 3
+      - name: Render Blender CPU smoke test
+        if: ${{ always() && !cancelled() }}
+        run: |
+          mkdir -p output
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core blender -b -noaudio --python-exit-code 1 --python-expr "import bpy; s=bpy.context.scene; s.render.engine='CYCLES'; s.cycles.device='CPU'; s.cycles.samples=8; s.render.resolution_x=320; s.render.resolution_y=240; s.render.resolution_percentage=100; s.render.image_settings.file_format='PNG'; s.render.filepath='/out/blender.png'; bpy.ops.render.render(write_still=True)"
+          test -s output/blender.png
+      - name: Validate FFmpeg image and video encoding
+        if: ${{ always() && hashFiles('output/blender.png') != '' }}
+        run: |
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core sh -ec 'ffmpeg -v error -y -loop 1 -i /out/blender.png -t 2 -r 24 -c:v libx264 -pix_fmt yuv420p /out/blender.mp4; ffmpeg -v error -xerror -i /out/blender.mp4 -f null -; ffprobe -v error -show_entries stream=codec_name,width,height -of json /out/blender.mp4'
+          test -s output/blender.mp4
+      - name: Upload Blender artifacts
+        if: ${{ always() && hashFiles('output/blender.png') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: medical-blender
+          path: |
             output/blender.png
+            output/blender.mp4
           if-no-files-found: error
           retention-days: 3
