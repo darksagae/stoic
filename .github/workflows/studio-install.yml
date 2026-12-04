@@ -1,0 +1,27 @@
+name: Studio installation checks
+on:
+  push:
+    branches: [studio/cloud-production]
+    paths: ['studio/**', '.github/workflows/studio-install.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        phase: [phase1, phase2, phase3, phase4]
+    defaults:
+      run:
+        working-directory: studio
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose --profile ${{ matrix.phase }} config
+      - run: |
+          for service in $(docker compose --profile ${{ matrix.phase }} config --services); do
+            docker compose --profile ${{ matrix.phase }} run --build --rm "$service"
+          done
