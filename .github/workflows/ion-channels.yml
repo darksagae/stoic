@@ -1,0 +1,49 @@
+name: Cellular pharmacology laboratory
+on:
+  push:
+    branches: [studio/cloud-production]
+    paths: ['studio/lessons/ion_channels.html', '.github/workflows/ion-channels.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - run: |
+          mkdir -p output
+          cp studio/lessons/ion_channels.html output/index.html
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch();
+            const page=await browser.newPage({viewport:{width:1280,height:1000}});
+            const errors=[];page.on('pageerror',e=>errors.push(e.message));
+            await page.goto('file://'+process.cwd()+'/output/index.html');
+            for(const mode of ['na','beta','k','ca']){
+              await page.selectOption('#mode',mode);
+              await page.uncheck('#block');await page.waitForTimeout(100);
+              const before=await page.locator('#effect').textContent();
+              await page.check('#block');await page.waitForTimeout(100);
+              const after=await page.locator('#effect').textContent();
+              if(!before||!after||before===after)throw Error('Blockade state failed '+mode);
+              await page.screenshot({path:'output/'+mode+'.png',fullPage:true});
+            }
+            await page.click('#pause');
+            if(!(await page.locator('#pause').textContent()).includes('Resume'))throw Error('Pause failed');
+            await page.setViewportSize({width:390,height:844});
+            await page.screenshot({path:'output/mobile.png',fullPage:true});
+            await browser.close();if(errors.length)throw Error(errors.join('; '));
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cellular-pharmacology-lab
+          path: output/
+          retention-days: 7
