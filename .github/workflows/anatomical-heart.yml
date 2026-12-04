@@ -33,12 +33,18 @@ jobs:
         run: |
           cat > output/render.py <<'PY'
           import bpy, math
+          import numpy as np
+          # Compatibility for Debian Blender 3.4's legacy glTF importer.
+          for alias, dtype in [('bool', np.bool_), ('int', int), ('float', float), ('complex', complex), ('object', object), ('str', str)]:
+              if alias not in np.__dict__: setattr(np, alias, dtype)
           from mathutils import Vector
           bpy.ops.object.select_all(action='SELECT')
           bpy.ops.object.delete(use_global=False)
           bpy.ops.import_scene.gltf(filepath='/out/heart.glb')
           meshes=[o for o in bpy.context.scene.objects if o.type=='MESH']
+          print('Imported mesh count:', len(meshes), flush=True)
           assert len(meshes)>= 11
+          bpy.ops.wm.save_as_mainfile(filepath='/out/imported-heart.blend')
           bounds=[o.matrix_world @ Vector(v) for o in meshes for v in o.bound_box]
           center=Vector([(min(v[i] for v in bounds)+max(v[i] for v in bounds))/2 for i in range(3)])
           size=max(max(v[i] for v in bounds)-min(v[i] for v in bounds) for i in range(3))
@@ -59,6 +65,7 @@ jobs:
           docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core sh -ec 'apt-get update && apt-get install -y --no-install-recommends python3-numpy && blender -b --python-exit-code 1 --python-expr "import numpy; print(numpy.__version__)" && blender -b --python-exit-code 1 --python /out/render.py'
           for view in front oblique back; do test -s "output/$view.png"; done
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: anatomical-heart-review
           path: |
