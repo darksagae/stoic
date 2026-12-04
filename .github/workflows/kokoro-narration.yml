@@ -1,0 +1,45 @@
+name: Kokoro narration
+on:
+  push:
+    branches: [studio/cloud-production]
+    paths: ['.github/workflows/kokoro-narration.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  narration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng ffmpeg libsndfile1
+          pip install 'kokoro==0.9.4' soundfile
+      - name: Generate chapter narration
+        run: |
+          mkdir -p output
+          python - <<'PY'
+          import json, pathlib, numpy as np, soundfile as sf
+          from kokoro import KPipeline
+          pipeline = KPipeline(lang_code='a')
+          chapters = json.loads(pathlib.Path('studio/lessons/ebook_content.json').read_text())
+          for i, chapter in enumerate(chapters, 1):
+              script = chapter['title'] + '. ' + chapter['notes']
+              chunks = [audio for _, _, audio in pipeline(script, voice=['af_heart','am_michael','af_bella'][(i-1)%3], speed=0.95) if audio is not None]
+              assert chunks, chapter['title']
+              sf.write(f'output/{i}.wav', np.concatenate(chunks), 24000)
+          PY
+          for f in output/*.wav; do
+            ffmpeg -v error -xerror -i "$f" -codec:a libmp3lame -q:a 3 "${f%.wav}.mp3"
+            ffmpeg -v error -xerror -i "${f%.wav}.mp3" -f null -
+            rm "$f"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kokoro-chapter-audio
+          path: output/*.mp3
+          if-no-files-found: error
