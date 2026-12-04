@@ -1,0 +1,48 @@
+name: Medical rendering benchmark
+on:
+  push:
+    branches: [studio/cloud-production]
+    paths: ['.github/workflows/medical-render.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build existing rendering image
+        run: docker compose -f studio/compose.yaml --profile phase1 build core
+      - name: Generate and validate synthetic ECG
+        run: |
+          mkdir -p output
+          docker run --rm -v "$PWD/output:/out" python:3.12-bookworm sh -ec 'pip install neurokit2 && python -c "import neurokit2 as nk, numpy as np; x=nk.ecg_simulate(duration=4,sampling_rate=250,heart_rate=75,random_state=42); assert len(x)==1000 and np.isfinite(x).all() and np.ptp(x)>0; np.savetxt(\"/out/ecg.csv\",x,delimiter=\",\")"'
+      - name: Render ECG and Blender test
+        run: |
+          cat > output/scene.py <<'PY'
+          from manim import *
+          import numpy as np
+          class ECG(Scene):
+              def construct(self):
+                  x=np.loadtxt('/out/ecg.csv',delimiter=',')
+                  axes=Axes(x_range=[0,4,1],y_range=[float(x.min())-.1,float(x.max())+.1,.5],x_length=10,y_length=4)
+                  self.add(axes,Text("Synthetic ECG - educational benchmark",font_size=30).to_edge(UP))
+                  line=axes.plot_line_graph(np.arange(len(x))/250,x,add_vertex_dots=False,line_color=GREEN)
+                  self.play(Create(line),run_time=4,rate_func=linear)
+          PY
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core manim -ql --media_dir /out/media /out/scene.py ECG
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core blender -b -noaudio --python-expr "import bpy; s=bpy.context.scene; s.render.resolution_x=320; s.render.resolution_y=240; s.render.resolution_percentage=100; s.render.filepath='/out/blender.png'; bpy.ops.render.render(write_still=True)"
+          cp "$(find output/media -name ECG.mp4 -not -path '*/partial_movie_files/*' | head -1)" output/ecg.mp4
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core ffmpeg -v error -i /out/ecg.mp4 -f null -
+          test -s output/blender.png
+          test -s output/ecg.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: medical-render-benchmark
+          path: |
+            output/ecg.csv
+            output/ecg.mp4
+            output/blender.png
+          if-no-files-found: error
+          retention-days: 3
