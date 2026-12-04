@@ -1,0 +1,27 @@
+services:
+  core:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    profiles: [phase1]
+  motion:
+    image: node:22-bookworm
+    profiles: [phase1]
+    working_dir: /workspace
+    volumes:
+      - motion:/workspace
+    command: ["sh", "-ec", "npm install --no-audit --no-fund @motion-canvas/core @motion-canvas/2d @motion-canvas/vite-plugin vite && npm ls --depth=0"]
+  science:
+    image: python:3.12-bookworm
+    profiles: [phase2]
+    command: ["sh", "-ec", "pip install numpy scipy sympy rdkit biopython neurokit2 vtk mujoco && python -c 'import numpy, scipy, sympy, rdkit, Bio, neurokit2, vtk, mujoco'"]
+  documents:
+    image: python:3.12-bookworm
+    profiles: [phase3]
+    command: ["sh", "-ec", "apt-get update && apt-get install -y tesseract-ocr ffmpeg && pip install pymupdf docling librosa elevenlabs boto3 && python -c 'import pymupdf, docling, librosa, elevenlabs, boto3'"]
+  geography:
+    image: python:3.12-bookworm
+    profiles: [phase4]
+    command: ["sh", "-ec", "pip install geopandas shapely pyproj && python -c 'import geopandas, shapely, pyproj'"]
+volumes:
+  motion:

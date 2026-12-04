@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Introduction",
+    "voice": "Daniel",
+    "notes": "Arrhythmias arise from abnormal impulse formation, abnormal conduction, or both. Automaticity, triggered activity and reentry are important mechanisms. Assess the rhythm in the context of symptoms, blood pressure, structural disease, medications and electrolyte disturbances. An ECG is a recording of electrical activity, not a direct measure of cardiac output.",
+    "review": "Why can a fast rhythm reduce cardiac output? Shortened filling time may reduce stroke volume."
+  },
+  {
+    "title": "Cardiac conduction",
+    "voice": "Alice",
+    "notes": "The sinoatrial node initiates normal sinus rhythm. Atrial depolarization produces the P wave. The AV node delays conduction before activation travels through the His bundle, bundle branches and Purkinje network. The QRS represents ventricular depolarization; the T wave represents ventricular repolarization. The PR interval includes atrial and AV conduction, not just AV nodal delay.",
+    "review": "Identify the AV node and follow the electrical pathway."
+  },
+  {
+    "title": "ECG interpretation",
+    "voice": "Matilda",
+    "notes": "Assess rate, regularity, P waves, PR interval and QRS width systematically. Atrial fibrillation typically has irregular ventricular intervals and no consistent discrete P waves. Atrial flutter may produce organized flutter waves. Ventricular tachycardia is generally a wide complex tachycardia. A wide complex rhythm requires careful clinical assessment.",
+    "review": "Compare the rhythms in the ECG laboratory."
+  },
+  {
+    "title": "Action potentials",
+    "voice": "Alice",
+    "notes": "Working ventricular myocytes have a fast sodium dependent phase zero, early repolarization, a calcium supported plateau, potassium mediated repolarization and a resting phase. Nodal cells have spontaneous diastolic depolarization and a calcium dependent upstroke. Distinguish nodal from working myocardial electrophysiology before studying drugs.",
+    "review": "Why does calcium blockade affect AV nodal conduction?"
+  },
+  {
+    "title": "Class I drugs",
+    "voice": "Alice",
+    "notes": "Class I drugs inhibit fast sodium channels. Class IA agents such as quinidine and procainamide also prolong repolarization. Class IB agents such as lidocaine tend to shorten action potential duration in ventricular tissue. Class IC agents such as flecainide strongly slow conduction and require careful patient selection, particularly in structural or ischemic heart disease.",
+    "review": "Compare sodium channel blockade with the reference action potential."
+  },
+  {
+    "title": "Class II drugs",
+    "voice": "Daniel",
+    "notes": "Beta blockers reduce sympathetic stimulation, decrease nodal automaticity and slow AV nodal conduction. Examples include metoprolol and esmolol. Bradycardia, hypotension and bronchospasm in susceptible patients are important considerations. These agents do not directly block fast sodium channels.",
+    "review": "Explain why sympathetic stimulation increases heart rate."
+  },
+  {
+    "title": "Class III drugs",
+    "voice": "Alice",
+    "notes": "Many class III drugs inhibit potassium currents and prolong repolarization and refractoriness. Amiodarone has multiple channel and receptor effects. Sotalol also has beta blocking effects. QT prolongation and torsades risk differ among agents. Amiodarone has important thyroid, pulmonary, hepatic and other toxicities.",
+    "review": "Relate prolonged repolarization to the QT interval."
+  },
+  {
+    "title": "Class IV drugs",
+    "voice": "Alice",
+    "notes": "Verapamil and diltiazem inhibit L type calcium channels and slow AV nodal conduction. They can cause hypotension, bradycardia and worsening heart failure in susceptible patients. AV nodal blockers can be dangerous in preexcited atrial fibrillation. Drug selection requires rhythm identification and clinical assessment.",
+    "review": "Contrast nodal calcium current with ventricular sodium current."
+  },
+  {
+    "title": "Other drugs",
+    "voice": "Daniel",
+    "notes": "Adenosine transiently suppresses AV nodal conduction and can terminate certain AV node dependent supraventricular tachycardias. Digoxin increases vagal effects on AV conduction and has a narrow therapeutic index. Magnesium is used in torsades de pointes. Potassium abnormalities require careful correction. Ivabradine inhibits the funny current in the sinus node and is not a general treatment for atrial fibrillation.",
+    "review": "Match each drug to its principal mechanism."
+  },
+  {
+    "title": "Clinical revision",
+    "voice": "Matilda",
+    "notes": "An unstable tachyarrhythmia requires urgent assessment and appropriate emergency management. Do not choose a drug solely by its Vaughan Williams class. Consider ventricular function, QT interval, renal function, interactions and preexcitation. Atrial fibrillation management may include stroke prevention, rate control or rhythm control depending on the patient. These educational notes are not a prescribing protocol.",
+    "review": "Review the four classes and explain one important adverse effect of each."
+  }
+]

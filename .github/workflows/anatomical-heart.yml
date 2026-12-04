@@ -1,0 +1,78 @@
+name: Anatomical heart quality preview
+on:
+  push:
+    branches: [studio/cloud-production]
+    paths: ['.github/workflows/anatomical-heart.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve and verify anatomical asset
+        run: |
+          mkdir -p output
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/organui/heart-3d/main/public/models/heart.glb -o output/heart.glb
+          echo 'b80a727d022a4ab07ccfcf15caccc228eaccb6d69ec0e72923324946ac35a946  output/heart.glb' | sha256sum -c -
+          curl --fail --location https://raw.githubusercontent.com/organui/heart-3d/main/public/models/ATTRIBUTION.md -o output/ATTRIBUTION.md
+          curl --fail --location https://raw.githubusercontent.com/organui/heart-3d/main/public/models/manifest.json -o output/manifest.json
+      - run: docker compose -f studio/compose.yaml --profile phase1 build core
+      - name: Preserve verified anatomical source
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-heart-source
+          path: |
+            output/heart.glb
+            output/ATTRIBUTION.md
+            output/manifest.json
+          retention-days: 7
+      - name: Render anatomical quality contact sheet
+        run: |
+          cat > output/render.py <<'PY'
+          import bpy, math
+          import numpy as np
+          # Compatibility for Debian Blender 3.4's legacy glTF importer.
+          for alias, dtype in [('bool', np.bool_), ('int', int), ('float', float), ('complex', complex), ('object', object), ('str', str)]:
+              if alias not in np.__dict__: setattr(np, alias, dtype)
+          from mathutils import Vector
+          bpy.ops.object.select_all(action='SELECT')
+          bpy.ops.object.delete(use_global=False)
+          bpy.ops.import_scene.gltf(filepath='/out/heart.glb')
+          meshes=[o for o in bpy.context.scene.objects if o.type=='MESH']
+          print('Imported mesh count:', len(meshes), flush=True)
+          assert len(meshes)>= 11
+          bpy.ops.wm.save_as_mainfile(filepath='/out/imported-heart.blend')
+          bounds=[o.matrix_world @ Vector(v) for o in meshes for v in o.bound_box]
+          center=Vector([(min(v[i] for v in bounds)+max(v[i] for v in bounds))/2 for i in range(3)])
+          size=max(max(v[i] for v in bounds)-min(v[i] for v in bounds) for i in range(3))
+          def aim(o): o.rotation_euler=(center-o.location).to_track_quat('-Z','Y').to_euler()
+          s=bpy.context.scene
+          s.render.engine='CYCLES'; s.cycles.device='CPU'; s.cycles.use_denoising=False; s.cycles.samples=48
+          s.render.resolution_x=1600; s.render.resolution_y=1600; s.render.resolution_percentage=100
+          s.world.color=(.12,.12,.12)
+          for offset,power in [((2,-3,4),900),((-3,-2,1),500),((1,3,3),1000)]:
+              bpy.ops.object.light_add(type='AREA',location=center+Vector(offset)*size)
+              o=bpy.context.object; o.data.energy=power*size**2; o.data.size=size*2; aim(o)
+          bpy.ops.object.camera_add(); cam=bpy.context.object; s.camera=cam; cam.data.type='ORTHO'; cam.data.ortho_scale=size*1.35
+          for name,offset in [('front',(0,-4,.2)),('oblique',(2,-4,1)),('back',(0,4,.2))]:
+              cam.location=center+Vector(offset)*size; aim(cam)
+              s.render.filepath='/out/'+name+'.png'; bpy.ops.render.render(write_still=True)
+          bpy.ops.wm.save_as_mainfile(filepath='/out/anatomical-heart.blend')
+          PY
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core sh -ec 'apt-get update && apt-get install -y --no-install-recommends python3-numpy && blender -b --python-exit-code 1 --python-expr "import numpy; print(numpy.__version__)" && blender -b --python-exit-code 1 --python /out/render.py'
+          for view in front oblique back; do test -s "output/$view.png"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anatomical-heart-review
+          path: |
+            output/*.png
+            output/*.blend
+            output/*.glb
+            output/ATTRIBUTION.md
+            output/manifest.json
+          if-no-files-found: error
+          retention-days: 7

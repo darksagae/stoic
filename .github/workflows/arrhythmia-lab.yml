@@ -1,0 +1,54 @@
+name: Interactive arrhythmia laboratory
+on:
+  push:
+    branches: [studio/cloud-production]
+    paths: ['studio/lessons/arrhythmia_lab.html', '.github/workflows/arrhythmia-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save playwright && npx playwright install --with-deps chromium
+      - name: Exercise lesson controls
+        run: |
+          mkdir -p output
+          cp studio/lessons/arrhythmia_lab.html output/index.html
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            const page=await browser.newPage({viewport:{width:1280,height:1000}});
+            const errors=[];page.on('pageerror',e=>errors.push(e.message));
+            await page.goto('file://'+process.cwd()+'/output/index.html');
+            for(const r of ['sinus','af','flutter','vt']){
+              await page.selectOption('#rhythm',r);
+              await page.waitForTimeout(100);
+              if(!(await page.locator('#description').textContent()))throw Error('Missing rhythm description');
+            }
+            for(const d of ['I','II','III','IV']){
+              await page.selectOption('#drug',d);
+              if(!(await page.locator('#mechanism').textContent()))throw Error('Missing mechanism');
+            }
+            await page.selectOption('#answer','III');await page.click('#check');
+            if(!(await page.locator('#feedback').textContent()).startsWith('Correct'))throw Error('Quiz failure');
+            await page.click('#pause');
+            if(!(await page.locator('#pause').textContent()).includes('Resume'))throw Error('Pause failure');
+            await page.selectOption('#rhythm','sinus');await page.selectOption('#drug','III');
+            await page.screenshot({path:'output/desktop.png',fullPage:true});
+            await page.setViewportSize({width:390,height:844});
+            await page.screenshot({path:'output/mobile.png',fullPage:true});
+            await browser.close();if(errors.length)throw Error(errors.join('; '));
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: interactive-arrhythmia-lab
+          path: output/
+          retention-days: 7
