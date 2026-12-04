@@ -26,3 +26,17 @@ jobs:
           path: output/cardiac-conduction.mp4
           if-no-files-found: error
           retention-days: 3
+      - name: Render editable Blender heart model
+        run: |
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/studio/lessons:/lessons:ro" -v "$PWD/output:/out" core blender -b -noaudio --python-exit-code 1 --python /lessons/heart_model.py
+          test -s output/heart.png
+          test -s output/heart.blend
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core ffmpeg -v error -xerror -i /out/heart.png -f null -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cardiac-3d-model
+          path: |
+            output/heart.png
+            output/heart.blend
+          if-no-files-found: error
+          retention-days: 3
