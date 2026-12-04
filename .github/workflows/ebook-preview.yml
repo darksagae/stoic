@@ -1,0 +1,45 @@
+name: Integrated ebook preview
+on:
+  push:
+    branches: [studio/cloud-production]
+    paths: ['.github/workflows/ebook-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: arrhythmia-lesson-preview
+          run-id: 47331059634
+          github-token: ${{ github.token }}
+          path: output
+      - uses: actions/download-artifact@v4
+        with:
+          name: anatomical-heart-review
+          run-id: 47338565694
+          github-token: ${{ github.token }}
+          path: output/heart
+      - name: Assemble book
+        run: |
+          cp studio/lessons/{ebook.html,ebook_content.json,arrhythmia_lab.html,ion_channels.html} output/
+          mv output/ebook.html output/index.html
+          python - <<'PY'
+          import pathlib
+          p=pathlib.Path('output/index.html')
+          s=p.read_text().replace("if(i===1){let v=", "if(i===1){let img=document.createElement('img');img.src='heart/front.png';img.style.width='100%';$('media').append(img);let v=")
+          s=s.replace("audio.src='audio/'+(i+1)+'.mp3';","audio.removeAttribute('src');")
+          s=s.replace("if(playing)audio.play().catch", "if(playing)audio.play().catch")
+          s=s.replace("<section id=\"media\"></section>", "<section id=\"media\"></section><p>Recorded narration: <a style=\"color:#a9ddff\" href=\"https://elevenlabs.io/app/flows/nrDNoCwIzbwMOjmXjsrC\">Listen to the three ElevenLabs recordings</a>. Audio is not embedded in this preview.</p>")
+          p.write_text(s)
+          PY
+          printf 'Open using python3 -m http.server 8000 in this folder, then visit http://localhost:8000. Audio is external; this is a partial preview.\n' > output/README.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: integrated-ebook-preview
+          path: output/
+          retention-days: 7
