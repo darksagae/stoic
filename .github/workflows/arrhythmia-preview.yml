@@ -1,0 +1,28 @@
+name: Arrhythmia lesson preview
+on:
+  push:
+    branches: [studio/cloud-production]
+    paths: ['studio/lessons/**', '.github/workflows/arrhythmia-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose -f studio/compose.yaml --profile phase1 build core
+      - name: Render timed lesson
+        run: |
+          mkdir -p output
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/studio/lessons:/lessons:ro" -v "$PWD/output:/out" core manim -qh --media_dir /out/media /lessons/cardiac_conduction.py CardiacConduction
+          cp "$(find output/media -name CardiacConduction.mp4 -not -path '*/partial_movie_files/*' | head -1)" output/cardiac-conduction.mp4
+          test -s output/cardiac-conduction.mp4
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core ffmpeg -v error -xerror -i /out/cardiac-conduction.mp4 -f null -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arrhythmia-lesson-preview
+          path: output/cardiac-conduction.mp4
+          if-no-files-found: error
+          retention-days: 3
