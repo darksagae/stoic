@@ -20,6 +20,15 @@ jobs:
           curl --fail --location https://raw.githubusercontent.com/organui/heart-3d/main/public/models/ATTRIBUTION.md -o output/ATTRIBUTION.md
           curl --fail --location https://raw.githubusercontent.com/organui/heart-3d/main/public/models/manifest.json -o output/manifest.json
       - run: docker compose -f studio/compose.yaml --profile phase1 build core
+      - name: Preserve verified anatomical source
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-heart-source
+          path: |
+            output/heart.glb
+            output/ATTRIBUTION.md
+            output/manifest.json
+          retention-days: 7
       - name: Render anatomical quality contact sheet
         run: |
           cat > output/render.py <<'PY'
@@ -47,7 +56,7 @@ jobs:
               s.render.filepath='/out/'+name+'.png'; bpy.ops.render.render(write_still=True)
           bpy.ops.wm.save_as_mainfile(filepath='/out/anatomical-heart.blend')
           PY
-          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core blender -b --python-exit-code 1 --python /out/render.py
+          docker compose -f studio/compose.yaml --profile phase1 run --rm -v "$PWD/output:/out" core sh -ec 'apt-get update && apt-get install -y --no-install-recommends python3-numpy && blender -b --python-exit-code 1 --python-expr "import numpy; print(numpy.__version__)" && blender -b --python-exit-code 1 --python /out/render.py'
           for view in front oblique back; do test -s "output/$view.png"; done
       - uses: actions/upload-artifact@v4
         with:
